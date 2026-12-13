@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Security Repository Radar</title>
+<meta name="description" content="Searchable, categorized index of AI/ML security repositories: LLM security, red teaming, MCP, RAG, agent security, model security, labs and more.">
+<style>
+  :root{
+    --bg:#090b11; --panel:#141926; --panel2:#1b2233; --line:#242c3e;
+    --fg:#e8ebf2; --dim:#8a93a6; --accent:#4fd1c5; --accent2:#f6c177;
+    --star:#f6c177; --new:#63b3ed; --trend:#68d391;
+    --glow:rgba(79,209,197,.14);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;min-height:100vh;color:var(--fg);
+    font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    background:
+      radial-gradient(1100px 520px at 18% -8%,rgba(79,209,197,.10),transparent 60%),
+      radial-gradient(900px 480px at 100% 0%,rgba(99,179,237,.08),transparent 55%),
+      var(--bg);
+    background-attachment:fixed}
+  a{color:var(--accent);text-decoration:none;transition:color .15s}
+  a:hover{text-decoration:underline}
+  header{padding:30px 20px 10px;max-width:1200px;margin:0 auto}
+  h1{margin:0 0 5px;font-size:26px;letter-spacing:-.4px;font-weight:700}
+  h1 .radar{background:linear-gradient(90deg,var(--accent),#7ee7dd);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .sub{color:var(--dim);font-size:13.5px;margin:0;max-width:720px}
+  .meta{color:var(--dim);font-size:12.5px;margin-top:9px;letter-spacing:.2px}
+  .meta b{color:var(--accent)}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 20px 70px}
+  .controls{position:sticky;top:0;z-index:5;padding:14px 0 12px;margin-bottom:2px;
+    background:linear-gradient(180deg,rgba(9,11,17,.92) 60%,rgba(9,11,17,0));
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  input,select{background:var(--panel);color:var(--fg);border:1px solid var(--line);
+    border-radius:9px;padding:10px 12px;font-size:14px;outline:none;
+    transition:border-color .15s,box-shadow .15s,background .15s}
+  select{cursor:pointer}
+  input:hover,select:hover{border-color:#30405c}
+  input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--glow)}
+  #q{flex:1 1 260px;min-width:200px}
+  .count{color:var(--dim);font-size:13px;margin-left:auto;white-space:nowrap;
+    font-variant-numeric:tabular-nums;transition:color .2s}
+  .count b{color:var(--fg)}
+  .count.flash{animation:countpulse .5s ease}
+  @keyframes countpulse{0%{color:var(--accent)}100%{color:var(--dim)}}
+  .chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+  .chip{background:var(--panel);border:1px solid var(--line);color:var(--dim);
+    padding:6px 12px;border-radius:999px;font-size:12.5px;cursor:pointer;user-select:none;
+    transition:all .16s ease}
+  .chip:hover{border-color:var(--accent);color:var(--fg);transform:translateY(-1px)}
+  .chip:active{transform:translateY(0) scale(.97)}
+  .chip.on{background:linear-gradient(135deg,var(--accent),#5fe0d4);color:#052420;
+    border-color:transparent;font-weight:650;box-shadow:0 4px 14px rgba(79,209,197,.25)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:13px;margin-top:18px}
+  .card{position:relative;background:linear-gradient(165deg,var(--panel),#11151f);
+    border:1px solid var(--line);border-radius:13px;padding:16px 17px;
+    display:flex;flex-direction:column;gap:9px;overflow:hidden;
+    transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+    animation:rise .34s ease both}
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;
+    background:linear-gradient(90deg,transparent,var(--accent),transparent);
+    opacity:0;transition:opacity .2s}
+  .card:hover{transform:translateY(-4px);border-color:#38506f;
+    box-shadow:0 12px 30px -12px rgba(0,0,0,.6),0 0 0 1px rgba(79,209,197,.12)}
+  .card:hover::before{opacity:.9}
+  .card:nth-child(1){animation-delay:.00s}.card:nth-child(2){animation-delay:.03s}
+  .card:nth-child(3){animation-delay:.06s}.card:nth-child(4){animation-delay:.09s}
+  .card:nth-child(5){animation-delay:.12s}.card:nth-child(6){animation-delay:.15s}
+  .card:nth-child(7){animation-delay:.18s}.card:nth-child(8){animation-delay:.21s}
+  .card:nth-child(9){animation-delay:.24s}.card:nth-child(10){animation-delay:.27s}
+  .card:nth-child(11){animation-delay:.30s}.card:nth-child(12){animation-delay:.33s}
+  @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  .ctop{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+  .name{font-weight:650;font-size:15.5px;word-break:break-word}
+  .owner{color:var(--dim);font-weight:400;font-size:13px}
+  .stars{color:var(--star);white-space:nowrap;font-size:13.5px;font-variant-numeric:tabular-nums}
+  .desc{color:#c3c9d6;font-size:13.5px;margin:0;
+    display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:2px}
+  .b{font-size:11.5px;padding:3px 9px;border-radius:7px;background:var(--panel2);
+    color:var(--dim);border:1px solid var(--line);transition:transform .15s}
+  .card:hover .b.cat{transform:translateY(-1px)}
+  .b.cat{color:var(--accent);border-color:rgba(79,209,197,.25);background:rgba(79,209,197,.07)}
+  .b.trust{color:var(--accent2);border-color:rgba(246,193,119,.25);background:rgba(246,193,119,.07)}
+  .b.new{color:var(--new);border-color:#2b4a63;background:rgba(99,179,237,.08)}
+  .b.trend{color:var(--trend);border-color:#2b5340;background:rgba(104,211,145,.08)}
+  .cfoot{display:flex;gap:12px;color:var(--dim);font-size:12.5px;flex-wrap:wrap;
+    font-variant-numeric:tabular-nums}
+  .empty{color:var(--dim);text-align:center;padding:70px 0;font-size:15px}
+  footer{max-width:1200px;margin:0 auto;padding:10px 20px 40px;color:var(--dim);font-size:12.5px}
+  .err{background:#2a1416;border:1px solid #5a2a2e;color:#f5b5b8;padding:14px 16px;border-radius:10px;margin-top:20px}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>AI Security Repository <span class="radar">Radar</span></h1>
+  <p class="sub">Searchable index of AI/ML security repos — LLM &amp; MCP &amp; RAG &amp; agent security, red teaming, model security, labs.</p>
+  <p class="meta" id="meta">Loading…</p>
+</header>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="row">
+      <input id="q" type="search" placeholder="Search name, description, topics…" autocomplete="off">
+      <select id="sort">
+        <option value="stars">Most stars</option>
+        <option value="quality">Highest quality score</option>
+        <option value="trend">Trending (7d)</option>
+        <option value="updated">Recently updated</option>
+        <option value="name">Name A→Z</option>
+      </select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="chips" id="catChips"></div>
+    <div class="row" style="margin-top:10px">
+      <select id="type"></select>
+      <select id="trust"></select>
+      <select id="lang"></select>
+      <label class="chip" style="cursor:pointer"><input type="checkbox" id="newonly" style="vertical-align:-1px;margin-right:5px">New only</label>
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>No repositories match your filters.</div>
+</div>
+
+<footer id="footer"></footer>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => (s??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => n>=1000 ? (n/1000).toFixed(n>=10000?0:1).replace(/\.0$/,'')+"k" : ""+n;
+const daysAgo = iso => { const d=(Date.now()-new Date(iso))/86400000;
+  return d<1?"today":d<2?"yesterday":d<30?Math.floor(d)+"d ago":d<365?Math.floor(d/30)+"mo ago":Math.floor(d/365)+"y ago"; };
+
+let REPOS=[], state={q:"",cat:"",type:"",trust:"",lang:"",newonly:false,sort:"stars"};
+
+function fillSelect(el,label,vals){
+  el.innerHTML = `<option value="">${label}</option>` +
+    vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join("");
+}
+function uniq(key){ return [...new Set(REPOS.map(r=>r[key]).filter(Boolean))].sort(); }
+
+function buildFilters(){
+  const cats = uniq("category");
+  $("#catChips").innerHTML = `<span class="chip on" data-cat="">All categories</span>` +
+    cats.map(c=>`<span class="chip" data-cat="${esc(c)}">${esc(c)}</span>`).join("");
+  $("#catChips").onclick = e=>{ const c=e.target.closest(".chip"); if(!c)return;
+    state.cat=c.dataset.cat;
+    [...$("#catChips").children].forEach(x=>x.classList.toggle("on",x.dataset.cat===state.cat));
+    render(); };
+  fillSelect($("#type"),"All types",uniq("content_type"));
+  fillSelect($("#trust"),"All sources",uniq("source_trust"));
+  fillSelect($("#lang"),"All languages",uniq("language"));
+}
+
+function match(r){
+  if(state.cat && r.category!==state.cat) return false;
+  if(state.type && r.content_type!==state.type) return false;
+  if(state.trust && r.source_trust!==state.trust) return false;
+  if(state.lang && r.language!==state.lang) return false;
+  if(state.newonly && !r.is_new) return false;
+  if(state.q){
+    const hay=(r.full_name+" "+(r.description||"")+" "+(r.topics||[]).join(" ")).toLowerCase();
+    if(!state.q.toLowerCase().split(/\s+/).every(t=>hay.includes(t))) return false;
+  }
+  return true;
+}
+const sorters={
+  stars:(a,b)=>b.stars-a.stars,
+  quality:(a,b)=>b.quality_score-a.quality_score||b.stars-a.stars,
+  trend:(a,b)=>b.stars_7d-a.stars_7d||b.trend_score-a.trend_score||b.stars-a.stars,
+  updated:(a,b)=>new Date(b.updated_at)-new Date(a.updated_at),
+  name:(a,b)=>a.full_name.localeCompare(b.full_name),
+};
+
+function card(r){
+  const [owner,name]=r.full_name.split("/");
+  const trend = r.stars_7d>0 ? `<span class="b trend">▲ ${fmt(r.stars_7d)}/7d</span>` : "";
+  const isnew = r.is_new ? `<span class="b new">NEW</span>` : "";
+  return `<article class="card">
+    <div class="ctop">
+      <div class="name"><span class="owner">${esc(owner)}/</span><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(name)}</a></div>
+      <span class="stars">★ ${fmt(r.stars)}</span>
+    </div>
+    <p class="desc">${esc(r.description)||"<span style='color:#6b7280'>No description</span>"}</p>
+    <div class="cfoot">
+      ${r.language?`<span>● ${esc(r.language)}</span>`:""}
+      <span>⑂ ${fmt(r.forks)}</span>
+      ${r.license?`<span>${esc(r.license)}</span>`:""}
+      <span>updated ${daysAgo(r.updated_at)}</span>
+      <span title="quality score">Q ${r.quality_score}</span>
+    </div>
+    <div class="badges">
+      <span class="b cat">${esc(r.category)}</span>
+      <span class="b">${esc(r.content_type)}</span>
+      ${r.source_trust==="Trusted Source"?`<span class="b trust">✓ Trusted</span>`:""}
+      ${isnew}${trend}
+    </div>
+  </article>`;
+}
+
+function render(){
+  const list=REPOS.filter(match).sort(sorters[state.sort]);
+  const c=$("#count");
+  c.innerHTML = `<b>${list.length}</b> of ${REPOS.length} repos`;
+  c.classList.remove("flash"); void c.offsetWidth; c.classList.add("flash");
+  $("#grid").innerHTML = list.map(card).join("");
+  $("#empty").hidden = list.length>0;
+}
+
+const debounce=(fn,ms)=>{let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>fn(...a),ms);};};
+
+function wire(){
+  $("#q").oninput = debounce(e=>{ state.q=e.target.value; render(); },110);
+  $("#sort").onchange = e=>{ state.sort=e.target.value; render(); };
+  $("#type").onchange = e=>{ state.type=e.target.value; render(); };
+  $("#trust").onchange = e=>{ state.trust=e.target.value; render(); };
+  $("#lang").onchange = e=>{ state.lang=e.target.value; render(); };
+  $("#newonly").onchange = e=>{ state.newonly=e.target.checked; render(); };
+}
+
+fetch("data/AI_SECURITY_REPOS.json")
+  .then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+  .then(d=>{
+    REPOS=d.repos||[];
+    const when = d.generated_at ? new Date(d.generated_at).toLocaleString() : "";
+    $("#meta").textContent = `${d.repo_count||REPOS.length} repositories · last updated ${when}`;
+    $("#footer").innerHTML = `Auto-generated index · data from <a href="data/AI_SECURITY_REPOS.json">AI_SECURITY_REPOS.json</a> · built with the <a href="https://github.com/Zero0x00/Ai-Security-radar-" target="_blank" rel="noopener">Radar</a> project.`;
+    buildFilters(); wire(); render();
+  })
+  .catch(e=>{
+    $("#meta").textContent="";
+    $(".wrap").insertAdjacentHTML("afterbegin",
+      `<div class="err">Could not load <code>data/AI_SECURITY_REPOS.json</code> (${esc(e.message)}).<br>
+       Open this page over HTTP (e.g. GitHub Pages or a local server), not via <code>file://</code>.</div>`);
+  });
+</script>
+</body>
+</html>
