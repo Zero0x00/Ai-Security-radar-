@@ -137,13 +137,13 @@
       <span class="count" id="count"></span>
     </div>
     <div class="chips" id="catChips"></div>
+    <div class="chips" id="typeChips"></div>
     <div class="row secrow">
       <button id="secBtn" class="secbtn" type="button">🛡️ MCP Security</button>
       <div class="chips" id="secChips" hidden></div>
       <div class="posture" id="postureBar" hidden></div>
     </div>
     <div class="row" style="margin-top:10px">
-      <select id="type"></select>
       <select id="trust"></select>
       <select id="lang"></select>
       <label class="chip" style="cursor:pointer"><input type="checkbox" id="newonly" style="vertical-align:-1px;margin-right:5px">New only</label>
@@ -181,10 +181,25 @@ function buildFilters(){
     state.cat=c.dataset.cat;
     [...$("#catChips").children].forEach(x=>x.classList.toggle("on",x.dataset.cat===state.cat));
     render(); };
-  fillSelect($("#type"),"All types",uniq("content_type"));
+  buildTypeChips();
   fillSelect($("#trust"),"All sources",uniq("source_trust"));
   fillSelect($("#lang"),"All languages",uniq("language"));
   buildSec();
+}
+
+// Type quick-filter: separates tools from the non-tools (lists, labs, papers,
+// guides) with one click. Friendly labels; falls back to the raw content_type
+// for any value not in the map, so new types still show.
+const TYPE_LABELS={"Tool / Framework":"🛠 Tools","Awesome List":"📚 Lists","Lab":"🧪 Labs",
+                   "Research / Benchmark":"📄 Research","Guide / Standard":"📘 Guides"};
+function buildTypeChips(){
+  const types=uniq("content_type");
+  $("#typeChips").innerHTML = `<span class="chip on" data-type="">All types</span>`
+    + types.map(t=>`<span class="chip" data-type="${esc(t)}">${esc(TYPE_LABELS[t]||t)}</span>`).join("");
+  $("#typeChips").onclick = e=>{ const c=e.target.closest(".chip"); if(!c)return;
+    state.type=c.dataset.type;
+    [...$("#typeChips").children].forEach(x=>x.classList.toggle("on",x.dataset.type===state.type));
+    render(); };
 }
 
 // Builds the MCP-Security sub-filters. Sub-role chips and the posture toggle only
@@ -286,7 +301,6 @@ const debounce=(fn,ms)=>{let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>f
 function wire(){
   $("#q").oninput = debounce(e=>{ state.q=e.target.value; render(); },110);
   $("#sort").onchange = e=>{ state.sort=e.target.value; render(); };
-  $("#type").onchange = e=>{ state.type=e.target.value; render(); };
   $("#trust").onchange = e=>{ state.trust=e.target.value; render(); };
   $("#lang").onchange = e=>{ state.lang=e.target.value; render(); };
   $("#newonly").onchange = e=>{ state.newonly=e.target.checked; render(); };
