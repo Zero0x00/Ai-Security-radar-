@@ -55,6 +55,24 @@
   .chip:active{transform:translateY(0) scale(.97)}
   .chip.on{background:linear-gradient(135deg,var(--accent),#5fe0d4);color:#052420;
     border-color:transparent;font-weight:650;box-shadow:0 4px 14px rgba(79,209,197,.25)}
+  .secrow{margin-top:12px;align-items:center}
+  .secbtn{background:linear-gradient(135deg,#f6c177,#f0a85a);color:#2a1a05;border:none;
+    padding:7px 15px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;
+    transition:transform .16s,box-shadow .16s,background .16s;box-shadow:0 3px 12px rgba(246,193,119,.22)}
+  .secbtn:hover{transform:translateY(-1px)}
+  .secbtn:active{transform:translateY(0) scale(.98)}
+  .secbtn.on{background:linear-gradient(135deg,#ef6f6c,#e4534f);color:#2a0606;
+    box-shadow:0 4px 16px rgba(239,111,108,.32)}
+  [hidden]{display:none!important}
+  #secChips,.posture{display:flex;gap:7px;flex-wrap:wrap}
+  .secchip,.pbtn{background:var(--panel);border:1px solid var(--line);color:var(--dim);
+    padding:5px 12px;border-radius:999px;font-size:12px;cursor:pointer;user-select:none;transition:all .15s}
+  .secchip:hover,.pbtn:hover{border-color:var(--accent2);color:var(--fg);transform:translateY(-1px)}
+  .secchip.on,.pbtn.on{background:var(--accent2);color:#2a1a05;border-color:transparent;font-weight:650}
+  .b.role{color:#f0a85a;border-color:rgba(240,168,90,.3);background:rgba(240,168,90,.08)}
+  .b.poc{color:#f5b5b8;border-color:#5a2a2e;background:rgba(239,111,108,.14);font-weight:700}
+  .card.pocard{border-color:#5a2a2e}
+  .card.pocard::before{background:linear-gradient(90deg,transparent,#ef6f6c,transparent);opacity:.7}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:13px;margin-top:18px}
   .card{position:relative;background:linear-gradient(165deg,var(--panel),#11151f);
     border:1px solid var(--line);border-radius:13px;padding:16px 17px;
@@ -119,6 +137,11 @@
       <span class="count" id="count"></span>
     </div>
     <div class="chips" id="catChips"></div>
+    <div class="row secrow">
+      <button id="secBtn" class="secbtn" type="button">🛡️ MCP Security</button>
+      <div class="chips" id="secChips" hidden></div>
+      <div class="posture" id="postureBar" hidden></div>
+    </div>
     <div class="row" style="margin-top:10px">
       <select id="type"></select>
       <select id="trust"></select>
@@ -140,7 +163,9 @@ const fmt = n => n>=1000 ? (n/1000).toFixed(n>=10000?0:1).replace(/\.0$/,'')+"k"
 const daysAgo = iso => { const d=(Date.now()-new Date(iso))/86400000;
   return d<1?"today":d<2?"yesterday":d<30?Math.floor(d)+"d ago":d<365?Math.floor(d/30)+"mo ago":Math.floor(d/365)+"y ago"; };
 
-let REPOS=[], state={q:"",cat:"",type:"",trust:"",lang:"",newonly:false,sort:"stars"};
+const SEC_CAT="MCP Security";
+let REPOS=[], state={q:"",cat:"",type:"",trust:"",lang:"",newonly:false,sort:"stars",
+                     secmode:false,secRole:"",posture:""};
 
 function fillSelect(el,label,vals){
   el.innerHTML = `<option value="">${label}</option>` +
@@ -159,10 +184,47 @@ function buildFilters(){
   fillSelect($("#type"),"All types",uniq("content_type"));
   fillSelect($("#trust"),"All sources",uniq("source_trust"));
   fillSelect($("#lang"),"All languages",uniq("language"));
+  buildSec();
+}
+
+// Builds the MCP-Security sub-filters. Sub-role chips and the posture toggle only
+// appear once the generator tags repos with security_role / posture; until then
+// the "MCP Security" button still works as a one-click filter to that category.
+function buildSec(){
+  const sec = REPOS.filter(r=>r.category===SEC_CAT);
+  const hasSec = sec.length>0;
+  $("#secBtn").style.display = hasSec ? "" : "none";
+  const roles=[...new Set(sec.map(r=>r.security_role).filter(Boolean))].sort();
+  $("#secChips").innerHTML = roles.length
+    ? `<span class="secchip on" data-role="">All roles</span>`
+      + roles.map(r=>`<span class="secchip" data-role="${esc(r)}">${esc(r)}</span>`).join("")
+    : "";
+  const postures=new Set(sec.map(r=>r.posture).filter(Boolean));
+  const order=[["","All"],["offensive","⚔ Attack"],["defensive","🛡 Defense"],["research","🧪 Research"]];
+  $("#postureBar").innerHTML = postures.size
+    ? order.filter(([v])=>!v||postures.has(v))
+        .map(([v,l],i)=>`<span class="pbtn${i===0?" on":""}" data-pos="${v}">${l}</span>`).join("")
+    : "";
+}
+
+function setSecMode(on){
+  state.secmode=on;
+  if(on){ state.cat=""; state.secRole=""; state.posture="";
+    [...$("#secChips").children].forEach((x,i)=>x.classList.toggle("on",i===0));
+    [...$("#postureBar").children].forEach((x,i)=>x.classList.toggle("on",i===0)); }
+  $("#secBtn").classList.toggle("on",on);
+  $("#catChips").hidden=on;
+  $("#secChips").hidden=!on || !$("#secChips").innerHTML;
+  $("#postureBar").hidden=!on || !$("#postureBar").innerHTML;
+  render();
 }
 
 function match(r){
-  if(state.cat && r.category!==state.cat) return false;
+  if(state.secmode){
+    if(r.category!==SEC_CAT) return false;
+    if(state.secRole && r.security_role!==state.secRole) return false;
+    if(state.posture && r.posture!==state.posture) return false;
+  } else if(state.cat && r.category!==state.cat) return false;
   if(state.type && r.content_type!==state.type) return false;
   if(state.trust && r.source_trust!==state.trust) return false;
   if(state.lang && r.language!==state.lang) return false;
@@ -185,7 +247,9 @@ function card(r){
   const [owner,name]=r.full_name.split("/");
   const trend = r.stars_7d>0 ? `<span class="b trend">▲ ${fmt(r.stars_7d)}/7d</span>` : "";
   const isnew = r.is_new ? `<span class="b new">NEW</span>` : "";
-  return `<article class="card">
+  const role = r.security_role ? `<span class="b role">${esc(r.security_role)}</span>` : "";
+  const poc = r.is_poc ? `<span class="b poc" title="intentionally vulnerable — do not deploy">⚠ PoC</span>` : "";
+  return `<article class="card${r.is_poc?" pocard":""}">
     <div class="ctop">
       <div class="name"><span class="owner">${esc(owner)}/</span><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(name)}</a></div>
       <span class="stars">★ ${fmt(r.stars)}</span>
@@ -200,9 +264,10 @@ function card(r){
     </div>
     <div class="badges">
       <span class="b cat">${esc(r.category)}</span>
+      ${role}
       <span class="b">${esc(r.content_type)}</span>
       ${r.source_trust==="Trusted Source"?`<span class="b trust">✓ Trusted</span>`:""}
-      ${isnew}${trend}
+      ${poc}${isnew}${trend}
     </div>
   </article>`;
 }
@@ -225,6 +290,15 @@ function wire(){
   $("#trust").onchange = e=>{ state.trust=e.target.value; render(); };
   $("#lang").onchange = e=>{ state.lang=e.target.value; render(); };
   $("#newonly").onchange = e=>{ state.newonly=e.target.checked; render(); };
+  $("#secBtn").onclick = ()=> setSecMode(!state.secmode);
+  $("#secChips").onclick = e=>{ const c=e.target.closest(".secchip"); if(!c)return;
+    state.secRole=c.dataset.role;
+    [...$("#secChips").children].forEach(x=>x.classList.toggle("on",x.dataset.role===state.secRole));
+    render(); };
+  $("#postureBar").onclick = e=>{ const b=e.target.closest(".pbtn"); if(!b)return;
+    state.posture=b.dataset.pos;
+    [...$("#postureBar").children].forEach(x=>x.classList.toggle("on",x.dataset.pos===state.posture));
+    render(); };
 }
 
 fetch("data/AI_SECURITY_REPOS.json")
