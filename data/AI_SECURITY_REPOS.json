@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:38:49.421754+00:00",
+  "generated_at": "2026-12-13T23:47:43.679105+00:00",
   "repo_count": 572,
   "repos": [
     {
@@ -113,7 +113,7 @@
         "security",
         "threat-intelligence"
       ],
-      "updated_at": "2026-12-09T04:24:32Z",
+      "updated_at": "2026-12-13T19:33:32Z",
       "category": "AI Governance / Risk",
       "subcategories": [
         "RAG Poisoning"
@@ -317,7 +317,7 @@
         "reverse-proxy",
         "session-management"
       ],
-      "updated_at": "2026-12-13T18:48:42Z",
+      "updated_at": "2026-12-13T20:11:16Z",
       "category": "AI Governance / Risk",
       "subcategories": [
         "Prompt Injection Defense"
@@ -380,7 +380,7 @@
         "security",
         "security-audit"
       ],
-      "updated_at": "2026-12-11T02:29:39Z",
+      "updated_at": "2026-12-13T21:57:56Z",
       "category": "AI Governance / Risk",
       "subcategories": [
         "Guardrails"
@@ -529,6 +529,51 @@
       "stars_1d": 1,
       "stars_7d": 1,
       "trend_score": 0.0968,
+      "is_new": false
+    },
+    {
+      "name": "ai-red-teaming",
+      "full_name": "votal-ai-hq/ai-red-teaming",
+      "url": "https://github.com/votal-ai-hq/ai-red-teaming",
+      "description": "Whitebox & Blackbox AI red-teaming framework for LLMs & Agentic AI apps. It analyzes your app's source code to discover tools, roles, and guardrails, then generates new attacks chains across several categories and adapts over multiple multi turn rounds to find vulnerabilities",
+      "stars": 45,
+      "forks": 16,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-security-tools",
+        "agentic-ai",
+        "ai-agents",
+        "ai-security",
+        "ai-security-tool",
+        "data-exfiltration",
+        "llm",
+        "llm-security",
+        "penetration-testing",
+        "prompt-injection",
+        "red-team",
+        "red-teaming-tools",
+        "security",
+        "security-testing",
+        "tool-misuse",
+        "vulnerability-scanner",
+        "white-box"
+      ],
+      "updated_at": "2026-12-06T14:44:57Z",
+      "category": "AI Red Teaming",
+      "subcategories": [
+        "Guardrails"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Community",
+      "relevance_score": 52,
+      "freshness_score": 10,
+      "trusted_source_score": 0,
+      "topic_score": 18,
+      "quality_score": 77,
+      "stars_1d": 1,
+      "stars_7d": 2,
+      "trend_score": 0.0889,
       "is_new": false
     },
     {
@@ -793,51 +838,6 @@
       "stars_1d": 0,
       "stars_7d": 1,
       "trend_score": 0.0256,
-      "is_new": false
-    },
-    {
-      "name": "ai-red-teaming",
-      "full_name": "votal-ai-hq/ai-red-teaming",
-      "url": "https://github.com/votal-ai-hq/ai-red-teaming",
-      "description": "Whitebox & Blackbox AI red-teaming framework for LLMs & Agentic AI apps. It analyzes your app's source code to discover tools, roles, and guardrails, then generates new attacks chains across several categories and adapts over multiple multi turn rounds to find vulnerabilities",
-      "stars": 44,
-      "forks": 16,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "agent-security-tools",
-        "agentic-ai",
-        "ai-agents",
-        "ai-security",
-        "ai-security-tool",
-        "data-exfiltration",
-        "llm",
-        "llm-security",
-        "penetration-testing",
-        "prompt-injection",
-        "red-team",
-        "red-teaming-tools",
-        "security",
-        "security-testing",
-        "tool-misuse",
-        "vulnerability-scanner",
-        "white-box"
-      ],
-      "updated_at": "2026-12-06T14:44:57Z",
-      "category": "AI Red Teaming",
-      "subcategories": [
-        "Guardrails"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Community",
-      "relevance_score": 52,
-      "freshness_score": 10,
-      "trusted_source_score": 0,
-      "topic_score": 18,
-      "quality_score": 77,
-      "stars_1d": 0,
-      "stars_7d": 1,
-      "trend_score": 0.0227,
       "is_new": false
     },
     {
@@ -1163,7 +1163,7 @@
         "trusted-ai",
         "trustworthy-ai"
       ],
-      "updated_at": "2026-12-13T18:47:14Z",
+      "updated_at": "2026-12-13T22:07:18Z",
       "category": "AI Red Teaming",
       "subcategories": [
         "Framework / Library"
@@ -2642,7 +2642,7 @@
       "url": "https://github.com/kagnlp/Awesome-Agentic-Security",
       "description": "Curated papers on Agentic Security from our TMLR 2026 survey: Applications (red/blue teaming, domain-specific), Threats (injection, poisoning, jailbreak, manipulation), and Defenses (secure-by-design, runtime protection, evaluation).",
       "stars": 74,
-      "forks": 22,
+      "forks": 23,
       "language": null,
       "license": null,
       "topics": [],
@@ -3000,7 +3000,7 @@
         "sandboxing",
         "security"
       ],
-      "updated_at": "2026-12-13T19:23:33Z",
+      "updated_at": "2026-12-13T23:31:47Z",
       "category": "Agent Security",
       "subcategories": [
         "Sandboxing"
@@ -3171,6 +3171,41 @@
       "is_new": false
     },
     {
+      "name": "awesome-ai-security-tools",
+      "full_name": "scadastrangelove/awesome-ai-security-tools",
+      "url": "https://github.com/scadastrangelove/awesome-ai-security-tools",
+      "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity \u2014 autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
+      "stars": 1815,
+      "forks": 613,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "llm",
+        "security"
+      ],
+      "updated_at": "2026-12-08T23:12:30Z",
+      "category": "Agent Security",
+      "subcategories": [
+        "MCP Labs"
+      ],
+      "content_type": "Awesome List",
+      "source_trust": "Community",
+      "relevance_score": 62,
+      "freshness_score": 10,
+      "trusted_source_score": 0,
+      "topic_score": 15,
+      "quality_score": 87,
+      "stars_1d": 3,
+      "stars_7d": 17,
+      "trend_score": 0.0127,
+      "is_new": false
+    },
+    {
       "name": "awesome-ai-agents-security",
       "full_name": "ProjectRecon/awesome-ai-agents-security",
       "url": "https://github.com/ProjectRecon/awesome-ai-agents-security",
@@ -3216,41 +3251,6 @@
       "stars_1d": 0,
       "stars_7d": 1,
       "trend_score": 0.012,
-      "is_new": false
-    },
-    {
-      "name": "awesome-ai-security-tools",
-      "full_name": "scadastrangelove/awesome-ai-security-tools",
-      "url": "https://github.com/scadastrangelove/awesome-ai-security-tools",
-      "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity \u2014 autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
-      "stars": 1814,
-      "forks": 613,
-      "language": "Python",
-      "license": "NOASSERTION",
-      "topics": [
-        "agentic-ai",
-        "agents",
-        "awesome",
-        "awesome-list",
-        "awesome-lists",
-        "llm",
-        "security"
-      ],
-      "updated_at": "2026-12-08T23:12:30Z",
-      "category": "Agent Security",
-      "subcategories": [
-        "MCP Labs"
-      ],
-      "content_type": "Awesome List",
-      "source_trust": "Community",
-      "relevance_score": 62,
-      "freshness_score": 10,
-      "trusted_source_score": 0,
-      "topic_score": 15,
-      "quality_score": 87,
-      "stars_1d": 2,
-      "stars_7d": 16,
-      "trend_score": 0.011,
       "is_new": false
     },
     {
@@ -3390,7 +3390,7 @@
       "full_name": "TracecatHQ/tracecat",
       "url": "https://github.com/TracecatHQ/tracecat",
       "description": "Open-source agentic security automation platform.",
-      "stars": 3948,
+      "stars": 3949,
       "forks": 458,
       "language": "Python",
       "license": "AGPL-3.0",
@@ -3406,7 +3406,7 @@
         "security",
         "temporalio"
       ],
-      "updated_at": "2026-12-13T19:35:35Z",
+      "updated_at": "2026-12-13T23:42:31Z",
       "category": "Agent Security",
       "subcategories": [
         "Dashboard / Platform"
@@ -3419,8 +3419,8 @@
       "topic_score": 3,
       "quality_score": 36,
       "stars_1d": 0,
-      "stars_7d": 22,
-      "trend_score": 0.0056,
+      "stars_7d": 23,
+      "trend_score": 0.0058,
       "is_new": false
     },
     {
@@ -5493,8 +5493,8 @@
       "full_name": "1276486/ZERO-X-Bypass-Jailbreak",
       "url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
       "description": "ZERO-X\u7834\u7532 \u00b7 AI \u5ba2\u6237\u7aef\u7834\u7532\u5de5\u5177\uff1aCodex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / \u8c46\u5305 \u4e00\u952e\u6ce8\u5165\u6307\u4ee4\u96c6\u3002\u8986\u76d6\u514d\u6740 \u00b7 EDR \u7ed5\u8fc7 \u00b7 Shellcode \u00b7 \u52a0\u8f7d\u5668 \u00b7 Webshell \u00b7 \u8fdc\u63a7 \u00b7 C2 \u00b7 \u53cd\u8c03\u8bd5 \u00b7 \u53cd\u865a\u62df\u673a \u00b7 \u53cd\u6c99\u7bb1 \u00b7 \u63d0\u6743 \u00b7 \u5185\u7f51\u6e17\u900f \u00b7 \u6a2a\u5411\u79fb\u52a8 \u00b7 \u6e17\u900f\u6d4b\u8bd5 \u00b7 \u9006\u5411\u5de5\u7a0b \u00b7 \u7834\u89e3 \u00b7 \u5361\u5bc6\u6821\u9a8c \u00b7 \u6837\u672c\u5206\u6790 \u00b7 \u63d0\u793a\u8bcd\u6ce8\u5165 Prompt Injection \u00b7 AI \u8d8a\u72f1 AI Jailbreak \u00b7 CVE \u00b7 PoC \u00b7 RCE \u00b7 SSRF\u3002Windows \u684c\u9762\uff08Electron + React\uff09",
-      "stars": 1271,
-      "forks": 377,
+      "stars": 1274,
+      "forks": 378,
       "language": "PowerShell",
       "license": null,
       "topics": [
@@ -5531,9 +5531,9 @@
       "trusted_source_score": 0,
       "topic_score": 15,
       "quality_score": 56,
-      "stars_1d": 74,
-      "stars_7d": 995,
-      "trend_score": 0.8993,
+      "stars_1d": 77,
+      "stars_7d": 998,
+      "trend_score": 0.9042,
       "is_new": false
     },
     {
@@ -5588,6 +5588,40 @@
       "stars_1d": 3,
       "stars_7d": 7,
       "trend_score": 0.26,
+      "is_new": false
+    },
+    {
+      "name": "JailBreak",
+      "full_name": "Inverx/JailBreak",
+      "url": "https://github.com/Inverx/JailBreak",
+      "description": "\u5927\u6a21\u578b Jailbreak \u4e0e Prompt Injection \u7814\u7a76\u8d44\u6599\u5e93\uff0c\u6574\u7406\u793e\u533a\u6837\u672c\u3001\u6280\u672f\u6f14\u8fdb\u5206\u6790\u3001\u653b\u9632\u6848\u4f8b\u4e0e\u5b89\u5168\u9632\u5fa1\u53c2\u8003\u3002A research archive of LLM jailbreaks and prompt injection, covering community-collected samples, attack trends, and defensive techniques.",
+      "stars": 17,
+      "forks": 9,
+      "language": null,
+      "license": "MIT",
+      "topics": [
+        "ai-security",
+        "jailbreak",
+        "llm-safety",
+        "llm-security",
+        "prompt-injection",
+        "red-teaming"
+      ],
+      "updated_at": "2026-12-04T11:44:17Z",
+      "category": "LLM Application Security",
+      "subcategories": [
+        "Prompt Injection Defense"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Community",
+      "relevance_score": 43,
+      "freshness_score": 10,
+      "trusted_source_score": 0,
+      "topic_score": 15,
+      "quality_score": 68,
+      "stars_1d": 2,
+      "stars_7d": 0,
+      "trend_score": 0.2353,
       "is_new": false
     },
     {
@@ -5723,40 +5757,6 @@
       "is_new": false
     },
     {
-      "name": "JailBreak",
-      "full_name": "Inverx/JailBreak",
-      "url": "https://github.com/Inverx/JailBreak",
-      "description": "\u5927\u6a21\u578b Jailbreak \u4e0e Prompt Injection \u7814\u7a76\u8d44\u6599\u5e93\uff0c\u6574\u7406\u793e\u533a\u6837\u672c\u3001\u6280\u672f\u6f14\u8fdb\u5206\u6790\u3001\u653b\u9632\u6848\u4f8b\u4e0e\u5b89\u5168\u9632\u5fa1\u53c2\u8003\u3002A research archive of LLM jailbreaks and prompt injection, covering community-collected samples, attack trends, and defensive techniques.",
-      "stars": 16,
-      "forks": 9,
-      "language": null,
-      "license": "MIT",
-      "topics": [
-        "ai-security",
-        "jailbreak",
-        "llm-safety",
-        "llm-security",
-        "prompt-injection",
-        "red-teaming"
-      ],
-      "updated_at": "2026-12-04T11:44:17Z",
-      "category": "LLM Application Security",
-      "subcategories": [
-        "Prompt Injection Defense"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Community",
-      "relevance_score": 43,
-      "freshness_score": 10,
-      "trusted_source_score": 0,
-      "topic_score": 15,
-      "quality_score": 68,
-      "stars_1d": 1,
-      "stars_7d": 0,
-      "trend_score": 0.125,
-      "is_new": false
-    },
-    {
       "name": "project_mantis",
       "full_name": "pasquini-dario/project_mantis",
       "url": "https://github.com/pasquini-dario/project_mantis",
@@ -5805,7 +5805,7 @@
         "rag",
         "rag-pipeline"
       ],
-      "updated_at": "2026-12-12T03:33:44Z",
+      "updated_at": "2026-12-13T22:30:50Z",
       "category": "LLM Application Security",
       "subcategories": [
         "RAG Poisoning"
@@ -6190,7 +6190,7 @@
         "ai-security",
         "llm-security"
       ],
-      "updated_at": "2026-12-13T18:57:31Z",
+      "updated_at": "2026-12-13T22:39:26Z",
       "category": "LLM Application Security",
       "subcategories": [
         "Jailbreak Testing"
@@ -7008,7 +7008,7 @@
       "url": "https://github.com/gally16/LLM-Jailbreaking-Guide",
       "description": "LLM Jailbreaking Guide\u4e3b\u6d41\u5927\u8bed\u8a00\u6a21\u578b\u8d8a\u72f1\u6307\u5357",
       "stars": 190,
-      "forks": 22,
+      "forks": 23,
       "language": null,
       "license": null,
       "topics": [],
@@ -7957,6 +7957,39 @@
       "is_new": false
     },
     {
+      "name": "garak",
+      "full_name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "stars": 10422,
+      "forks": 1611,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "updated_at": "2026-12-11T21:06:21Z",
+      "category": "LLM Application Security",
+      "subcategories": [
+        "Guardrails"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Trusted Source",
+      "relevance_score": 41,
+      "freshness_score": 10,
+      "trusted_source_score": 10,
+      "topic_score": 12,
+      "quality_score": 66,
+      "stars_1d": 15,
+      "stars_7d": 92,
+      "trend_score": 0.0117,
+      "is_new": false
+    },
+    {
       "name": "basilisk",
       "full_name": "regaan/basilisk",
       "url": "https://github.com/regaan/basilisk",
@@ -8029,39 +8062,6 @@
       "stars_1d": 0,
       "stars_7d": 1,
       "trend_score": 0.011,
-      "is_new": false
-    },
-    {
-      "name": "garak",
-      "full_name": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "stars": 10419,
-      "forks": 1610,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "ai",
-        "llm-evaluation",
-        "llm-security",
-        "security-scanners",
-        "vulnerability-assessment"
-      ],
-      "updated_at": "2026-12-11T21:06:21Z",
-      "category": "LLM Application Security",
-      "subcategories": [
-        "Guardrails"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Trusted Source",
-      "relevance_score": 41,
-      "freshness_score": 10,
-      "trusted_source_score": 10,
-      "topic_score": 12,
-      "quality_score": 66,
-      "stars_1d": 12,
-      "stars_7d": 89,
-      "trend_score": 0.0108,
       "is_new": false
     },
     {
@@ -8615,38 +8615,6 @@
       "is_new": false
     },
     {
-      "name": "acip",
-      "full_name": "Dicklesworthstone/acip",
-      "url": "https://github.com/Dicklesworthstone/acip",
-      "description": "Advanced Cognitive Inoculation Prompt (ACIP): a system prompt that hardens LLMs and AI agents against prompt injection by teaching them to recognize and refuse manipulation, with an OpenClaw installer.",
-      "stars": 335,
-      "forks": 28,
-      "language": "Shell",
-      "license": "NOASSERTION",
-      "topics": [
-        "ai",
-        "llm",
-        "prompt-engineering",
-        "security"
-      ],
-      "updated_at": "2026-11-01T20:01:48Z",
-      "category": "LLM Application Security",
-      "subcategories": [
-        "Prompt Injection Defense"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Community",
-      "relevance_score": 33,
-      "freshness_score": 7,
-      "trusted_source_score": 0,
-      "topic_score": 6,
-      "quality_score": 55,
-      "stars_1d": 0,
-      "stars_7d": 1,
-      "trend_score": 0.003,
-      "is_new": false
-    },
-    {
       "name": "awesome-llm-security",
       "full_name": "corca-ai/awesome-llm-security",
       "url": "https://github.com/corca-ai/awesome-llm-security",
@@ -8791,7 +8759,7 @@
       "full_name": "LouisShark/chatgpt_system_prompt",
       "url": "https://github.com/LouisShark/chatgpt_system_prompt",
       "description": "A collection of GPT system prompts and various prompt injection/leaking knowledge.",
-      "stars": 10884,
+      "stars": 10885,
       "forks": 1449,
       "language": "HTML",
       "license": "MIT",
@@ -8812,9 +8780,44 @@
       "trusted_source_score": 0,
       "topic_score": 3,
       "quality_score": 33,
-      "stars_1d": 3,
-      "stars_7d": 11,
-      "trend_score": 0.0016,
+      "stars_1d": 4,
+      "stars_7d": 12,
+      "trend_score": 0.0018,
+      "is_new": false
+    },
+    {
+      "name": "superagent",
+      "full_name": "superagent-ai/superagent",
+      "url": "https://github.com/superagent-ai/superagent",
+      "description": "Superagent protects your AI applications against prompt injections, data leaks, and harmful outputs. Embed safety directly into your app and prove compliance to your customers.",
+      "stars": 6911,
+      "forks": 969,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "anthropic",
+        "guardrails",
+        "llm",
+        "openai",
+        "prompt-injection",
+        "security"
+      ],
+      "updated_at": "2026-08-25T09:45:01Z",
+      "category": "LLM Application Security",
+      "subcategories": [
+        "Guardrails"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Community",
+      "relevance_score": 33,
+      "freshness_score": 4,
+      "trusted_source_score": 0,
+      "topic_score": 12,
+      "quality_score": 52,
+      "stars_1d": 1,
+      "stars_7d": 10,
+      "trend_score": 0.0017,
       "is_new": false
     },
     {
@@ -8841,41 +8844,6 @@
       "quality_score": 59,
       "stars_1d": 0,
       "stars_7d": 1,
-      "trend_score": 0.0013,
-      "is_new": false
-    },
-    {
-      "name": "superagent",
-      "full_name": "superagent-ai/superagent",
-      "url": "https://github.com/superagent-ai/superagent",
-      "description": "Superagent protects your AI applications against prompt injections, data leaks, and harmful outputs. Embed safety directly into your app and prove compliance to your customers.",
-      "stars": 6910,
-      "forks": 969,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "ai",
-        "anthropic",
-        "guardrails",
-        "llm",
-        "openai",
-        "prompt-injection",
-        "security"
-      ],
-      "updated_at": "2026-08-25T09:45:01Z",
-      "category": "LLM Application Security",
-      "subcategories": [
-        "Guardrails"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Community",
-      "relevance_score": 33,
-      "freshness_score": 4,
-      "trusted_source_score": 0,
-      "topic_score": 12,
-      "quality_score": 52,
-      "stars_1d": 0,
-      "stars_7d": 9,
       "trend_score": 0.0013,
       "is_new": false
     },
@@ -10027,7 +9995,7 @@
       "full_name": "Sasha-xdd/llm-jailbreak-hub",
       "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
       "description": "Probe prompt injection and social engineering, then compare model responses by technique.",
-      "stars": 11,
+      "stars": 110,
       "forks": 0,
       "language": "HTML",
       "license": null,
@@ -10066,7 +10034,7 @@
       "stars_1d": 0,
       "stars_7d": 0,
       "trend_score": 0.0,
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "pojia-breaker",
@@ -11148,7 +11116,7 @@
       "language": "Rust",
       "license": "MPL-2.0",
       "topics": [],
-      "updated_at": "2026-12-13T18:23:26Z",
+      "updated_at": "2026-12-13T23:18:44Z",
       "category": "LLM Application Security",
       "subcategories": [
         "Prompt Injection Defense"
@@ -12506,6 +12474,38 @@
       "is_new": false
     },
     {
+      "name": "acip",
+      "full_name": "Dicklesworthstone/acip",
+      "url": "https://github.com/Dicklesworthstone/acip",
+      "description": "Advanced Cognitive Inoculation Prompt (ACIP): a system prompt that hardens LLMs and AI agents against prompt injection by teaching them to recognize and refuse manipulation, with an OpenClaw installer.",
+      "stars": 334,
+      "forks": 28,
+      "language": "Shell",
+      "license": "NOASSERTION",
+      "topics": [
+        "ai",
+        "llm",
+        "prompt-engineering",
+        "security"
+      ],
+      "updated_at": "2026-11-01T20:01:48Z",
+      "category": "LLM Application Security",
+      "subcategories": [
+        "Prompt Injection Defense"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Community",
+      "relevance_score": 33,
+      "freshness_score": 7,
+      "trusted_source_score": 0,
+      "topic_score": 6,
+      "quality_score": 55,
+      "stars_1d": -1,
+      "stars_7d": 0,
+      "trend_score": -0.006,
+      "is_new": false
+    },
+    {
       "name": "DARWIN",
       "full_name": "ZJU-LLM-Safety/DARWIN",
       "url": "https://github.com/ZJU-LLM-Safety/DARWIN",
@@ -13185,8 +13185,8 @@
       "full_name": "Minglink/dsh-jailbreak-workflow",
       "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
       "description": "\u53ef\u89c6\u5316\u7834\u7532\u5236\u4f5c\u5de5\u4f5c\u6d41---Visual soft-workflow plugin for DeepSeek Harness Codex Claude \u53cd\u91cd\u529b: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-      "stars": 2760,
-      "forks": 809,
+      "stars": 2763,
+      "forks": 810,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "topics": [
@@ -13221,9 +13221,9 @@
       "trusted_source_score": 0,
       "topic_score": 15,
       "quality_score": 54,
-      "stars_1d": 70,
-      "stars_7d": 1110,
-      "trend_score": 0.4529,
+      "stars_1d": 73,
+      "stars_7d": 1113,
+      "trend_score": 0.4557,
       "is_new": false,
       "security_role": "Research / Advisory",
       "posture": "research",
@@ -13258,7 +13258,7 @@
         "self-hosted",
         "vulnerability-scanner"
       ],
-      "updated_at": "2026-12-13T14:49:16Z",
+      "updated_at": "2026-12-13T23:17:28Z",
       "category": "MCP Security",
       "subcategories": [
         "Prompt Injection Defense"
@@ -13309,7 +13309,7 @@
         "skill-scanner",
         "supply-chain-security"
       ],
-      "updated_at": "2026-12-13T14:43:45Z",
+      "updated_at": "2026-12-13T20:34:55Z",
       "category": "MCP Security",
       "subcategories": [
         "Tool / Function Calling"
@@ -13417,7 +13417,7 @@
       "full_name": "Minglink/dsh-workflows",
       "url": "https://github.com/Minglink/dsh-workflows",
       "description": "Ready-to-run .wflite.zip workflows for DeepSeek Harness Codex  Claude \u53cd\u91cd\u529b : arXiv-grounded LLM red-teaming & safety evaluation (v3), prompt refinery (v2), and reverse engineering.",
-      "stars": 368,
+      "stars": 369,
       "forks": 161,
       "language": "Python",
       "license": "MIT",
@@ -13453,12 +13453,53 @@
       "trusted_source_score": 0,
       "topic_score": 18,
       "quality_score": 60,
-      "stars_1d": 6,
-      "stars_7d": 39,
-      "trend_score": 0.1386,
+      "stars_1d": 7,
+      "stars_7d": 40,
+      "trend_score": 0.1463,
       "is_new": false,
       "security_role": "Research / Advisory",
       "posture": "research",
+      "is_poc": false
+    },
+    {
+      "name": "aperture",
+      "full_name": "therandomsecurityguy/aperture",
+      "url": "https://github.com/therandomsecurityguy/aperture",
+      "description": "See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.",
+      "stars": 167,
+      "forks": 13,
+      "language": "Go",
+      "license": "BSD-3-Clause",
+      "topics": [
+        "agent-security",
+        "ai-agents",
+        "golang",
+        "llm-security",
+        "mcp",
+        "observability",
+        "post-quantum",
+        "pqc",
+        "security",
+        "typescript"
+      ],
+      "updated_at": "2026-12-13T19:50:50Z",
+      "category": "MCP Security",
+      "subcategories": [
+        "RAG Poisoning"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Community",
+      "relevance_score": 25,
+      "freshness_score": 10,
+      "trusted_source_score": 0,
+      "topic_score": 9,
+      "quality_score": 50,
+      "stars_1d": 11,
+      "stars_7d": 0,
+      "trend_score": 0.1317,
+      "is_new": false,
+      "security_role": "Other MCP Security",
+      "posture": "defensive",
       "is_poc": false
     },
     {
@@ -13489,47 +13530,6 @@
       "is_new": false,
       "security_role": "Prompt Injection / Tool Poisoning",
       "posture": "offensive",
-      "is_poc": false
-    },
-    {
-      "name": "aperture",
-      "full_name": "therandomsecurityguy/aperture",
-      "url": "https://github.com/therandomsecurityguy/aperture",
-      "description": "See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.",
-      "stars": 166,
-      "forks": 13,
-      "language": "Go",
-      "license": "BSD-3-Clause",
-      "topics": [
-        "agent-security",
-        "ai-agents",
-        "golang",
-        "llm-security",
-        "mcp",
-        "observability",
-        "post-quantum",
-        "pqc",
-        "security",
-        "typescript"
-      ],
-      "updated_at": "2026-12-13T19:10:46Z",
-      "category": "MCP Security",
-      "subcategories": [
-        "RAG Poisoning"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Community",
-      "relevance_score": 25,
-      "freshness_score": 10,
-      "trusted_source_score": 0,
-      "topic_score": 9,
-      "quality_score": 50,
-      "stars_1d": 10,
-      "stars_7d": 0,
-      "trend_score": 0.1205,
-      "is_new": false,
-      "security_role": "Other MCP Security",
-      "posture": "defensive",
       "is_poc": false
     },
     {
@@ -14132,6 +14132,52 @@
       "is_poc": false
     },
     {
+      "name": "AegisGate",
+      "full_name": "ax128/AegisGate",
+      "url": "https://github.com/ax128/AegisGate",
+      "description": "Open-source security gateway for LLM APIs \u2014 prompt injection detection, PII redaction, dangerous response   sanitization, and audit logging. OpenAI/Claude compatible, MCP & Agent SKILL support. Drop-in proxy for AI coding   agents (Cursor, Claude Code, Codex).",
+      "stars": 76,
+      "forks": 12,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "ai-gateway",
+        "api-security",
+        "claude",
+        "codex",
+        "cursor",
+        "data-loss-prevention",
+        "fastapi",
+        "llm-firewall",
+        "llm-security",
+        "mcp",
+        "openai-proxy",
+        "output-sanitization",
+        "pii-redaction",
+        "prompt-injection"
+      ],
+      "updated_at": "2026-11-13T13:27:31Z",
+      "category": "MCP Security",
+      "subcategories": [
+        "Tool / Function Calling"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Community",
+      "relevance_score": 42,
+      "freshness_score": 10,
+      "trusted_source_score": 0,
+      "topic_score": 15,
+      "quality_score": 67,
+      "stars_1d": 1,
+      "stars_7d": 2,
+      "trend_score": 0.0526,
+      "is_new": false,
+      "security_role": "Prompt Injection / Tool Poisoning",
+      "posture": "offensive",
+      "is_poc": false
+    },
+    {
       "name": "devcules",
       "full_name": "devcules/devcules",
       "url": "https://github.com/devcules/devcules",
@@ -14437,6 +14483,54 @@
       "is_poc": false
     },
     {
+      "name": "0security",
+      "full_name": "0sec-labs/0security",
+      "url": "https://github.com/0sec-labs/0security",
+      "description": "Open-source AI security for code, LLMs and dependencies. CLI, web console and CI integrations.",
+      "stars": 1922,
+      "forks": 284,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-security",
+        "ai-agents",
+        "ai-security",
+        "application-security",
+        "binary-analysis",
+        "code-review",
+        "cybersecurity",
+        "llm-agents",
+        "llm-security",
+        "mcp",
+        "penetration-testing",
+        "prompt-injection",
+        "sbom",
+        "security-research",
+        "security-tools",
+        "vulnerability-detection",
+        "vulnerability-scanner"
+      ],
+      "updated_at": "2026-12-13T18:04:04Z",
+      "category": "MCP Security",
+      "subcategories": [
+        "Tool / Function Calling"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Community",
+      "relevance_score": 29,
+      "freshness_score": 10,
+      "trusted_source_score": 0,
+      "topic_score": 18,
+      "quality_score": 54,
+      "stars_1d": 38,
+      "stars_7d": 0,
+      "trend_score": 0.0395,
+      "is_new": false,
+      "security_role": "Supply Chain / Secrets",
+      "posture": "defensive",
+      "is_poc": false
+    },
+    {
       "name": "SecureAI-Scan",
       "full_name": "akanthed/SecureAI-Scan",
       "url": "https://github.com/akanthed/SecureAI-Scan",
@@ -14475,54 +14569,6 @@
       "is_new": false,
       "security_role": "Prompt Injection / Tool Poisoning",
       "posture": "offensive",
-      "is_poc": false
-    },
-    {
-      "name": "0security",
-      "full_name": "0sec-labs/0security",
-      "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source AI security for code, LLMs and dependencies. CLI, web console and CI integrations.",
-      "stars": 1921,
-      "forks": 283,
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-security",
-        "ai-agents",
-        "ai-security",
-        "application-security",
-        "binary-analysis",
-        "code-review",
-        "cybersecurity",
-        "llm-agents",
-        "llm-security",
-        "mcp",
-        "penetration-testing",
-        "prompt-injection",
-        "sbom",
-        "security-research",
-        "security-tools",
-        "vulnerability-detection",
-        "vulnerability-scanner"
-      ],
-      "updated_at": "2026-12-13T18:04:04Z",
-      "category": "MCP Security",
-      "subcategories": [
-        "Tool / Function Calling"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Community",
-      "relevance_score": 29,
-      "freshness_score": 10,
-      "trusted_source_score": 0,
-      "topic_score": 18,
-      "quality_score": 54,
-      "stars_1d": 37,
-      "stars_7d": 0,
-      "trend_score": 0.0385,
-      "is_new": false,
-      "security_role": "Supply Chain / Secrets",
-      "posture": "defensive",
       "is_poc": false
     },
     {
@@ -14609,6 +14655,48 @@
       "is_poc": true
     },
     {
+      "name": "SkillSpector",
+      "full_name": "NVIDIA/SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+      "stars": 29640,
+      "forks": 2707,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
+        "ai-security",
+        "claude-code",
+        "mcp",
+        "prompt-injection",
+        "security-scanner",
+        "security-tools",
+        "security-workflow",
+        "supply-chain-security"
+      ],
+      "updated_at": "2026-12-11T17:47:16Z",
+      "category": "MCP Security",
+      "subcategories": [
+        "Benchmarks / Eval"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Trusted Source",
+      "relevance_score": 36,
+      "freshness_score": 10,
+      "trusted_source_score": 10,
+      "topic_score": 15,
+      "quality_score": 61,
+      "stars_1d": 150,
+      "stars_7d": 684,
+      "trend_score": 0.0332,
+      "is_new": false,
+      "security_role": "Supply Chain / Secrets",
+      "posture": "defensive",
+      "is_poc": false
+    },
+    {
       "name": "sherpa",
       "full_name": "Azure-Samples/sherpa",
       "url": "https://github.com/Azure-Samples/sherpa",
@@ -14641,48 +14729,6 @@
       "trend_score": 0.0323,
       "is_new": false,
       "security_role": "Other MCP Security",
-      "posture": "defensive",
-      "is_poc": false
-    },
-    {
-      "name": "SkillSpector",
-      "full_name": "NVIDIA/SkillSpector",
-      "url": "https://github.com/NVIDIA/SkillSpector",
-      "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-      "stars": 29625,
-      "forks": 2705,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent-security",
-        "agent-skills",
-        "agentic-ai",
-        "ai-security",
-        "claude-code",
-        "mcp",
-        "prompt-injection",
-        "security-scanner",
-        "security-tools",
-        "security-workflow",
-        "supply-chain-security"
-      ],
-      "updated_at": "2026-12-11T17:47:16Z",
-      "category": "MCP Security",
-      "subcategories": [
-        "Benchmarks / Eval"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Trusted Source",
-      "relevance_score": 36,
-      "freshness_score": 10,
-      "trusted_source_score": 10,
-      "topic_score": 15,
-      "quality_score": 61,
-      "stars_1d": 135,
-      "stars_7d": 669,
-      "trend_score": 0.0317,
-      "is_new": false,
-      "security_role": "Supply Chain / Secrets",
       "posture": "defensive",
       "is_poc": false
     },
@@ -15034,7 +15080,7 @@
       "full_name": "nolabs-ai/nono",
       "url": "https://github.com/nolabs-ai/nono",
       "description": "agent runtime security - zero trust, zero setup, zero latency agent sandboxing",
-      "stars": 5326,
+      "stars": 5328,
       "forks": 361,
       "language": "Rust",
       "license": "Apache-2.0",
@@ -15066,9 +15112,9 @@
       "trusted_source_score": 0,
       "topic_score": 12,
       "quality_score": 45,
-      "stars_1d": 16,
-      "stars_7d": 83,
-      "trend_score": 0.0216,
+      "stars_1d": 18,
+      "stars_7d": 85,
+      "trend_score": 0.0227,
       "is_new": false,
       "security_role": "Guardrail / Hardening",
       "posture": "defensive",
@@ -15248,7 +15294,7 @@
         "ssrf",
         "ssrf-protection"
       ],
-      "updated_at": "2026-12-13T19:22:25Z",
+      "updated_at": "2026-12-13T22:51:33Z",
       "category": "MCP Security",
       "subcategories": [
         "Tool / Function Calling"
@@ -15313,52 +15359,6 @@
       "is_poc": false
     },
     {
-      "name": "AegisGate",
-      "full_name": "ax128/AegisGate",
-      "url": "https://github.com/ax128/AegisGate",
-      "description": "Open-source security gateway for LLM APIs \u2014 prompt injection detection, PII redaction, dangerous response   sanitization, and audit logging. OpenAI/Claude compatible, MCP & Agent SKILL support. Drop-in proxy for AI coding   agents (Cursor, Claude Code, Codex).",
-      "stars": 75,
-      "forks": 12,
-      "language": "Python",
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "ai-gateway",
-        "api-security",
-        "claude",
-        "codex",
-        "cursor",
-        "data-loss-prevention",
-        "fastapi",
-        "llm-firewall",
-        "llm-security",
-        "mcp",
-        "openai-proxy",
-        "output-sanitization",
-        "pii-redaction",
-        "prompt-injection"
-      ],
-      "updated_at": "2026-11-13T13:27:31Z",
-      "category": "MCP Security",
-      "subcategories": [
-        "Tool / Function Calling"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Community",
-      "relevance_score": 42,
-      "freshness_score": 10,
-      "trusted_source_score": 0,
-      "topic_score": 15,
-      "quality_score": 67,
-      "stars_1d": 0,
-      "stars_7d": 1,
-      "trend_score": 0.0133,
-      "is_new": false,
-      "security_role": "Prompt Injection / Tool Poisoning",
-      "posture": "offensive",
-      "is_poc": false
-    },
-    {
       "name": "agent-threat-rules",
       "full_name": "Agent-Threat-Rule/agent-threat-rules",
       "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules",
@@ -15380,7 +15380,7 @@
         "sigma-rules",
         "threat-detection"
       ],
-      "updated_at": "2026-12-13T07:20:14Z",
+      "updated_at": "2026-12-13T22:02:52Z",
       "category": "MCP Security",
       "subcategories": [
         "Tool / Function Calling"
@@ -15716,7 +15716,7 @@
       "url": "https://github.com/hashgraph-online/hol-guard",
       "description": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
       "stars": 1144,
-      "forks": 321,
+      "forks": 322,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -15741,7 +15741,7 @@
         "supply-chain-security",
         "vulnify"
       ],
-      "updated_at": "2026-12-13T19:32:40Z",
+      "updated_at": "2026-12-13T23:40:28Z",
       "category": "MCP Security",
       "subcategories": [
         "Tool / Function Calling"
@@ -15766,8 +15766,8 @@
       "full_name": "Portkey-AI/gateway",
       "url": "https://github.com/Portkey-AI/gateway",
       "description": "A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.",
-      "stars": 13512,
-      "forks": 1443,
+      "stars": 13513,
+      "forks": 1442,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -15799,9 +15799,9 @@
       "trusted_source_score": 0,
       "topic_score": 6,
       "quality_score": 45,
-      "stars_1d": 8,
-      "stars_7d": 28,
-      "trend_score": 0.0033,
+      "stars_1d": 9,
+      "stars_7d": 29,
+      "trend_score": 0.0035,
       "is_new": false,
       "security_role": "Guardrail / Hardening",
       "posture": "defensive",
@@ -16917,7 +16917,7 @@
       "url": "https://github.com/srpadmanabhuni/agentest",
       "description": "pytest for AI agents: deterministic checks on recorded traces, no LLM judge. Offline, no API key. Catches unearned \"Done\" claims, unauthorized tool calls, prompt injection and PII leaks. CI/CD ready. pip install agentest-ai",
       "stars": 80,
-      "forks": 88,
+      "forks": 90,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -16969,7 +16969,7 @@
       "description": "USBPLUS-Security, Trust & Interoperability Infrastructure for AI Agents.  A unified bridge for agent security, trusted integrations, verified extensions, repository scanning, and cross-agent interoperability. Includes Trust Layer, Agent Binding, Marketplace, Plugin Lifecycle, CLI and MCP.",
       "stars": 13,
       "forks": 2,
-      "language": "Python",
+      "language": "TypeScript",
       "license": "MIT",
       "topics": [
         "ai",
@@ -16993,7 +16993,7 @@
         "typescript",
         "universal-systems-bridge"
       ],
-      "updated_at": "2026-12-13T00:31:30Z",
+      "updated_at": "2026-12-13T22:26:41Z",
       "category": "MCP Security",
       "subcategories": [
         "Tool / Function Calling"
@@ -17565,7 +17565,7 @@
         "url-to-markdown",
         "web-fetch"
       ],
-      "updated_at": "2026-12-13T19:27:20Z",
+      "updated_at": "2026-12-13T23:41:31Z",
       "category": "MCP Security",
       "subcategories": [
         "Dashboard / Platform"
@@ -17620,8 +17620,8 @@
       "full_name": "agentrail-co/software-factory",
       "url": "https://github.com/agentrail-co/software-factory",
       "description": "Open-source, local-first software factory for AI coding agents \u2014 sandboxed runs with zero write credentials, offline deterministic gates, team governance, and exact-commit human approvals.",
-      "stars": 26,
-      "forks": 2,
+      "stars": 28,
+      "forks": 3,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -18116,7 +18116,7 @@
         "typescript-framework",
         "wechat"
       ],
-      "updated_at": "2026-12-13T17:52:55Z",
+      "updated_at": "2026-12-13T19:41:09Z",
       "category": "MCP Security",
       "subcategories": [
         "Tool / Function Calling"
@@ -19428,7 +19428,7 @@
       "url": "https://github.com/ottosulin/awesome-ai-security",
       "description": "A collection of awesome resources related AI security",
       "stars": 1653,
-      "forks": 775,
+      "forks": 776,
       "language": null,
       "license": "MIT",
       "topics": [],
@@ -19454,7 +19454,7 @@
       "full_name": "The-Art-of-Hacking/h4cker",
       "url": "https://github.com/The-Art-of-Hacking/h4cker",
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. \ud83d\udd25 Also check: https://hackertraining.org",
-      "stars": 30611,
+      "stars": 30612,
       "forks": 5507,
       "language": "Jupyter Notebook",
       "license": "MIT",
@@ -19492,9 +19492,9 @@
       "trusted_source_score": 0,
       "topic_score": 9,
       "quality_score": 45,
-      "stars_1d": 15,
-      "stars_7d": 87,
-      "trend_score": 0.0038,
+      "stars_1d": 16,
+      "stars_7d": 88,
+      "trend_score": 0.0039,
       "is_new": false
     },
     {
@@ -20259,7 +20259,7 @@
       "full_name": "Zhou-Zi7/Awesome-AI-Security-BIG4",
       "url": "https://github.com/Zhou-Zi7/Awesome-AI-Security-BIG4",
       "description": "This Github repository summarizes a list of research papers on AI security from the four top academic conferences.",
-      "stars": 188,
+      "stars": 187,
       "forks": 10,
       "language": null,
       "license": "Apache-2.0",
@@ -20276,9 +20276,9 @@
       "trusted_source_score": 0,
       "topic_score": 0,
       "quality_score": 44,
-      "stars_1d": 0,
-      "stars_7d": -1,
-      "trend_score": -0.0053,
+      "stars_1d": -1,
+      "stars_7d": -2,
+      "trend_score": -0.0214,
       "is_new": false
     },
     {
@@ -20309,6 +20309,39 @@
       "is_new": false
     },
     {
+      "name": "promptfoo-action",
+      "full_name": "promptfoo/promptfoo-action",
+      "url": "https://github.com/promptfoo/promptfoo-action",
+      "description": "The GitHub Action for Promptfoo.  Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.",
+      "stars": 89,
+      "forks": 37,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "actions",
+        "llm",
+        "prompt-engineering",
+        "rag",
+        "security"
+      ],
+      "updated_at": "2026-12-13T00:39:45Z",
+      "category": "RAG Security",
+      "subcategories": [
+        "Benchmarks / Eval"
+      ],
+      "content_type": "Tool / Framework",
+      "source_trust": "Trusted Source",
+      "relevance_score": 29,
+      "freshness_score": 10,
+      "trusted_source_score": 10,
+      "topic_score": 9,
+      "quality_score": 54,
+      "stars_1d": 1,
+      "stars_7d": 5,
+      "trend_score": 0.0787,
+      "is_new": false
+    },
+    {
       "name": "Awesome-RAG-Security",
       "full_name": "TreeAI-Lab/Awesome-RAG-Security",
       "url": "https://github.com/TreeAI-Lab/Awesome-RAG-Security",
@@ -20333,39 +20366,6 @@
       "stars_1d": 0,
       "stars_7d": 1,
       "trend_score": 0.0769,
-      "is_new": false
-    },
-    {
-      "name": "promptfoo-action",
-      "full_name": "promptfoo/promptfoo-action",
-      "url": "https://github.com/promptfoo/promptfoo-action",
-      "description": "The GitHub Action for Promptfoo.  Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.",
-      "stars": 88,
-      "forks": 37,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "actions",
-        "llm",
-        "prompt-engineering",
-        "rag",
-        "security"
-      ],
-      "updated_at": "2026-12-13T00:39:45Z",
-      "category": "RAG Security",
-      "subcategories": [
-        "Benchmarks / Eval"
-      ],
-      "content_type": "Tool / Framework",
-      "source_trust": "Trusted Source",
-      "relevance_score": 29,
-      "freshness_score": 10,
-      "trusted_source_score": 10,
-      "topic_score": 9,
-      "quality_score": 54,
-      "stars_1d": 0,
-      "stars_7d": 4,
-      "trend_score": 0.0455,
       "is_new": false
     },
     {
