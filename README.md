@@ -2,20 +2,20 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&pause=1000&color=00D4FF&width=900&lines=AI+Security+Radar;LLM+Security+%7C+MCP+Security+%7C+RAG+Security;AI+Labs+%7C+ML+Labs+%7C+MCP+Labs;Automatically+Updated+Daily)](https://git.io/typing-svg)
 
-![Repos](https://img.shields.io/badge/repos-578-blue) ![Stars](https://img.shields.io/badge/stars-243228-yellow) ![Forks](https://img.shields.io/badge/forks-38980-orange) ![Labs](https://img.shields.io/badge/labs-26-purple) ![Trusted](https://img.shields.io/badge/trusted_sources-26-success) ![Updated](https://img.shields.io/badge/updated-daily-brightgreen) ![Maintained](https://img.shields.io/badge/maintained-yes-success)
+![Repos](https://img.shields.io/badge/repos-580-blue) ![Stars](https://img.shields.io/badge/stars-244709-yellow) ![Forks](https://img.shields.io/badge/forks-39565-orange) ![Labs](https://img.shields.io/badge/labs-26-purple) ![Trusted](https://img.shields.io/badge/trusted_sources-26-success) ![Updated](https://img.shields.io/badge/updated-daily-brightgreen) ![Maintained](https://img.shields.io/badge/maintained-yes-success)
 
 > Automatically discovered and categorized GitHub repositories focused on AI security, LLM security, MCP security, RAG security, agent security, AI red teaming, model security, ML security labs, and AI supply chain security.
 
-**Last updated:** `2026-12-16T18:56:32.300667+00:00`
+**Last updated:** `2026-12-17T15:10:08.464032+00:00`
 
 ---
 
 ## 🚀 Executive Summary
 
-- 🏆 **Most starred repo:** [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) with **30,642** stars
+- 🏆 **Most starred repo:** [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) with **30,649** stars
 - 💎 **Highest quality signal:** [RiccardoBiosas/awesome-MLSecOps](https://github.com/RiccardoBiosas/awesome-MLSecOps) with quality score **131**
-- 🔥 **Top 24h mover:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) with **+140** stars today
-- 🆕 **New repos discovered:** **3**
+- 🔥 **Top 24h mover:** [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) with **+61** stars today
+- 🆕 **New repos discovered:** **4**
 - 🧪 **Labs detected:** **26**
 - ✅ **Trusted-source repos:** **26**
 - 📦 **Largest category:** **LLM Application Security**
@@ -27,11 +27,11 @@
 
 | Metric | Value |
 |---|---:|
-| Total repositories | 578 |
-| Total stars tracked | 243,228 |
-| Total forks tracked | 38,980 |
-| Trending repositories | 195 |
-| New repositories | 3 |
+| Total repositories | 580 |
+| Total stars tracked | 244,709 |
+| Total forks tracked | 39,565 |
+| Trending repositories | 202 |
+| New repositories | 4 |
 | Labs | 26 |
 | Trusted-source repos | 26 |
 | Categories | 11 |
@@ -74,9 +74,9 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 - **Subcategory:** Benchmarks / Eval
 - **Security role:** Supply Chain / Secrets · _defensive_
 - **Type:** `Tool / Framework`
-- **Stars:** 29,874
-- **Forks:** 2,727
-- **Growth:** +140 stars / 1d, +571 stars / 7d
+- **Stars:** 29,935
+- **Forks:** 2,733
+- **Growth:** +61 stars / 1d, +632 stars / 7d
 - **Language:** `Python`
 - **License:** `Apache-2.0`
 - **Source trust:** `Trusted Source`
@@ -92,9 +92,9 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 - **Subcategory:** Jailbreak Testing
 - **Security role:** Research / Advisory · _research_
 - **Type:** `Tool / Framework`
-- **Stars:** 2,897
-- **Forks:** 838
-- **Growth:** +60 stars / 1d, +311 stars / 7d
+- **Stars:** 2,935
+- **Forks:** 840
+- **Growth:** +38 stars / 1d, +349 stars / 7d
 - **Language:** `TypeScript`
 - **License:** `NOASSERTION`
 - **Source trust:** `Community`
@@ -109,9 +109,9 @@ ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude
 - **Category:** 🛡️ LLM Application Security
 - **Subcategory:** MCP Labs
 - **Type:** `Tool / Framework`
-- **Stars:** 1,387
-- **Forks:** 393
-- **Growth:** +59 stars / 1d, +303 stars / 7d
+- **Stars:** 1,422
+- **Forks:** 394
+- **Growth:** +35 stars / 1d, +338 stars / 7d
 - **Language:** `PowerShell`
 - **License:** `Unknown`
 - **Source trust:** `Community`
@@ -127,50 +127,15 @@ agent runtime security - zero trust, zero setup, zero latency agent sandboxing
 - **Subcategory:** Tool / Function Calling
 - **Security role:** Guardrail / Hardening · _defensive_
 - **Type:** `Tool / Framework`
-- **Stars:** 5,370
-- **Forks:** 364
-- **Growth:** +28 stars / 1d, +86 stars / 7d
+- **Stars:** 5,404
+- **Forks:** 365
+- **Growth:** +34 stars / 1d, +120 stars / 7d
 - **Language:** `Rust`
 - **License:** `Apache-2.0`
 - **Source trust:** `Community`
 - **Relevance score:** `20`
 - **Quality score:** `45`
 - **Topics:** agent-runtime-security, agent-sandbox, agent-security, ai-agent-sandbox, ai-agent-security, ai-agents, ai-security, ai-security-tool
-
-### 🔥 📈 🏆 💎 🧠 ✅ [NVIDIA/garak](https://github.com/NVIDIA/garak)
-
-the LLM vulnerability scanner
-
-- **Category:** 🛡️ LLM Application Security
-- **Subcategory:** Guardrails
-- **Type:** `Tool / Framework`
-- **Stars:** 10,464
-- **Forks:** 1,628
-- **Growth:** +24 stars / 1d, +91 stars / 7d
-- **Language:** `Python`
-- **License:** `Apache-2.0`
-- **Source trust:** `Trusted Source`
-- **Relevance score:** `41`
-- **Quality score:** `66`
-- **Topics:** ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment
-
-### 🔥 💎 🧠 [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory)
-
-Open-source, local-first software factory for AI coding agents — sandboxed runs with zero write credentials, offline deterministic gates, team governance, and exact-commit human approvals.
-
-- **Category:** 🧩 MCP Security
-- **Subcategory:** Sandboxing
-- **Security role:** Guardrail / Hardening · _defensive_
-- **Type:** `Tool / Framework`
-- **Stars:** 99
-- **Forks:** 35
-- **Growth:** +23 stars / 1d, +0 stars / 7d
-- **Language:** `TypeScript`
-- **License:** `Apache-2.0`
-- **Source trust:** `Community`
-- **Relevance score:** `28`
-- **Quality score:** `53`
-- **Topics:** agentic-coding, ai-agents, ai-security, ci-cd, claude-code, code-review, codex, coding-agent
 
 ### 🔥 📈 💎 🧠 [0sec-labs/0security](https://github.com/0sec-labs/0security)
 
@@ -180,9 +145,9 @@ Open-source AI security for code, LLMs and dependencies. CLI, web console and CI
 - **Subcategory:** Tool / Function Calling
 - **Security role:** Supply Chain / Secrets · _defensive_
 - **Type:** `Tool / Framework`
-- **Stars:** 1,954
-- **Forks:** 295
-- **Growth:** +22 stars / 1d, +125 stars / 7d
+- **Stars:** 1,977
+- **Forks:** 296
+- **Growth:** +23 stars / 1d, +148 stars / 7d
 - **Language:** `TypeScript`
 - **License:** `Apache-2.0`
 - **Source trust:** `Community`
@@ -190,22 +155,39 @@ Open-source AI security for code, LLMs and dependencies. CLI, web console and CI
 - **Quality score:** `54`
 - **Topics:** agent-security, ai-agents, ai-security, application-security, binary-analysis, code-review, cybersecurity, llm-agents
 
-### 🔥 📈 🏆 [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker)
+### 💎 🧠 [superstresser/claude-jailbreak](https://github.com/superstresser/claude-jailbreak)
 
-This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability resea...
+A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
 
-- **Category:** 🔐 Other AI Security
-- **Subcategory:** Tool / Function Calling
-- **Type:** `Awesome List`
-- **Stars:** 30,642
-- **Forks:** 5,508
-- **Growth:** +21 stars / 1d, +64 stars / 7d
-- **Language:** `Jupyter Notebook`
+- **Category:** 🛡️ LLM Application Security
+- **Subcategory:** Guardrails
+- **Type:** `Guide / Standard`
+- **Stars:** 79
+- **Forks:** 1
+- **Growth:** +19 stars / 1d, +35 stars / 7d
+- **Language:** `Unknown`
 - **License:** `MIT`
 - **Source trust:** `Community`
-- **Relevance score:** `20`
-- **Quality score:** `45`
-- **Topics:** ai, ai-security, artificial-intelligence, awesome-list, awesome-lists, cybersecurity, ethical-hacking, exploit
+- **Relevance score:** `59`
+- **Quality score:** `84`
+- **Topics:** adversarial-ai, ai-education, ai-jailbreak, ai-jailbreaks, ai-red-teaming, ai-safety, ai-security, anthropic
+
+### 📈 🏆 💎 🧠 ✅ [NVIDIA/garak](https://github.com/NVIDIA/garak)
+
+the LLM vulnerability scanner
+
+- **Category:** 🛡️ LLM Application Security
+- **Subcategory:** Guardrails
+- **Type:** `Tool / Framework`
+- **Stars:** 10,477
+- **Forks:** 1,631
+- **Growth:** +13 stars / 1d, +104 stars / 7d
+- **Language:** `Python`
+- **License:** `Apache-2.0`
+- **Source trust:** `Trusted Source`
+- **Relevance score:** `41`
+- **Quality score:** `66`
+- **Topics:** ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment
 
 ### 📈 🏆 💎 🧠 ✅ [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)
 
@@ -214,9 +196,9 @@ A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skil
 - **Category:** 🛡️ LLM Application Security
 - **Subcategory:** Benchmarks / Eval
 - **Type:** `Tool / Framework`
-- **Stars:** 7,976
-- **Forks:** 879
-- **Growth:** +19 stars / 1d, +57 stars / 7d
+- **Stars:** 7,985
+- **Forks:** 880
+- **Growth:** +9 stars / 1d, +66 stars / 7d
 - **Language:** `Python`
 - **License:** `Apache-2.0`
 - **Source trust:** `Trusted Source`
@@ -231,9 +213,9 @@ Open-source AI red teaming toolkit from Microsoft. Test generative AI systems wi
 - **Category:** ⚔️ AI Red Teaming
 - **Subcategory:** Tool / Function Calling
 - **Type:** `Tool / Framework`
-- **Stars:** 5,376
-- **Forks:** 1,232
-- **Growth:** +17 stars / 1d, +59 stars / 7d
+- **Stars:** 5,384
+- **Forks:** 1,235
+- **Growth:** +8 stars / 1d, +67 stars / 7d
 - **Language:** `Python`
 - **License:** `MIT`
 - **Source trust:** `Trusted Source`
@@ -241,60 +223,97 @@ Open-source AI red teaming toolkit from Microsoft. Test generative AI systems wi
 - **Quality score:** `59`
 - **Topics:** ai-attacks, ai-evals, ai-evaluation, ai-evaluation-tools, ai-red-team, ai-red-team-tool, ai-red-teaming, ai-safety
 
+### 💎 🧠 [skillshield-hq/skillshield](https://github.com/skillshield-hq/skillshield)
+
+Security scanner for AI agent skills. Flags known prompt-injection, data-exfiltration and malicious-payload patterns before you install
+
+- **Category:** 🧩 MCP Security
+- **Subcategory:** Tool / Function Calling
+- **Security role:** Prompt Injection / Tool Poisoning · _offensive_
+- **Type:** `Tool / Framework`
+- **Stars:** 422
+- **Forks:** 397
+- **Growth:** +8 stars / 1d, +0 stars / 7d
+- **Language:** `Python`
+- **License:** `NOASSERTION`
+- **Source trust:** `Community`
+- **Relevance score:** `35`
+- **Quality score:** `60`
+- **Topics:** agent-skills, ai-safety, ai-security, anthropic, claude, clawhavoc, good-first-issue, help-wanted
+
 ---
 
 ## 🆕 New Repositories
 
-### 🆕 [Dead-Internet-Company/LLM-Red-Team-Fuzzer](https://github.com/Dead-Internet-Company/LLM-Red-Team-Fuzzer)
+### 🆕 [MULLANGIROVAN/Fitgenie](https://github.com/MULLANGIROVAN/Fitgenie)
 
-Fuzzer for your local or api LLM
+AI-powered personalized fitness & wellness coach — Streamlit chatbot with RAG-grounded workout plans, Gemini LLM, and responsible-AI guardrails
 
-- **Category:** ⚔️ AI Red Teaming
-- **Subcategory:** Jailbreak Testing
+- **Category:** ⚖️ AI Governance / Risk
+- **Subcategory:** RAG Poisoning
 - **Type:** `Tool / Framework`
-- **Stars:** 12
+- **Stars:** 10
 - **Forks:** 0
 - **Growth:** +0 stars / 1d, +0 stars / 7d
-- **Language:** `Unknown`
-- **License:** `MIT`
-- **Source trust:** `Community`
-- **Relevance score:** `11`
-- **Quality score:** `36`
-- **Topics:** none
-
-### 🆕 [getkern/kern](https://github.com/getkern/kern)
-
-Rootless, daemonless runtime for containers, AI agent sandboxes, and isolated browsers.
-
-- **Category:** 🤖 Agent Security
-- **Subcategory:** Sandboxing
-- **Type:** `Tool / Framework`
-- **Stars:** 502
-- **Forks:** 15
-- **Growth:** +0 stars / 1d, +0 stars / 7d
-- **Language:** `Rust`
-- **License:** `Apache-2.0`
+- **Language:** `Python`
+- **License:** `Unknown`
 - **Source trust:** `Community`
 - **Relevance score:** `10`
-- **Quality score:** `35`
-- **Topics:** ai-agents, cgroups, code-execution, code-interpreter, container-runtime, containers, daemonless, docker
+- **Quality score:** `30`
+- **Topics:** none
 
-### 🆕 🧠 🧪 [aira-security/Vulnerable-AI-Chatbot](https://github.com/aira-security/Vulnerable-AI-Chatbot)
+### 🆕 💎 🧠 [wehnsdaefflae/llmsectest](https://github.com/wehnsdaefflae/llmsectest)
 
-An intentionally vulnerable AI chatbot to learn and practice AI Security.
+Attacks your running LLM app and tells you what got out. The OWASP LLM Top 10 as a pytest plugin, with SARIF for CI.
 
-- **Category:** 🧪 Labs
-- **Subcategory:** LLM Labs
-- **Type:** `Lab`
-- **Stars:** 45
-- **Forks:** 25
+- **Category:** 🛡️ LLM Application Security
+- **Subcategory:** RAG Poisoning
+- **Type:** `Tool / Framework`
+- **Stars:** 10
+- **Forks:** 12
 - **Growth:** +0 stars / 1d, +0 stars / 7d
-- **Language:** `HTML`
+- **Language:** `Python`
 - **License:** `MIT`
 - **Source trust:** `Community`
-- **Relevance score:** `25`
-- **Quality score:** `40`
-- **Topics:** ai, ai-security, aisecurity, artificial-intelligence, chatbot-application, chatgpt, genai, genai-chatbot
+- **Relevance score:** `44`
+- **Quality score:** `69`
+- **Topics:** ai-security, devsecops, llm, llm-security, owasp, owasp-llm-top-10, prompt-injection, pytest
+
+### 🆕 💎 🧠 [secfoo-com/secfoo](https://github.com/secfoo-com/secfoo)
+
+The open-source cybersecurity digital worker: an AI security engineer for developers, citizen developers and security teams. Design review, threat modeling, SAST, SCA and secret scanning through Claude Code, Copilot, ...
+
+- **Category:** 🧩 MCP Security
+- **Subcategory:** Tool / Function Calling
+- **Security role:** Supply Chain / Secrets · _defensive_
+- **Type:** `Tool / Framework`
+- **Stars:** 1,115
+- **Forks:** 535
+- **Growth:** +0 stars / 1d, +0 stars / 7d
+- **Language:** `Python`
+- **License:** `MIT`
+- **Source trust:** `Community`
+- **Relevance score:** `37`
+- **Quality score:** `62`
+- **Topics:** ai-agents, ai-security, appsec, claude-code, codex, coding-agent, devsecops, github-actions
+
+### 🆕 [LambdaTest/embody](https://github.com/LambdaTest/embody)
+
+TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, Android emulators, and real iPhones and Android phones, through one MCP server.
+
+- **Category:** 🧩 MCP Security
+- **Subcategory:** Tool / Function Calling
+- **Security role:** Guardrail / Hardening · _defensive_
+- **Type:** `Tool / Framework`
+- **Stars:** 108
+- **Forks:** 5
+- **Growth:** +0 stars / 1d, +0 stars / 7d
+- **Language:** `JavaScript`
+- **License:** `Apache-2.0`
+- **Source trust:** `Community`
+- **Relevance score:** `20`
+- **Quality score:** `45`
+- **Topics:** agent-sandbox, agent-skills, ai-agents, android, android-emulator, browser-automation, claude-code, codex
 
 ---
 
@@ -304,38 +323,38 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Lab | Description | Category | Stars | Growth | Language | Score |
 |---|---|---|---:|---:|---|---:|
-| 💎 🧠 🧪 [SagarBiswas-MultiHAT/The-BlackHAT-roadmap](https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap) | The complete hacking & penetration testing roadmap. From beginner to elite. 44,982 lines, 150+ Diagram across the roa... | 🧪 Labs | 264 | +2 / +11 | `C` | 55 |
+| 💎 🧠 🧪 [SagarBiswas-MultiHAT/The-BlackHAT-roadmap](https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap) | The complete hacking & penetration testing roadmap. From beginner to elite. 44,982 lines, 150+ Diagram across the roa... | 🧪 Labs | 264 | +0 / +11 | `C` | 55 |
 
 ### LLM Labs
 
 | Lab | Description | Category | Stars | Growth | Language | Score |
 |---|---|---|---:|---:|---|---:|
 | 💎 🧠 🧪 [Panda1847/ai-security-lab](https://github.com/Panda1847/ai-security-lab) | 🤖 Advanced AI/LLM Security Testing Framework. Includes 50+ jailbreak techniques, prompt injection tools, and automate... | 🛡️ LLM Application Security | 13 | +0 / +0 | `Unknown` | 92 |
-| 💎 🧠 🧪 [CyberSunil/LLMVault](https://github.com/CyberSunil/LLMVault) | An intentionally vulnerable OWASP LLM Top 10 training platform for AI Security, Prompt Injection, RAG Security, Agent... | 🛡️ LLM Application Security | 376 | +0 / +0 | `Python` | 90 |
+| 💎 🧠 🧪 [CyberSunil/LLMVault](https://github.com/CyberSunil/LLMVault) | An intentionally vulnerable OWASP LLM Top 10 training platform for AI Security, Prompt Injection, RAG Security, Agent... | 🛡️ LLM Application Security | 377 | +1 / +1 | `Python` | 90 |
 | 💎 🧠 🧪 [airtasystems/DVAIA-Damn-Vulnerable-AI-Application](https://github.com/airtasystems/DVAIA-Damn-Vulnerable-AI-Application) | Damn Vulnerable AI Application - For LLM Red Team Training. LLM testing, RAG testing, Multimodal testing, Agent testi... | ⚔️ AI Red Teaming | 50 | +0 / +0 | `Python` | 71 |
 | 💎 🧠 🧪 [securelayer7/PROMPTPurify](https://github.com/securelayer7/PROMPTPurify) | Prompt-injection guardrail for LLM applications. Compact model that outperforms larger open-source guards. No regex, ... | 🛡️ LLM Application Security | 84 | +0 / +0 | `TypeScript` | 63 |
 | 💎 🧠 🧪 [ine-labs/LLMGoat](https://github.com/ine-labs/LLMGoat) | LLMGoat: Offensive LLM Security Environment | 🧪 Labs | 32 | +0 / +2 | `HTML` | 61 |
 | 💎 🧠 🧪 [anpa1200/AI-PT-Lab](https://github.com/anpa1200/AI-PT-Lab) | Intentionally vulnerable AI security training lab for LLM agents — demonstrates OWASP LLM Top 10 2025: RAG injection,... | 🛡️ LLM Application Security | 14 | +0 / +0 | `Python` | 61 |
-| 💎 🧠 🧪 [dhammon/ai-goat](https://github.com/dhammon/ai-goat) | Learn AI security through a series of vulnerable LLM CTF challenges. No sign ups, no cloud fees, run everything local... | 🧪 Labs | 378 | +0 / +0 | `Python` | 59 |
+| 💎 🧠 🧪 [dhammon/ai-goat](https://github.com/dhammon/ai-goat) | Learn AI security through a series of vulnerable LLM CTF challenges. No sign ups, no cloud fees, run everything local... | 🧪 Labs | 379 | +1 / +1 | `Python` | 59 |
 | 💎 🧠 🧪 [aligorithm/Zero-Health](https://github.com/aligorithm/Zero-Health) | Zero trust. Zero security. Total exposure. A deliberately vulnerable health tech platform with AI Chatbot for learnin... | 🧪 Labs | 50 | +0 / +0 | `JavaScript` | 59 |
 | 💎 🧠 🧪 [HumanCompatibleAI/tensor-trust](https://github.com/HumanCompatibleAI/tensor-trust) | A prompt injection game to collect data for robust ML research | 🛡️ LLM Application Security | 85 | +0 / +0 | `Python` | 57 |
 | 💎 🧠 🧪 [gatsby-sec/llm-sec-range](https://github.com/gatsby-sec/llm-sec-range) | 🛡️ 大模型攻防渗透测试靶场 · 提示注入CTF / OWASP LLM Top10 / 脆弱Agent / 资料聚合。目标模型可切换：DeepSeek直连、OpenRouter中转站(国产+国外十余款小模型)、本地Ollama(De... | 🤖 Agent Security | 69 | +0 / +1 | `Python` | 55 |
-| 💎 🧠 🧪 [R3dShad0w7/PromptMe](https://github.com/R3dShad0w7/PromptMe) | PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their ... | 🧪 Labs | 116 | +0 / +0 | `Python` | 54 |
+| 💎 🧠 🧪 [R3dShad0w7/PromptMe](https://github.com/R3dShad0w7/PromptMe) | PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their ... | 🧪 Labs | 117 | +1 / +1 | `Python` | 54 |
 | 💎 🧠 🧪 [Tcotl/DVLAA](https://github.com/Tcotl/DVLAA) | DVLAA (Damn Vulnerable LLM and Agent Application) is a local LLM and Agent security range for OWASP LLM Top 10 and Ag... | 🤖 Agent Security | 53 | +0 / +0 | `Python` | 53 |
-| 💎 🧠 🧪 ✅ [microsoft/AI-Red-Teaming-Playground-Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) | AI Red Teaming playground labs to run AI Red Teaming trainings including infrastructure. | ⚔️ AI Red Teaming | 2,398 | +4 / +16 | `TypeScript` | 52 |
+| 💎 🧠 🧪 ✅ [microsoft/AI-Red-Teaming-Playground-Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) | AI Red Teaming playground labs to run AI Red Teaming trainings including infrastructure. | ⚔️ AI Red Teaming | 2,400 | +2 / +18 | `TypeScript` | 52 |
 | 💎 🧠 🧪 [TrustAI-laboratory/LLM-Security-CTF](https://github.com/TrustAI-laboratory/LLM-Security-CTF) | Learn LLM/AI Security through a series of vulnerable LLM CTF challenges. No sign ups, all fees, everything on the web... | 🧪 Labs | 20 | +0 / +0 | `Unknown` | 52 |
-| 🧪 [dreadnode/AIRTBench-Code](https://github.com/dreadnode/AIRTBench-Code) | Code Repository for: AIRTBench: Measuring Autonomous AI Red Teaming Capabilities in Language Models | 🧪 Labs | 119 | +0 / +0 | `Jupyter Notebook` | 46 |
-| 🧠 🧪 ✅ [OWASP/www-project-promptme](https://github.com/OWASP/www-project-promptme) | PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their ... | 🛡️ LLM Application Security | 48 | +0 / +0 | `Python` | 46 |
-| 🆕 🧠 🧪 [aira-security/Vulnerable-AI-Chatbot](https://github.com/aira-security/Vulnerable-AI-Chatbot) | An intentionally vulnerable AI chatbot to learn and practice AI Security. | 🧪 Labs | 45 | +0 / +0 | `HTML` | 40 |
+| 🧪 [dreadnode/AIRTBench-Code](https://github.com/dreadnode/AIRTBench-Code) | Code Repository for: AIRTBench: Measuring Autonomous AI Red Teaming Capabilities in Language Models | 🧪 Labs | 120 | +1 / +1 | `Jupyter Notebook` | 46 |
+| 🧠 🧪 ✅ [OWASP/www-project-promptme](https://github.com/OWASP/www-project-promptme) | PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their ... | 🛡️ LLM Application Security | 49 | +1 / +1 | `Python` | 46 |
+| 🧠 🧪 [aira-security/Vulnerable-AI-Chatbot](https://github.com/aira-security/Vulnerable-AI-Chatbot) | An intentionally vulnerable AI chatbot to learn and practice AI Security. | 🧪 Labs | 45 | +0 / +0 | `HTML` | 40 |
 | 🧪 [aivillage/llm_verification](https://github.com/aivillage/llm_verification) | LLM prompt attacks for hacker CTFs via CTFd. | 🧪 Labs | 15 | +0 / +0 | `Python` | 21 |
 
 ### MCP Labs
 
 | Lab | Description | Category | Stars | Growth | Language | Score |
 |---|---|---|---:|---:|---|---:|
-| 💎 🧠 🧪 ⚠️ [AISecurityConsortium/AIGoat](https://github.com/AISecurityConsortium/AIGoat) | AIGoat - Open-source AI security playground for hands-on LLM red teaming. Explore prompt injection, RAG poisoning, AI... | 🧩 MCP Security | 595 | +4 / +13 | `Python` | 111 |
+| 💎 🧠 🧪 ⚠️ [AISecurityConsortium/AIGoat](https://github.com/AISecurityConsortium/AIGoat) | AIGoat - Open-source AI security playground for hands-on LLM red teaming. Explore prompt injection, RAG poisoning, AI... | 🧩 MCP Security | 598 | +3 / +16 | `Python` | 111 |
 | 💎 🧠 🧪 [ppradyoth/prompt-injection-ctf](https://github.com/ppradyoth/prompt-injection-ctf) | Free prompt injection CTF: 16 LLM security missions plus a 30-mission Agentic Security Lab (OWASP Agentic Top 10), de... | 🛡️ LLM Application Security | 91 | +0 / +4 | `HTML` | 99 |
-| 💎 🧠 🧪 [pwnedlabs/ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | AI security training: hands-on labs, tools and courses for LLM, RAG and agent security. Maintained by Pwned Labs. | 🤖 Agent Security | 131 | +2 / +5 | `Unknown` | 88 |
+| 💎 🧠 🧪 [pwnedlabs/ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | AI security training: hands-on labs, tools and courses for LLM, RAG and agent security. Maintained by Pwned Labs. | 🤖 Agent Security | 131 | +0 / +5 | `Unknown` | 88 |
 | 🧪 [FLIAZ/SpiritScout](https://github.com/FLIAZ/SpiritScout) | 灵枢（SpiritScout）｜由 LLM 驱动的多智能体安全测试系统，通过动态任务规划与专项智能体协作，支持 SRC 漏洞挖掘、CTF 解题与自动化渗透测试。An LLM-powered multi-agent security t... | 🧪 Labs | 36 | +0 / +0 | `Python` | 43 |
 | 🧪 [PawelKozy/mcp-breach-to-fix-labs](https://github.com/PawelKozy/mcp-breach-to-fix-labs) | Hands-on MCP security lab: 10 real incidents reproduced with vulnerable/secure MCP servers, pytest regressions, and C... | 🧩 MCP Security | 90 | +0 / +0 | `Python` | 28 |
 
@@ -359,7 +378,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 |---|---|---|---|---:|---:|---:|
 | [RiccardoBiosas/awesome-MLSecOps](https://github.com/RiccardoBiosas/awesome-MLSecOps) | 🧩 MCP Security | `Awesome List` | `Community` | 131 | 106 | 502 |
 | [fevziegeyurtsevenler/awesome-ai-security-tr](https://github.com/fevziegeyurtsevenler/awesome-ai-security-tr) | 🧩 MCP Security | `Awesome List` | `Community` | 119 | 94 | 15 |
-| [AISecurityConsortium/AIGoat](https://github.com/AISecurityConsortium/AIGoat) | 🧩 MCP Security | `Lab` | `Community` | 111 | 89 | 595 |
+| [AISecurityConsortium/AIGoat](https://github.com/AISecurityConsortium/AIGoat) | 🧩 MCP Security | `Lab` | `Community` | 111 | 89 | 598 |
 | [jassics/awesome-genai-security](https://github.com/jassics/awesome-genai-security) | 🛡️ LLM Application Security | `Awesome List` | `Community` | 108 | 83 | 96 |
 | [requie/LLMSecurityGuide](https://github.com/requie/LLMSecurityGuide) | 🛡️ LLM Application Security | `Tool / Framework` | `Community` | 107 | 87 | 166 |
 | [sonuoffsec/AI-Security-Hub](https://github.com/sonuoffsec/AI-Security-Hub) | 🧩 MCP Security | `Guide / Standard` | `Community` | 105 | 88 | 22 |
@@ -374,16 +393,16 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Category | Type | Stars | Forks | Language | License | Score |
 |---|---|---|---:|---:|---|---|---:|
-| [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | 🔐 Other AI Security | `Awesome List` | 30,642 | 5,508 | `Jupyter Notebook` | `MIT` | 45 |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 🧩 MCP Security | `Tool / Framework` | 29,874 | 2,727 | `Python` | `Apache-2.0` | 61 |
-| [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) | 🧩 MCP Security | `Tool / Framework` | 13,520 | 1,448 | `TypeScript` | `MIT` | 45 |
-| [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt) | 🛡️ LLM Application Security | `Awesome List` | 10,888 | 1,449 | `HTML` | `MIT` | 33 |
-| [NVIDIA/garak](https://github.com/NVIDIA/garak) | 🛡️ LLM Application Security | `Tool / Framework` | 10,464 | 1,628 | `Python` | `Apache-2.0` | 66 |
-| [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) | 🔐 Other AI Security | `Tool / Framework` | 8,079 | 691 | `Python` | `NOASSERTION` | 31 |
-| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 🛡️ LLM Application Security | `Tool / Framework` | 7,976 | 879 | `Python` | `Apache-2.0` | 95 |
-| [superagent-ai/superagent](https://github.com/superagent-ai/superagent) | 🛡️ LLM Application Security | `Tool / Framework` | 6,910 | 970 | `TypeScript` | `MIT` | 52 |
-| [Trusted-AI/adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | ⚔️ AI Red Teaming | `Tool / Framework` | 6,355 | 1,363 | `Python` | `MIT` | 51 |
-| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | ⚔️ AI Red Teaming | `Tool / Framework` | 5,376 | 1,232 | `Python` | `MIT` | 59 |
+| [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | 🔐 Other AI Security | `Awesome List` | 30,649 | 5,508 | `Jupyter Notebook` | `MIT` | 45 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | 🧩 MCP Security | `Tool / Framework` | 29,935 | 2,733 | `Python` | `Apache-2.0` | 61 |
+| [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) | 🧩 MCP Security | `Tool / Framework` | 13,520 | 1,444 | `TypeScript` | `MIT` | 45 |
+| [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt) | 🛡️ LLM Application Security | `Awesome List` | 10,890 | 1,450 | `HTML` | `MIT` | 33 |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | 🛡️ LLM Application Security | `Tool / Framework` | 10,477 | 1,631 | `Python` | `Apache-2.0` | 66 |
+| [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) | 🔐 Other AI Security | `Tool / Framework` | 8,082 | 692 | `Python` | `NOASSERTION` | 31 |
+| [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 🛡️ LLM Application Security | `Tool / Framework` | 7,985 | 880 | `Python` | `Apache-2.0` | 95 |
+| [superagent-ai/superagent](https://github.com/superagent-ai/superagent) | 🛡️ LLM Application Security | `Tool / Framework` | 6,912 | 971 | `TypeScript` | `MIT` | 52 |
+| [Trusted-AI/adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | ⚔️ AI Red Teaming | `Tool / Framework` | 6,357 | 1,364 | `Python` | `MIT` | 51 |
+| [nolabs-ai/nono](https://github.com/nolabs-ai/nono) | 🧩 MCP Security | `Tool / Framework` | 5,404 | 365 | `Rust` | `Apache-2.0` | 45 |
 
 ---
 
@@ -391,16 +410,16 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Category | Repositories | Labs | Stars | 7d Growth | Top Repository |
 |---|---:|---:|---:|---:|---|
-| [⚖️ AI Governance / Risk](#ai-governance-risk) | 11 | 0 | 1,504 | +63 | [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) |
-| [⚔️ AI Red Teaming](#ai-red-teaming) | 48 | 2 | 19,903 | +142 | [Trusted-AI/adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) |
+| [⚖️ AI Governance / Risk](#ai-governance-risk) | 12 | 0 | 1,516 | +65 | [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) |
+| [⚔️ AI Red Teaming](#ai-red-teaming) | 48 | 2 | 19,919 | +157 | [Trusted-AI/adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) |
 | [📦 AI Supply Chain Security](#ai-supply-chain-security) | 1 | 0 | 12 | +0 | [dcarpintero/pangolin-guard](https://github.com/dcarpintero/pangolin-guard) |
-| [🤖 Agent Security](#agent-security) | 95 | 4 | 21,569 | +131 | [TracecatHQ/tracecat](https://github.com/TracecatHQ/tracecat) |
-| [📡 Detection / Monitoring](#detection-monitoring) | 4 | 0 | 3,289 | +2 | [SharpAI/DeepCamera](https://github.com/SharpAI/DeepCamera) |
-| [🛡️ LLM Application Security](#llm-application-security) | 217 | 7 | 71,147 | +619 | [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt) |
-| [🧪 Labs](#labs) | 11 | 11 | 1,379 | +13 | [dhammon/ai-goat](https://github.com/dhammon/ai-goat) |
-| [🧩 MCP Security](#mcp-security) | 128 | 2 | 73,834 | +1307 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
-| [🧬 Model / ML Security](#model-ml-security) | 20 | 0 | 2,848 | +9 | [openappsec/openappsec](https://github.com/openappsec/openappsec) |
-| [🔐 Other AI Security](#other-ai-security) | 39 | 0 | 47,583 | +135 | [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) |
+| [🤖 Agent Security](#agent-security) | 95 | 4 | 21,593 | +155 | [TracecatHQ/tracecat](https://github.com/TracecatHQ/tracecat) |
+| [📡 Detection / Monitoring](#detection-monitoring) | 4 | 0 | 3,290 | +3 | [SharpAI/DeepCamera](https://github.com/SharpAI/DeepCamera) |
+| [🛡️ LLM Application Security](#llm-application-security) | 217 | 7 | 71,176 | +712 | [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt) |
+| [🧪 Labs](#labs) | 11 | 11 | 1,382 | +16 | [dhammon/ai-goat](https://github.com/dhammon/ai-goat) |
+| [🧩 MCP Security](#mcp-security) | 129 | 2 | 75,218 | +1490 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
+| [🧬 Model / ML Security](#model-ml-security) | 20 | 0 | 2,850 | +11 | [openappsec/openappsec](https://github.com/openappsec/openappsec) |
+| [🔐 Other AI Security](#other-ai-security) | 39 | 0 | 47,593 | +145 | [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) |
 | [📚 RAG Security](#rag-security) | 4 | 0 | 160 | +3 | [promptfoo/promptfoo-action](https://github.com/promptfoo/promptfoo-action) |
 
 ---
@@ -411,10 +430,10 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 ## ⚖️ AI Governance / Risk
 
-**Repositories:** 11  
+**Repositories:** 12  
 **Labs:** 0  
-**Stars:** 1,504  
-**7-day growth:** +63
+**Stars:** 1,516  
+**7-day growth:** +65
 
 ### Dashboard / Platform
 
@@ -435,20 +454,21 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 |---|---|---:|---:|---|---|---|---:|
 | 💎 🧠 [zamorofthat/elida](https://github.com/zamorofthat/elida) | Session-aware reverse proxy for AI agents: OWASP LLM Top 10 security policies for SOC and SRE teams | 11 | +0 / +0 | `Tool / Framework` | `Go` | `Apache-2.0` | 53 |
 | 🧠 [Agentic-AI-Risk-Mitigation/Janus](https://github.com/Agentic-AI-Risk-Mitigation/Janus) | System-level security for LLM agents: fine-grained policy enforcement on tool calls to defend against indirect prompt... | 23 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 49 |
-| 💎 🧠 [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) | Local security audit for AI API relays and LLM proxies: detects prompt injection, model substitution, tool-call rewri... | 941 | +-1 / +-1 | `Tool / Framework` | `Python` | `AGPL-3.0` | 58 |
+| 💎 🧠 [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) | Local security audit for AI API relays and LLM proxies: detects prompt injection, model substitution, tool-call rewri... | 941 | +0 / +-1 | `Tool / Framework` | `Python` | `AGPL-3.0` | 58 |
 
 ### RAG Poisoning
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [emmanuelgjr/genai_incidents](https://github.com/emmanuelgjr/genai_incidents) | Single source of truth for GenAI and agentic AI security incidents, mapped to OWASP LLM Top 10, OWASP Agentic Top 10 ... | 33 | +0 / +1 | `Research / Benchmark` | `Python` | `Apache-2.0` | 67 |
-| 💎 🧠 [mastepanoski/claude-skills](https://github.com/mastepanoski/claude-skills) | UX/UI evaluation, AI governance, and AI security skills for AI coding assistants. Audit interfaces with Nielsen heuri... | 78 | +0 / +2 | `Guide / Standard` | `JavaScript` | `MIT` | 56 |
+| 💎 🧠 [emmanuelgjr/genai_incidents](https://github.com/emmanuelgjr/genai_incidents) | Single source of truth for GenAI and agentic AI security incidents, mapped to OWASP LLM Top 10, OWASP Agentic Top 10 ... | 34 | +1 / +2 | `Research / Benchmark` | `Python` | `Apache-2.0` | 67 |
+| 💎 🧠 [mastepanoski/claude-skills](https://github.com/mastepanoski/claude-skills) | UX/UI evaluation, AI governance, and AI security skills for AI coding assistants. Audit interfaces with Nielsen heuri... | 79 | +1 / +3 | `Guide / Standard` | `JavaScript` | `MIT` | 56 |
+| 🆕 [MULLANGIROVAN/Fitgenie](https://github.com/MULLANGIROVAN/Fitgenie) | AI-powered personalized fitness & wellness coach — Streamlit chatbot with RAG-grounded workout plans, Gemini LLM, and... | 10 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 30 |
 
 ### Tool / Function Calling
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 📈 💎 🧠 [57blocks/ai-security-audit](https://github.com/57blocks/ai-security-audit) | AI security audit plugin for Claude Code, Codex and Cursor: secure-coding rules while AI writes code, and full securi... | 97 | +1 / +61 | `Tool / Framework` | `JavaScript` | `Apache-2.0` | 66 |
+| 📈 💎 🧠 [57blocks/ai-security-audit](https://github.com/57blocks/ai-security-audit) | AI security audit plugin for Claude Code, Codex and Cursor: secure-coding rules while AI writes code, and full securi... | 97 | +0 / +61 | `Tool / Framework` | `JavaScript` | `Apache-2.0` | 66 |
 | 💎 🧠 [vinceAmstoutz/symfony-security-auditor](https://github.com/vinceAmstoutz/symfony-security-auditor) | AI-powered multi-agent security auditor for Symfony applications, provider-agnostic via symfony/ai. | 101 | +0 / +0 | `Tool / Framework` | `PHP` | `MIT` | 51 |
 | [PensiveFei/dsh-secure-audit](https://github.com/PensiveFei/dsh-secure-audit) | Read-only security & compliance plugin for DeepSeek Harness: prompt-injection detection, Chinese-PII redaction, and l... | 87 | +0 / +0 | `Tool / Framework` | `JavaScript` | `MIT` | 34 |
 
@@ -462,21 +482,21 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 **Repositories:** 48  
 **Labs:** 2  
-**Stars:** 19,903  
-**7-day growth:** +142
+**Stars:** 19,919  
+**7-day growth:** +157
 
 ### Benchmarks / Eval
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
 | 🧠 [weidutech/pi-recon](https://github.com/weidutech/pi-recon) | Lightweight AI red teaming harness for authorized agent / GenAI challenges (BCTF Agent Plus–style): schedule, bounded... | 31 | +0 / +1 | `Tool / Framework` | `Python` | `Unknown` | 42 |
-| [inspire-group/ModelPoisoning](https://github.com/inspire-group/ModelPoisoning) | Code for "Analyzing Federated Learning through an Adversarial Lens" https://arxiv.org/abs/1811.12470 | 152 | +1 / +1 | `Research / Benchmark` | `Python` | `Unknown` | 18 |
-| 💎 🧠 [unica-mlsec/mlsec](https://github.com/unica-mlsec/mlsec) | PhD/MSc course on Machine Learning Security (Univ. Cagliari) | 237 | +1 / +2 | `Tool / Framework` | `Jupyter Notebook` | `Unknown` | 51 |
+| 💎 🧠 [unica-mlsec/mlsec](https://github.com/unica-mlsec/mlsec) | PhD/MSc course on Machine Learning Security (Univ. Cagliari) | 237 | +0 / +2 | `Tool / Framework` | `Jupyter Notebook` | `Unknown` | 51 |
+| [inspire-group/ModelPoisoning](https://github.com/inspire-group/ModelPoisoning) | Code for "Analyzing Federated Learning through an Adversarial Lens" https://arxiv.org/abs/1811.12470 | 152 | +0 / +1 | `Research / Benchmark` | `Python` | `Unknown` | 18 |
 | 💎 🧠 [KazKozDev/system-prompt-benchmark](https://github.com/KazKozDev/system-prompt-benchmark) | Automated Red-Teaming tool for LLM Security. Evaluate system prompts against prompt injection, jailbreak, and data ex... | 20 | +0 / +0 | `Research / Benchmark` | `Python` | `MIT` | 60 |
 | 🧠 [NaviRocker/llm-red-teaming-dataset](https://github.com/NaviRocker/llm-red-teaming-dataset) | A comprehensive dataset of red teaming prompts designed to evaluate and improve the safety mechanisms of LLMs | 14 | +0 / +0 | `Research / Benchmark` | `Unknown` | `MIT` | 41 |
+| [henrymao2004/Auto-research-red-teaming](https://github.com/henrymao2004/Auto-research-red-teaming) | AHA is autoresearch for agent safety: one agent red-teams a production agent overnight and comes back with reusable e... | 39 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 37 |
 | [xsankar/AI-Red-Teaming](https://github.com/xsankar/AI-Red-Teaming) | All things specific to LLM Red Teaming Generative AI | 31 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 35 |
 | [ylhz/Adversarial_Attacks_and_Defense_NeurIPS2022](https://github.com/ylhz/Adversarial_Attacks_and_Defense_NeurIPS2022) | A list of papers in NeurIPS 2022 related to adversarial attack and defense / AI security. | 78 | +0 / +0 | `Tool / Framework` | `Unknown` | `Unknown` | 34 |
-| [henrymao2004/Auto-research-red-teaming](https://github.com/henrymao2004/Auto-research-red-teaming) | AHA is autoresearch for agent safety: one agent red-teams a production agent overnight and comes back with reusable e... | 39 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 33 |
 | [zaixizhang/FLDetector](https://github.com/zaixizhang/FLDetector) | The official code of KDD22 paper "FLDetecotor: Defending Federated Learning Against Model Poisoning Attacks via Detec... | 87 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 29 |
 
 ### Dashboard / Platform
@@ -491,7 +511,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 🏆 💎 🧠 [Trusted-AI/adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction,... | 6,355 | +3 / +10 | `Tool / Framework` | `Python` | `MIT` | 51 |
+| 🏆 💎 🧠 [Trusted-AI/adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction,... | 6,357 | +2 / +12 | `Tool / Framework` | `Python` | `MIT` | 51 |
 
 ### General
 
@@ -505,29 +525,29 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
+| 💎 🧠 [votal-ai-hq/ai-red-teaming](https://github.com/votal-ai-hq/ai-red-teaming) | Whitebox & Blackbox AI red-teaming framework for LLMs & Agentic AI apps. It analyzes your app's source code to discov... | 44 | +0 / +0 | `Tool / Framework` | `TypeScript` | `MIT` | 77 |
 | 💎 🧠 [alwaysprince05/Agent-Red-Teaming-Evaluation-Framework](https://github.com/alwaysprince05/Agent-Red-Teaming-Evaluation-Framework) | Reproducible adversarial testing & safety evaluation for AI agents: YAML attack suites, deterministic + LLM-as-judge ... | 11 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 62 |
 | [LumosLab-Innovation/OpenHunterAI](https://github.com/LumosLab-Innovation/OpenHunterAI) | Local-first AI red team for web, API, and LLM application security. Attacker-style reasoning, evidence-backed finding... | 350 | +0 / +0 | `Tool / Framework` | `TypeScript` | `NOASSERTION` | 43 |
 | [TUD-ARTS-2023/LLM-red-teaming-prompts](https://github.com/TUD-ARTS-2023/LLM-red-teaming-prompts) | LLM red teaming datasets from the paper 'Student-Teacher Prompting for Red Teaming to Improve Guardrails' for the ART... | 30 | +0 / +0 | `Research / Benchmark` | `Unknown` | `Unknown` | 21 |
-| 💎 🧠 [votal-ai-hq/ai-red-teaming](https://github.com/votal-ai-hq/ai-red-teaming) | Whitebox & Blackbox AI red-teaming framework for LLMs & Agentic AI apps. It analyzes your app's source code to discov... | 44 | +-1 / +0 | `Tool / Framework` | `TypeScript` | `MIT` | 77 |
 
 ### Jailbreak Testing
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
+| [Dead-Internet-Company/LLM-Red-Team-Fuzzer](https://github.com/Dead-Internet-Company/LLM-Red-Team-Fuzzer) | Fuzzer for your local or api LLM | 13 | +1 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 36 |
 | 💎 🧠 [akashrpatil/awesome-offensive-security-skills](https://github.com/akashrpatil/awesome-offensive-security-skills) | 🔥 191+ battle-tested cybersecurity skills for AI coding agents \| Bug Bounty • Pentesting • Red Team • AI Red Teaming... | 28 | +0 / +1 | `Awesome List` | `Unknown` | `Apache-2.0` | 62 |
-| [agencyenterprise/PromptInject](https://github.com/agencyenterprise/PromptInject) | PromptInject is a framework that assembles prompts in a modular fashion to provide a quantitative analysis of the rob... | 542 | +2 / +6 | `Tool / Framework` | `Python` | `MIT` | 38 |
-| 💎 🧠 [requie/AI-Red-Teaming-Guide](https://github.com/requie/AI-Red-Teaming-Guide) | A comprehensive guide to adversarial testing and security evaluation of AI systems, helping organizations identify vu... | 1,095 | +4 / +12 | `Guide / Standard` | `Unknown` | `Unknown` | 72 |
 | 💎 🧠 [SnailSploit/The-LLM-Red-Teamer-s-Playbook](https://github.com/SnailSploit/The-LLM-Red-Teamer-s-Playbook) | A diagnostic methodology for bypassing LLM defense layers — from input filters to persistent memory exploitation. | 71 | +0 / +1 | `Guide / Standard` | `Unknown` | `Unknown` | 74 |
+| [agencyenterprise/PromptInject](https://github.com/agencyenterprise/PromptInject) | PromptInject is a framework that assembles prompts in a modular fashion to provide a quantitative analysis of the rob... | 542 | +0 / +6 | `Tool / Framework` | `Python` | `MIT` | 38 |
+| 💎 🧠 [requie/AI-Red-Teaming-Guide](https://github.com/requie/AI-Red-Teaming-Guide) | A comprehensive guide to adversarial testing and security evaluation of AI systems, helping organizations identify vu... | 1,095 | +0 / +12 | `Guide / Standard` | `Unknown` | `Unknown` | 72 |
 | [m4xx101/cryptex-oss](https://github.com/m4xx101/cryptex-oss) | Open-source LLM red-teaming technique toolkit (162 transforms, 36 mutators, 25 tool surfaces). MIT. | 339 | +0 / +1 | `Tool / Framework` | `TypeScript` | `MIT` | 31 |
 | 💎 🧠 [SnailSploit/AATMF-Adversarial-AI-Threat-Modeling-Framework](https://github.com/SnailSploit/AATMF-Adversarial-AI-Threat-Modeling-Framework) | AATMF \| An Open Source - Adversarial AI Threat Modeling Framework | 52 | +0 / +0 | `Tool / Framework` | `Python` | `NOASSERTION` | 87 |
 | 💎 🧠 [volt-l18/llm-redteam-pipeline](https://github.com/volt-l18/llm-redteam-pipeline) | An automated, multi-turn LLM red-teaming pipeline that pits an Attacker model against a Target model to evaluate safe... | 33 | +0 / +0 | `Tool / Framework` | `Python` | `NOASSERTION` | 51 |
-| 🆕 [Dead-Internet-Company/LLM-Red-Team-Fuzzer](https://github.com/Dead-Internet-Company/LLM-Red-Team-Fuzzer) | Fuzzer for your local or api LLM | 12 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 36 |
 
 ### LLM Labs
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 🧪 ✅ [microsoft/AI-Red-Teaming-Playground-Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) | AI Red Teaming playground labs to run AI Red Teaming trainings including infrastructure. | 2,398 | +4 / +16 | `Lab` | `TypeScript` | `MIT` | 52 |
+| 💎 🧠 🧪 ✅ [microsoft/AI-Red-Teaming-Playground-Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) | AI Red Teaming playground labs to run AI Red Teaming trainings including infrastructure. | 2,400 | +2 / +18 | `Lab` | `TypeScript` | `MIT` | 52 |
 | 💎 🧠 [Mr-Infect/AI-penetration-testing](https://github.com/Mr-Infect/AI-penetration-testing) | AI/ML/LLM Penetration Testing Toolkit by Mr-Infect — the #1 GitHub resource for AI security, red teaming, and adversa... | 328 | +0 / +1 | `Tool / Framework` | `Unknown` | `Unknown` | 83 |
 | 💎 🧠 🧪 [airtasystems/DVAIA-Damn-Vulnerable-AI-Application](https://github.com/airtasystems/DVAIA-Damn-Vulnerable-AI-Application) | Damn Vulnerable AI Application - For LLM Red Team Training. LLM testing, RAG testing, Multimodal testing, Agent testi... | 50 | +0 / +0 | `Lab` | `Python` | `Unknown` | 71 |
 | 💎 🧠 [user1342/Awesome-LLM-Red-Teaming](https://github.com/user1342/Awesome-LLM-Red-Teaming) | A curated list of awesome LLM Red Teaming training, resources, and tools. | 155 | +0 / +0 | `Awesome List` | `Unknown` | `MIT` | 66 |
@@ -538,7 +558,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [Yeti-791/Awesome-Offensive-AI-Agentic-Landscape](https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape) | This document curates open-source projects, academic papers, capability benchmarks, and commercial solutions (interna... | 581 | +6 / +27 | `Awesome List` | `Unknown` | `MIT` | 59 |
+| 💎 🧠 [Yeti-791/Awesome-Offensive-AI-Agentic-Landscape](https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape) | This document curates open-source projects, academic papers, capability benchmarks, and commercial solutions (interna... | 583 | +2 / +29 | `Awesome List` | `Unknown` | `MIT` | 59 |
 
 ### Prompt Injection Defense
 
@@ -551,7 +571,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [GenAI-Security-Project/GenAI-Red-Team-Lab](https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab) | Provides a collection of sandboxes, exploitation code, and tutorials that exemplifies GenAI Red Teaming exercises. It... | 89 | +1 / +4 | `Awesome List` | `Python` | `Apache-2.0` | 77 |
+| 💎 🧠 [GenAI-Security-Project/GenAI-Red-Team-Lab](https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab) | Provides a collection of sandboxes, exploitation code, and tutorials that exemplifies GenAI Red Teaming exercises. It... | 90 | +1 / +5 | `Awesome List` | `Python` | `Apache-2.0` | 77 |
 | 💎 🧠 [Zwony/RedAgent](https://github.com/Zwony/RedAgent) | Enterprise-grade automated AI Agent Red Teaming & Security Auditing platform targeting OWASP Top 10 for LLMs. | 15 | +0 / +0 | `Tool / Framework` | `Python` | `NOASSERTION` | 78 |
 | 💎 🧠 [r00tb3/RAG-Poisoning-Lab](https://github.com/r00tb3/RAG-Poisoning-Lab) | A runnable RAG pipeline you can poison, with three detection checks measured against the repo's own payloads. | 10 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 54 |
 | 💎 🧠 [ZhengyuZhao/AI-Security-and-Privacy-Events](https://github.com/ZhengyuZhao/AI-Security-and-Privacy-Events) | A curated list of academic events on AI Security & Privacy | 168 | +0 / +0 | `Awesome List` | `Unknown` | `MIT` | 53 |
@@ -570,7 +590,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 📈 🏆 💎 🧠 ✅ [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-tu... | 5,376 | +17 / +59 | `Tool / Framework` | `Python` | `MIT` | 59 |
+| 📈 🏆 💎 🧠 ✅ [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-tu... | 5,384 | +8 / +67 | `Tool / Framework` | `Python` | `MIT` | 59 |
 | [antojoseph/adv26](https://github.com/antojoseph/adv26) | This repo will be updated with the AI red team lab material for Adveserial village at Defcon 2026 | 10 | +0 / +0 | `Tool / Framework` | `Unknown` | `Unknown` | 29 |
 
 [Back to top](#ai-security-repository-radar)
@@ -602,31 +622,31 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 **Repositories:** 95  
 **Labs:** 4  
-**Stars:** 21,569  
-**7-day growth:** +131
+**Stars:** 21,593  
+**7-day growth:** +155
 
 ### Benchmarks / Eval
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
+| [SaFo-Lab/AgentDyn](https://github.com/SaFo-Lab/AgentDyn) | The official implementation of the paper "AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic... | 103 | +0 / +2 | `Tool / Framework` | `Python` | `MIT` | 29 |
 | 💎 🧠 [kagnlp/Awesome-Agentic-Security](https://github.com/kagnlp/Awesome-Agentic-Security) | Curated papers on Agentic Security from our TMLR 2026 survey: Applications (red/blue teaming, domain-specific), Threa... | 74 | +0 / +1 | `Awesome List` | `Unknown` | `Unknown` | 53 |
-| [CiscoDevNet/foundry-security-spec](https://github.com/CiscoDevNet/foundry-security-spec) | An open specification for agentic AI security evaluation and testing, from Cisco. | 235 | +1 / +1 | `Guide / Standard` | `Unknown` | `NOASSERTION` | 41 |
-| [agiresearch/ASB](https://github.com/agiresearch/ASB) | Agent Security Bench (ASB) | 335 | +0 / +1 | `Tool / Framework` | `Python` | `MIT` | 43 |
+| [agiresearch/ASB](https://github.com/agiresearch/ASB) | Agent Security Bench (ASB) | 336 | +1 / +2 | `Tool / Framework` | `Python` | `MIT` | 43 |
+| [CiscoDevNet/foundry-security-spec](https://github.com/CiscoDevNet/foundry-security-spec) | An open specification for agentic AI security evaluation and testing, from Cisco. | 235 | +0 / +1 | `Guide / Standard` | `Unknown` | `NOASSERTION` | 41 |
+| 💎 🧠 [NY1024/AgentSafety-Papers](https://github.com/NY1024/AgentSafety-Papers) | Daily Tracking of LLM Agent Security Papers on arXiv | 23 | +0 / +0 | `Research / Benchmark` | `Python` | `Unknown` | 64 |
 | 💎 🧠 [jedi-master-council/agentic-security-demos](https://github.com/jedi-master-council/agentic-security-demos) | 93 public offline teaching demos from a 95-demo agentic AI security research programme: prompt injection, tool author... | 10 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 64 |
-| 💎 🧠 [NY1024/AgentSafety-Papers](https://github.com/NY1024/AgentSafety-Papers) | Daily Tracking of LLM Agent Security Papers on arXiv | 23 | +0 / +0 | `Research / Benchmark` | `Python` | `Unknown` | 62 |
 | [opena2a-org/oasb](https://github.com/opena2a-org/oasb) | Open Agent Security Benchmark - 223 attack scenarios, product-agnostic adapter interface, MITRE ATLAS mapped | 11 | +0 / +0 | `Guide / Standard` | `JavaScript` | `Apache-2.0` | 41 |
-| [SaFo-Lab/AgentDyn](https://github.com/SaFo-Lab/AgentDyn) | The official implementation of the paper "AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic... | 103 | +-1 / +2 | `Tool / Framework` | `Python` | `MIT` | 29 |
 | [benhagag10/Architecture-Matters-for-Multi-Agent-Security](https://github.com/benhagag10/Architecture-Matters-for-Multi-Agent-Security) | Paper repo for 'Architecture Matters for Multi-Agent Security' (ICML '26). | 13 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 29 |
 | [Yunhao-Feng/AgentBackdoorBench](https://github.com/Yunhao-Feng/AgentBackdoorBench) | Paper of AI Agent Security | 10 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 28 |
-| [lihouwenbin/ai-redteam-recursive-self-improvement](https://github.com/lihouwenbin/ai-redteam-recursive-self-improvement) | Domain-neutral AI red-team framework for recursive self-improvement governance | 34 | +-2 / +-2 | `Tool / Framework` | `Python` | `MIT` | 31 |
+| [lihouwenbin/ai-redteam-recursive-self-improvement](https://github.com/lihouwenbin/ai-redteam-recursive-self-improvement) | Domain-neutral AI red-team framework for recursive self-improvement governance | 34 | +0 / +-2 | `Tool / Framework` | `Python` | `MIT` | 31 |
 
 ### Dashboard / Platform
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| [LINGYK352/Watchtower](https://github.com/LINGYK352/Watchtower) | Watchtower \| Self-hosted AI security assessment, asset intelligence, and evidence workflows. | 91 | +2 / +11 | `Tool / Framework` | `Python` | `GPL-3.0` | 39 |
-| [ckorhonen/claude-skills](https://github.com/ckorhonen/claude-skills) | A curated collection of skills for Claude Code and Codex — specialized capabilities across development, design, AI, s... | 40 | +1 / +3 | `Tool / Framework` | `Python` | `MIT` | 40 |
-| [TracecatHQ/tracecat](https://github.com/TracecatHQ/tracecat) | Open-source agentic security automation platform. | 3,952 | +2 / +13 | `Tool / Framework` | `Python` | `AGPL-3.0` | 36 |
+| [LINGYK352/Watchtower](https://github.com/LINGYK352/Watchtower) | Watchtower \| Self-hosted AI security assessment, asset intelligence, and evidence workflows. | 93 | +2 / +13 | `Tool / Framework` | `Python` | `GPL-3.0` | 39 |
+| [ckorhonen/claude-skills](https://github.com/ckorhonen/claude-skills) | A curated collection of skills for Claude Code and Codex — specialized capabilities across development, design, AI, s... | 40 | +0 / +3 | `Tool / Framework` | `Python` | `MIT` | 40 |
+| [TracecatHQ/tracecat](https://github.com/TracecatHQ/tracecat) | Open-source agentic security automation platform. | 3,954 | +2 / +15 | `Tool / Framework` | `Python` | `AGPL-3.0` | 36 |
 | [ruvnet/agentic-security](https://github.com/ruvnet/agentic-security) | No description. | 51 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 26 |
 | [akramIOT/Agentic-IAM](https://github.com/akramIOT/Agentic-IAM) | Agentic Identity & Agentic Security System | 14 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 26 |
 
@@ -646,12 +666,12 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| [martian56/redcell](https://github.com/martian56/redcell) | AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the r... | 524 | +1 / +11 | `Tool / Framework` | `Python` | `MIT` | 44 |
-| 💎 🧠 [nealbridges/VulnHunter](https://github.com/nealbridges/VulnHunter) | Agentic AI security scanner that hunts exploitable vulnerabilities like an adversary, proves them with executable PoC... | 838 | +4 / +7 | `Tool / Framework` | `Python` | `Apache-2.0` | 57 |
+| [martian56/redcell](https://github.com/martian56/redcell) | AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the r... | 524 | +0 / +11 | `Tool / Framework` | `Python` | `MIT` | 44 |
 | 💎 🧠 [wearetyomsmnv/Awesome-LLMSecOps](https://github.com/wearetyomsmnv/Awesome-LLMSecOps) | LLM \| Agentic \| Security \| Operations in one github repo with good links and pictures. | 177 | +0 / +2 | `Awesome List` | `HTML` | `Unknown` | 101 |
+| 💎 🧠 [nealbridges/VulnHunter](https://github.com/nealbridges/VulnHunter) | Agentic AI security scanner that hunts exploitable vulnerabilities like an adversary, proves them with executable PoC... | 838 | +0 / +7 | `Tool / Framework` | `Python` | `Apache-2.0` | 57 |
+| 💎 🧠 [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪 | 2,077 | +3 / +10 | `Tool / Framework` | `Python` | `Apache-2.0` | 93 |
 | [mattolson/agent-sandbox](https://github.com/mattolson/agent-sandbox) | Secure local dev environment for collaboration with AI coding agents | 217 | +0 / +1 | `Tool / Framework` | `Python` | `MIT` | 36 |
-| 💎 🧠 [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪 | 2,074 | +0 / +7 | `Tool / Framework` | `Python` | `Apache-2.0` | 93 |
-| 💎 🧠 [akto-api-security/akto](https://github.com/akto-api-security/akto) | Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI... | 1,560 | +1 / +2 | `Tool / Framework` | `Java` | `MIT` | 82 |
+| 💎 🧠 [akto-api-security/akto](https://github.com/akto-api-security/akto) | Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI... | 1,561 | +1 / +3 | `Tool / Framework` | `Java` | `MIT` | 82 |
 | [gryszzz/open-thymos](https://github.com/gryszzz/open-thymos) | AI agent sandbox prison runtime with a local-first desktop app + CLI. Chat with any model (Claude, OpenAI, Groq, Olla... | 19 | +0 / +0 | `Tool / Framework` | `Rust` | `Apache-2.0` | 45 |
 | [arkanemystic/lean-agent-protocol](https://github.com/arkanemystic/lean-agent-protocol) | Formalized AI guardrails for financial agents that replace probabilistic filters with Lean 4 mathematical proofs, ens... | 18 | +0 / +0 | `Tool / Framework` | `TypeScript` | `Apache-2.0` | 36 |
 | [SpaceAI-UAG/LLM-agent-security](https://github.com/SpaceAI-UAG/LLM-agent-security) | No description. | 50 | +0 / +0 | `Tool / Framework` | `Go` | `Unknown` | 25 |
@@ -677,10 +697,10 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 🧪 [pwnedlabs/ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | AI security training: hands-on labs, tools and courses for LLM, RAG and agent security. Maintained by Pwned Labs. | 131 | +2 / +5 | `Lab` | `Unknown` | `CC-BY-4.0` | 88 |
-| 💎 🧠 [scadastrangelove/awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) | A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autot... | 1,820 | +3 / +16 | `Awesome List` | `Python` | `NOASSERTION` | 87 |
+| 💎 🧠 🧪 [pwnedlabs/ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | AI security training: hands-on labs, tools and courses for LLM, RAG and agent security. Maintained by Pwned Labs. | 131 | +0 / +5 | `Lab` | `Unknown` | `CC-BY-4.0` | 88 |
+| 💎 🧠 [scadastrangelove/awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) | A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autot... | 1,822 | +2 / +18 | `Awesome List` | `Python` | `NOASSERTION` | 87 |
 | 💎 🧠 [ProjectRecon/awesome-ai-agents-security](https://github.com/ProjectRecon/awesome-ai-agents-security) | A living map of the AI agent security ecosystem. | 84 | +0 / +1 | `Awesome List` | `Unknown` | `NOASSERTION` | 91 |
-| 💎 🧠 [SuperagenticAI/superclaw](https://github.com/SuperagenticAI/superclaw) | Agentic AI security layer for coding agents | 419 | +-1 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 70 |
+| 💎 🧠 [SuperagenticAI/superclaw](https://github.com/SuperagenticAI/superclaw) | Agentic AI security layer for coding agents | 419 | +0 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 71 |
 
 ### Prompt Injection Defense
 
@@ -695,7 +715,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [agamm/claude-code-owasp](https://github.com/agamm/claude-code-owasp) | Claude Code skill for OWASP security best practices (2025-2026). Includes Top 10:2025, ASVS 5.0, Agentic AI security,... | 520 | +5 / +14 | `Guide / Standard` | `JavaScript` | `MIT` | 56 |
+| 💎 🧠 [agamm/claude-code-owasp](https://github.com/agamm/claude-code-owasp) | Claude Code skill for OWASP security best practices (2025-2026). Includes Top 10:2025, ASVS 5.0, Agentic AI security,... | 520 | +0 / +14 | `Guide / Standard` | `JavaScript` | `MIT` | 56 |
 | 💎 🧠 [X-Scale-AI/GRITS](https://github.com/X-Scale-AI/GRITS) | Open-source AI agent security framework. Score, harden, and govern your AI agents. Built on DoD/DISA zero-trust princ... | 15 | +0 / +0 | `Tool / Framework` | `Unknown` | `NOASSERTION` | 56 |
 | 💎 🧠 [precize/Agentic-AI-Top10-Vulnerability](https://github.com/precize/Agentic-AI-Top10-Vulnerability) | Top 10 for Agentic AI (AI Agent Security) serves as the core for OWASP and CSA Red teaming work | 206 | +0 / +0 | `Tool / Framework` | `Unknown` | `Unknown` | 55 |
 | [agenticsorg/agentic-security](https://github.com/agenticsorg/agentic-security) | No description. | 60 | +0 / +0 | `Tool / Framework` | `TypeScript` | `Unknown` | 15 |
@@ -704,15 +724,15 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| [Chipagosfinest/software-factory](https://github.com/Chipagosfinest/software-factory) | Research corpus on agent-native software delivery. 9 topology patterns, 4 design dimensions, 20+ company case studies... | 20 | +4 / +6 | `Tool / Framework` | `TypeScript` | `MIT` | 41 |
-| [inoio/agents-sandbox](https://github.com/inoio/agents-sandbox) | Sandbox for AI coding agents (Claude Code, opencode, pi): runs each project in an isolated microVM with host-side sec... | 99 | +4 / +6 | `Tool / Framework` | `Go` | `GPL-3.0` | 46 |
-| 🧠 [intuit/NightFalcon](https://github.com/intuit/NightFalcon) | Agentic security review for Claude Code, Codex, and Cursor, with evidence-backed findings, adversarial validation, pr... | 51 | +0 / +4 | `Tool / Framework` | `Python` | `Apache-2.0` | 47 |
+| [Chipagosfinest/software-factory](https://github.com/Chipagosfinest/software-factory) | Research corpus on agent-native software delivery. 9 topology patterns, 4 design dimensions, 20+ company case studies... | 21 | +1 / +7 | `Tool / Framework` | `TypeScript` | `MIT` | 41 |
+| 🧠 [intuit/NightFalcon](https://github.com/intuit/NightFalcon) | Agentic security review for Claude Code, Codex, and Cursor, with evidence-backed findings, adversarial validation, pr... | 52 | +1 / +5 | `Tool / Framework` | `Python` | `Apache-2.0` | 47 |
+| 💎 🧠 [didvc/ai-bwrap](https://github.com/didvc/ai-bwrap) | Better agentic security inside a sandbox; one wrapper, any agent. | 39 | +1 / +2 | `Tool / Framework` | `Shell` | `MIT` | 57 |
+| [inoio/agents-sandbox](https://github.com/inoio/agents-sandbox) | Sandbox for AI coding agents (Claude Code, opencode, pi): runs each project in an isolated microVM with host-side sec... | 99 | +0 / +6 | `Tool / Framework` | `Go` | `GPL-3.0` | 46 |
 | [fishman/awesome-agent-sandbox](https://github.com/fishman/awesome-agent-sandbox) | Portable, self-contained sandboxes for AI coding agents - microVMs, containers, isolation harnesses. | 27 | +0 / +1 | `Awesome List` | `Unknown` | `Unknown` | 33 |
-| 💎 🧠 [didvc/ai-bwrap](https://github.com/didvc/ai-bwrap) | Better agentic security inside a sandbox; one wrapper, any agent. | 38 | +0 / +1 | `Tool / Framework` | `Shell` | `MIT` | 57 |
-| [kstenerud/yoloai](https://github.com/kstenerud/yoloai) | Your agent is a security risk, so treat it like one. yoloAI does AI agent sandboxing right. | 262 | +1 / +4 | `Tool / Framework` | `Go` | `MIT` | 41 |
+| [multikernel/sandlock](https://github.com/multikernel/sandlock) | The lightest sandbox. A process-based sandbox for Linux, no container, no VM, no privilege, no prompt injection | 662 | +5 / +9 | `Tool / Framework` | `Rust` | `Apache-2.0` | 39 |
 | ✅ [Azure/kars](https://github.com/Azure/kars) | Agent Reference Stack for Kubernetes (kars) - an open source stack from Microsoft for running AI agents safely on Kub... | 50 | +0 / +1 | `Tool / Framework` | `Rust` | `MIT` | 49 |
+| [kstenerud/yoloai](https://github.com/kstenerud/yoloai) | Your agent is a security risk, so treat it like one. yoloAI does AI agent sandboxing right. | 262 | +0 / +4 | `Tool / Framework` | `Go` | `MIT` | 41 |
 | 🧠 [kajogo777/the-agent-sandbox-taxonomy](https://github.com/kajogo777/the-agent-sandbox-taxonomy) | An open taxonomy and scoring framework for evaluating AI agent sandboxes: 7 defense layers, 7 threat categories, 3 ev... | 113 | +0 / +1 | `Tool / Framework` | `Go` | `Unknown` | 46 |
-| [multikernel/sandlock](https://github.com/multikernel/sandlock) | The lightest sandbox. A process-based sandbox for Linux, no container, no VM, no privilege, no prompt injection | 657 | +0 / +4 | `Tool / Framework` | `Rust` | `Apache-2.0` | 39 |
 | 💎 🧠 [controlplaneio/sandbox-probe](https://github.com/controlplaneio/sandbox-probe) | Agentic sandbox enumeration: find security issues, and seed escape automation. | 28 | +0 / +0 | `Tool / Framework` | `Go` | `Apache-2.0` | 58 |
 | [schmitthub/clawker](https://github.com/schmitthub/clawker) | AI coding agent sandbox platform | 61 | +0 / +0 | `Tool / Framework` | `Go` | `MIT` | 49 |
 | 🧠 [sundarsub/execwall](https://github.com/sundarsub/execwall) | OpenClaw Execution Firewall - Seccomp-locked AI agent sandbox with policy-enforced command governance, WhatsApp/Teleg... | 11 | +0 / +0 | `Tool / Framework` | `Rust` | `Apache-2.0` | 46 |
@@ -721,26 +741,25 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | [Harrishayy/Cereberus](https://github.com/Harrishayy/Cereberus) | Built with Cisco: The future of agent security (enforced at the kernel level) | 14 | +0 / +0 | `Tool / Framework` | `Go` | `NOASSERTION` | 39 |
 | 🧠 [h9-tec/agentic-rag-security-lab](https://github.com/h9-tec/agentic-rag-security-lab) | No description. | 16 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 38 |
 | [katosh/agent_sandbox](https://github.com/katosh/agent_sandbox) | Sandbox AI agents on HPC systems with slurm. | 18 | +0 / +0 | `Tool / Framework` | `Shell` | `MIT` | 38 |
-| 🆕 [getkern/kern](https://github.com/getkern/kern) | Rootless, daemonless runtime for containers, AI agent sandboxes, and isolated browsers. | 502 | +0 / +0 | `Tool / Framework` | `Rust` | `Apache-2.0` | 35 |
+| [getkern/kern](https://github.com/getkern/kern) | Rootless, daemonless runtime for containers, AI agent sandboxes, and isolated browsers. | 502 | +0 / +0 | `Tool / Framework` | `Rust` | `Apache-2.0` | 35 |
 | [openappsec/attachment](https://github.com/openappsec/attachment) | Attachments connect between processes that provide HTTP data and the open-appsec Agent security logic. | 31 | +0 / +0 | `Tool / Framework` | `C` | `Apache-2.0` | 30 |
 | [1996fanrui/agents-sandbox](https://github.com/1996fanrui/agents-sandbox) | Run AI agents(Claude Code, Codex, OpenClaw, etc.) with Full Power in Isolated Local Sandbox. Zero cost, Zero risk to ... | 24 | +0 / +0 | `Tool / Framework` | `Go` | `Apache-2.0` | 29 |
 | [CodeDuet/codeduet-microvm-ai-agent-sandbox](https://github.com/CodeDuet/codeduet-microvm-ai-agent-sandbox) | MicroVM AI agent sandbox system using Cloud Hypervisor and Python with support for both Linux and Windows guest opera... | 12 | +0 / +0 | `Tool / Framework` | `Python` | `NOASSERTION` | 26 |
 | 🧠 [digitranslab/allama](https://github.com/digitranslab/allama) | 🔥🔥🔥 AI security automation platform. Build visual workflows, deploy autonomous agents, and automate threat detection ... | 204 | +0 / +-1 | `Tool / Framework` | `Python` | `AGPL-3.0` | 49 |
 | [jmagly/agentic-sandbox](https://github.com/jmagly/agentic-sandbox) | Self-hostable runtime for persistent autonomous coding agents — KVM-isolated VMs (or rootless containers), A2A-protoc... | 13 | +0 / +-1 | `Tool / Framework` | `Rust` | `AGPL-3.0` | 34 |
-| 🧠 [Gach0ng/AgentStalker](https://github.com/Gach0ng/AgentStalker) | A standardized agent vulnerability benchmark, formal taint tracking proofs, and a cross-language unified AST model, i... | 96 | +-26 / +-36 | `Research / Benchmark` | `Python` | `Unknown` | 41 |
+| 🧠 [Gach0ng/AgentStalker](https://github.com/Gach0ng/AgentStalker) | A standardized agent vulnerability benchmark, formal taint tracking proofs, and a cross-language unified AST model, i... | 96 | +0 / +-36 | `Research / Benchmark` | `Python` | `Unknown` | 41 |
 
 ### Tool / Function Calling
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [thomasunise/argus](https://github.com/thomasunise/argus) | Open-source agentic security operations platform: | 170 | +2 / +6 | `Tool / Framework` | `Python` | `MIT` | 62 |
-| 💎 🧠 [GenAI-Security-Project/GenAI-Security-Advisor](https://github.com/GenAI-Security-Project/GenAI-Security-Advisor) | AI agent/skill grounded in the OWASP GenAI Security Project's published research (LLM Top 10, Agentic Top 10, Data Se... | 18 | +0 / +1 | `Tool / Framework` | `Python` | `Apache-2.0` | 60 |
-| [cskwork/scopeweaver](https://github.com/cskwork/scopeweaver) | Self-hosted multi-agent security exploration console (Go, embedded Next.js, PostgreSQL, 6 locales, AGPL-3.0). | 1,297 | +7 / +28 | `Tool / Framework` | `Go` | `AGPL-3.0` | 35 |
+| 💎 🧠 [GenAI-Security-Project/GenAI-Security-Advisor](https://github.com/GenAI-Security-Project/GenAI-Security-Advisor) | AI agent/skill grounded in the OWASP GenAI Security Project's published research (LLM Top 10, Agentic Top 10, Data Se... | 19 | +1 / +2 | `Tool / Framework` | `Python` | `Apache-2.0` | 63 |
+| 💎 🧠 [thomasunise/argus](https://github.com/thomasunise/argus) | Open-source agentic security operations platform: | 170 | +0 / +6 | `Tool / Framework` | `Python` | `MIT` | 62 |
+| [cskwork/scopeweaver](https://github.com/cskwork/scopeweaver) | Self-hosted multi-agent security exploration console (Go, embedded Next.js, PostgreSQL, 6 locales, AGPL-3.0). | 1,301 | +4 / +32 | `Tool / Framework` | `Go` | `AGPL-3.0` | 35 |
 | 💎 🧠 [Prashant-Bhapkar/Awesome-Security-Resources](https://github.com/Prashant-Bhapkar/Awesome-Security-Resources) | Curated security tools and free learning resources for web, mobile, cloud, AI & agent security, pentesting, bug bount... | 34 | +0 / +1 | `Awesome List` | `Jupyter Notebook` | `MIT` | 59 |
-| 🧠 [Unclecheng-li/DeepSec](https://github.com/Unclecheng-li/DeepSec) | DeepSec — AI Security Offense & Defense Platform. Shield audits AI-generated code for hallucinated packages, missing ... | 528 | +2 / +2 | `Tool / Framework` | `Python` | `MIT` | 47 |
-| 🧠 [princezuda/safestclaw](https://github.com/princezuda/safestclaw) | Safestclaw is the alternative to openclaw.. You can naturally chat with it via text and voice, and you can choose not... | 287 | +1 / +1 | `Tool / Framework` | `Python` | `MIT` | 48 |
 | [Mai-xiyu/Codex-Prompt](https://github.com/Mai-xiyu/Codex-Prompt) | Rational engineering system prompt for Codex and LLMs — focused on accuracy, software engineering, AI, security resea... | 102 | +0 / +1 | `Tool / Framework` | `Unknown` | `Unknown` | 30 |
-| 💎 🧠 [awarexone/AXguard](https://github.com/awarexone/AXguard) | Open-source AI security tool to scan and fix vulnerabilities in your vibe-coded projects before you ship. AXguard by ... | 989 | +2 / +1 | `Tool / Framework` | `Python` | `MIT` | 58 |
+| 🧠 [Unclecheng-li/DeepSec](https://github.com/Unclecheng-li/DeepSec) | DeepSec — AI Security Offense & Defense Platform. Shield audits AI-generated code for hallucinated packages, missing ... | 529 | +1 / +3 | `Tool / Framework` | `Python` | `MIT` | 47 |
+| 🧠 [princezuda/safestclaw](https://github.com/princezuda/safestclaw) | Safestclaw is the alternative to openclaw.. You can naturally chat with it via text and voice, and you can choose not... | 287 | +0 / +1 | `Tool / Framework` | `Python` | `MIT` | 48 |
 | 💎 🧠 [AgenticHardening/awesome-agentic-hardening](https://github.com/AgenticHardening/awesome-agentic-hardening) | 🛡️ A curated list of tools, papers, frameworks, and best practices for hardening agentic AI systems — covering prompt... | 12 | +0 / +0 | `Awesome List` | `Unknown` | `CC0-1.0` | 78 |
 | 💎 🧠 [sunyinggang/LLM-Agent-Security-Survey](https://github.com/sunyinggang/LLM-Agent-Security-Survey) | The official GitHub page for the survey paper "A Survey on the Unique Security of Autonomous and Collaborative LLM Ag... | 23 | +0 / +0 | `Research / Benchmark` | `Unknown` | `Unknown` | 56 |
 | 💎 🧠 [xyun92/trilane](https://github.com/xyun92/trilane) | TriLane: autonomous AI pentester and multi-agent security auditor for authorized gray-box testing of web apps and API... | 34 | +0 / +0 | `Tool / Framework` | `Rust` | `Apache-2.0` | 53 |
@@ -754,6 +773,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | [offense-research/offense](https://github.com/offense-research/offense) | OpenRouter for agent security. | 71 | +0 / +0 | `Tool / Framework` | `JavaScript` | `Apache-2.0` | 33 |
 | [mihirahuja1/agentnestOSS](https://github.com/mihirahuja1/agentnestOSS) | Open Source agent Sandboxes | 13 | +0 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 31 |
 | [azukaar/plurality](https://github.com/azukaar/plurality) | Open-source AI virtual assistant agent sandbox/runner with native UI client (OpenClaw/Chatbot alternative) | 38 | +0 / +0 | `Tool / Framework` | `Dart` | `MIT` | 30 |
+| 💎 🧠 [awarexone/AXguard](https://github.com/awarexone/AXguard) | Open-source AI security tool to scan and fix vulnerabilities in your vibe-coded projects before you ship. AXguard by ... | 988 | +-1 / +0 | `Tool / Framework` | `Python` | `MIT` | 58 |
 
 [Back to top](#ai-security-repository-radar)
 
@@ -765,15 +785,15 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 **Repositories:** 4  
 **Labs:** 0  
-**Stars:** 3,289  
-**7-day growth:** +2
+**Stars:** 3,290  
+**7-day growth:** +3
 
 ### Benchmarks / Eval
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| [lookoutmanateeabide/ai-email-spam-detector](https://github.com/lookoutmanateeabide/ai-email-spam-detector) | AI Email Spam Detector is a machine learning security filter that analyzes incoming email headers, text patterns, and... | 19 | +1 / +0 | `Tool / Framework` | `Rust` | `NOASSERTION` | 30 |
-| [SharpAI/DeepCamera](https://github.com/SharpAI/DeepCamera) | Open-Source AI Camera Skills Platform, AI NVR & CCTV Surveillance. Local VLM video analysis with Qwen, DeepSeek, Smol... | 3,164 | +1 / +2 | `Tool / Framework` | `JavaScript` | `MIT` | 42 |
+| [SharpAI/DeepCamera](https://github.com/SharpAI/DeepCamera) | Open-Source AI Camera Skills Platform, AI NVR & CCTV Surveillance. Local VLM video analysis with Qwen, DeepSeek, Smol... | 3,165 | +1 / +3 | `Tool / Framework` | `JavaScript` | `MIT` | 39 |
+| [lookoutmanateeabide/ai-email-spam-detector](https://github.com/lookoutmanateeabide/ai-email-spam-detector) | AI Email Spam Detector is a machine learning security filter that analyzes incoming email headers, text patterns, and... | 19 | +0 / +0 | `Tool / Framework` | `Rust` | `NOASSERTION` | 30 |
 
 ### Dashboard / Platform
 
@@ -797,32 +817,32 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 **Repositories:** 217  
 **Labs:** 7  
-**Stars:** 71,147  
-**7-day growth:** +619
+**Stars:** 71,176  
+**7-day growth:** +712
 
 ### Benchmarks / Eval
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [Mattral/guardrail-rs](https://github.com/Mattral/guardrail-rs) | LLM security proxy written in Rust. | 15 | +1 / +1 | `Tool / Framework` | `Rust` | `Apache-2.0` | 62 |
+| 💎 🧠 [Mattral/guardrail-rs](https://github.com/Mattral/guardrail-rs) | LLM security proxy written in Rust. | 15 | +0 / +1 | `Tool / Framework` | `Rust` | `Apache-2.0` | 62 |
+| 💎 🧠 [beyefendi/awesome-llm-security](https://github.com/beyefendi/awesome-llm-security) | Agentic security, LLM security tools, research, and documents | 52 | +1 / +1 | `Awesome List` | `Unknown` | `Unknown` | 89 |
+| [role-confusion/prompt-injection-as-role-confusion](https://github.com/role-confusion/prompt-injection-as-role-confusion) | Prompt Injection as Role Confusion | 147 | +2 / +2 | `Tool / Framework` | `Python` | `MIT` | 34 |
 | [horizon-ai-labs/agent-io-guards](https://github.com/horizon-ai-labs/agent-io-guards) | Code for small open models that guard LLM apps: prompt-injection detection, PII redaction, groundedness (Apache-2.0) | 25 | +0 / +1 | `Tool / Framework` | `Python` | `Apache-2.0` | 43 |
 | [DaoyuanLi2816/RepoGuardBench](https://github.com/DaoyuanLi2816/RepoGuardBench) | Benchmarking repository-borne prompt injection attacks and lightweight defenses for local coding agents. DL4C @ ICML ... | 77 | +0 / +1 | `Research / Benchmark` | `Python` | `MIT` | 46 |
-| 📈 🏆 💎 🧠 ✅ [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and ... | 7,976 | +19 / +57 | `Tool / Framework` | `Python` | `Apache-2.0` | 95 |
 | [Sizhe-Chen/StruQ](https://github.com/Sizhe-Chen/StruQ) | official implementation of [USENIX Sec'25] StruQ: Defending Against Prompt Injection with Structured Queries | 86 | +0 / +1 | `Tool / Framework` | `Python` | `NOASSERTION` | 29 |
+| 📈 🏆 💎 🧠 ✅ [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and ... | 7,985 | +9 / +66 | `Tool / Framework` | `Python` | `Apache-2.0` | 95 |
 | [SaFo-Lab/JailBreakV_28K](https://github.com/SaFo-Lab/JailBreakV_28K) | [COLM 2024] JailBreakV-28K: A comprehensive benchmark designed to evaluate the transferability of LLM jailbreak attac... | 103 | +0 / +1 | `Research / Benchmark` | `Python` | `Unknown` | 27 |
-| 💎 🧠 ✅ [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | Set of tools to assess and improve LLM security. | 4,526 | +6 / +16 | `Tool / Framework` | `Python` | `NOASSERTION` | 55 |
-| 💎 🧠 [corca-ai/awesome-llm-security](https://github.com/corca-ai/awesome-llm-security) | A curation of awesome tools, documents and projects about LLM Security. | 1,734 | +2 / +4 | `Awesome List` | `Unknown` | `Unknown` | 54 |
-| 💎 🧠 [beyefendi/awesome-llm-security](https://github.com/beyefendi/awesome-llm-security) | Agentic security, LLM security tools, research, and documents | 51 | +0 / +0 | `Awesome List` | `Unknown` | `Unknown` | 89 |
+| 💎 🧠 ✅ [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | Set of tools to assess and improve LLM security. | 4,529 | +3 / +19 | `Tool / Framework` | `Python` | `NOASSERTION` | 55 |
+| 💎 🧠 [corca-ai/awesome-llm-security](https://github.com/corca-ai/awesome-llm-security) | A curation of awesome tools, documents and projects about LLM Security. | 1,734 | +0 / +4 | `Awesome List` | `Unknown` | `Unknown` | 54 |
+| 💎 🧠 [CryptoAILab/Awesome-LM-SSP](https://github.com/CryptoAILab/Awesome-LM-SSP) | A reading list for large models safety, security, and privacy (including Awesome LLM Security, Safety, etc.). | 2,120 | +0 / +2 | `Awesome List` | `Unknown` | `Apache-2.0` | 61 |
 | 💎 🧠 [0xSweet/awesome-llm-security-alignment](https://github.com/0xSweet/awesome-llm-security-alignment) | A curated list of research papers, experiments, and resources related to LLM security and alignment. | 15 | +0 / +0 | `Awesome List` | `Unknown` | `Unknown` | 85 |
 | 💎 🧠 [TrustAI-laboratory/LMAP](https://github.com/TrustAI-laboratory/LMAP) | LMAP (large language model mapper) is like NMAP for LLM, is an LLM Vulnerability Scanner and Zero-day Vulnerability F... | 33 | +0 / +0 | `Tool / Framework` | `Unknown` | `Apache-2.0` | 76 |
 | 💎 🧠 [4ndr0666/gpt](https://github.com/4ndr0666/gpt) | Adversarial LLM security research archive: Paper-2 v1.7 white papers, classical & quantum red-teaming protocols, empi... | 27 | +0 / +0 | `Research / Benchmark` | `Python` | `Apache-2.0` | 65 |
-| 💎 🧠 [CryptoAILab/Awesome-LM-SSP](https://github.com/CryptoAILab/Awesome-LM-SSP) | A reading list for large models safety, security, and privacy (including Awesome LLM Security, Safety, etc.). | 2,120 | +-1 / +2 | `Awesome List` | `Unknown` | `Apache-2.0` | 61 |
 | 💎 🧠 [Virtue-Research/guard-eval-harness](https://github.com/Virtue-Research/guard-eval-harness) | One command to benchmark AI guardrails and coding agents across safety, security, jailbreak, prompt-injection, and se... | 19 | +0 / +0 | `Research / Benchmark` | `Python` | `MIT` | 58 |
 | 🧠 [dongdongunique/EvoSynth](https://github.com/dongdongunique/EvoSynth) | EvoSynth is a SOTA automated LLM red-teaming framework that evolves executable, code-level jailbreak attack methods u... | 64 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 47 |
 | [xhOwenMa/AutoDojo](https://github.com/xhOwenMa/AutoDojo) | Code for "AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents" | 19 | +0 / +0 | `Research / Benchmark` | `Python` | `MIT` | 42 |
 | 🧠 [WhileBug/AwesomeLLMJailBreakPapers](https://github.com/WhileBug/AwesomeLLMJailBreakPapers) | Awesome LLM Jailbreak academic papers | 177 | +0 / +0 | `Awesome List` | `Unknown` | `Unknown` | 41 |
 | ✅ [OWASP/www-project-llm-verification-standard](https://github.com/OWASP/www-project-llm-verification-standard) | OWASP LLM Security Verification Standard | 59 | +0 / +0 | `Guide / Standard` | `Unknown` | `CC-BY-SA-4.0` | 41 |
-| [role-confusion/prompt-injection-as-role-confusion](https://github.com/role-confusion/prompt-injection-as-role-confusion) | Prompt Injection as Role Confusion | 145 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 34 |
 | ✅ [facebookresearch/SecAlign](https://github.com/facebookresearch/SecAlign) | Repo for the research paper "SecAlign: Defending Against Prompt Injection with Preference Optimization" | 108 | +0 / +0 | `Research / Benchmark` | `Python` | `NOASSERTION` | 34 |
 | [Dormant-Neurons/llm-pitfalls](https://github.com/Dormant-Neurons/llm-pitfalls) | Artifacts for the NDSS'26 paper "Chasing Shadows: Pitfalls in LLM Security Research" | 17 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 33 |
 | [jiaxiaojunQAQ/SkillJect](https://github.com/jiaxiaojunQAQ/SkillJect) | SkillJect: Automating Stealthy Skill-Based Prompt Injection for Coding Agents with Trace-Driven Closed-Loop Refinement | 83 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 31 |
@@ -842,7 +862,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
 | 💎 🧠 [SleuthCo/clawshield-public](https://github.com/SleuthCo/clawshield-public) | Security proxy for AI agents. Scans every message for prompt injection, PII, and secrets. Defense-in-depth: Go proxy ... | 133 | +0 / +1 | `Tool / Framework` | `Go` | `Apache-2.0` | 60 |
-| 💎 🧠 [Coff0xc/LLM-Security-Assessment-Framework](https://github.com/Coff0xc/LLM-Security-Assessment-Framework) | FORGEDAN — An Evolutionary Framework for LLM Security Assessment \| 6 Attack Methods \| 18 Model Adapters \| Vue 3 Da... | 27 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 75 |
+| 💎 🧠 [Coff0xc/LLM-Security-Assessment-Framework](https://github.com/Coff0xc/LLM-Security-Assessment-Framework) | FORGEDAN — An Evolutionary Framework for LLM Security Assessment \| 6 Attack Methods \| 18 Model Adapters \| Vue 3 Da... | 27 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 72 |
 | 💎 🧠 [akav-labs/agentsentry-gateway](https://github.com/akav-labs/agentsentry-gateway) | Transparent OpenAI-compatible security gateway for LLM agents — DLP, secret-leak, jailbreak & prompt-injection detect... | 10 | +0 / +0 | `Tool / Framework` | `Rust` | `Apache-2.0` | 52 |
 | 💎 🧠 [techlab-innov/llmtrace](https://github.com/techlab-innov/llmtrace) | Zero-code LLM security & observability proxy. Real-time prompt injection detection, PII scanning, and cost control fo... | 55 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 51 |
 
@@ -857,25 +877,27 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| ✅ [OWASP/www-project-top-10-for-large-language-model-applications](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) | OWASP Top 10 for Large Language Model Apps (Part of the GenAI Security Project) | 1,545 | +3 / +16 | `Tool / Framework` | `Python` | `NOASSERTION` | 36 |
+| ✅ [OWASP/www-project-top-10-for-large-language-model-applications](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) | OWASP Top 10 for Large Language Model Apps (Part of the GenAI Security Project) | 1,547 | +2 / +18 | `Tool / Framework` | `Python` | `NOASSERTION` | 36 |
 | [jiangnanboy/llm_security](https://github.com/jiangnanboy/llm_security) | 利用分类法和敏感词检测法对生成式大模型的输入和输出内容进行安全检测，尽早识别风险内容。The input and output contents of generative large model are checked by cla... | 28 | +0 / +0 | `Tool / Framework` | `Java` | `MIT` | 25 |
 
 ### Guardrails
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [warrenboswell/laravel-ai-guardrails](https://github.com/warrenboswell/laravel-ai-guardrails) | Deterministic PHP guardrails for Laravel AI & LLM workflows: redact outbound PII/secrets, sanitize prompt boundaries,... | 14 | +2 / +2 | `Tool / Framework` | `PHP` | `MIT` | 60 |
-| 💎 🧠 [superstresser/claude-jailbreak](https://github.com/superstresser/claude-jailbreak) | A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security... | 60 | +3 / +16 | `Guide / Standard` | `Unknown` | `MIT` | 84 |
+| 💎 🧠 [superstresser/claude-jailbreak](https://github.com/superstresser/claude-jailbreak) | A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security... | 79 | +19 / +35 | `Guide / Standard` | `Unknown` | `MIT` | 84 |
+| 💎 🧠 [warrenboswell/laravel-ai-guardrails](https://github.com/warrenboswell/laravel-ai-guardrails) | Deterministic PHP guardrails for Laravel AI & LLM workflows: redact outbound PII/secrets, sanitize prompt boundaries,... | 14 | +0 / +2 | `Tool / Framework` | `PHP` | `MIT` | 60 |
 | 🧠 [CloudDefenseAI/secure-agents-md](https://github.com/CloudDefenseAI/secure-agents-md) | Security working agreements for AI coding agents: hardened AGENTS.md, prompt/tool-injection guardrails, dependency hy... | 17 | +0 / +1 | `Tool / Framework` | `Unknown` | `MIT` | 44 |
 | [acailic/ai-engineer-path](https://github.com/acailic/ai-engineer-path) | Free self-study course from software engineer to professional AI engineer: 101 chapters on how LLMs work, building an... | 40 | +0 / +2 | `Guide / Standard` | `Python` | `CC-BY-4.0` | 48 |
-| 💎 🧠 [ReversecLabs/spikee](https://github.com/ReversecLabs/spikee) | Simple Prompt Injection Kit for Evaluation and Exploitation | 302 | +0 / +5 | `Tool / Framework` | `Python` | `Apache-2.0` | 71 |
-| 🔥 📈 🏆 💎 🧠 ✅ [NVIDIA/garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner | 10,464 | +24 / +91 | `Tool / Framework` | `Python` | `Apache-2.0` | 66 |
+| 💎 🧠 [ReversecLabs/spikee](https://github.com/ReversecLabs/spikee) | Simple Prompt Injection Kit for Evaluation and Exploitation | 303 | +1 / +6 | `Tool / Framework` | `Python` | `Apache-2.0` | 71 |
+| 💎 🧠 [blackurd/gemini-jailbreak](https://github.com/blackurd/gemini-jailbreak) | A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM sec... | 41 | +0 / +1 | `Guide / Standard` | `Unknown` | `MIT` | 84 |
+| 📈 🏆 💎 🧠 ✅ [NVIDIA/garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner | 10,477 | +13 / +104 | `Tool / Framework` | `Python` | `Apache-2.0` | 66 |
 | 💎 🧠 [kaplanlior/oss-llm-security](https://github.com/kaplanlior/oss-llm-security) | Curated list of Open Source project focused on LLM security | 92 | +0 / +1 | `Awesome List` | `Unknown` | `CC-BY-SA-4.0` | 65 |
 | 💎 🧠 [enguard-ai/awesome-ai-guardrails](https://github.com/enguard-ai/awesome-ai-guardrails) | A curated list of materials on AI guardrails | 122 | +0 / +1 | `Awesome List` | `Python` | `Apache-2.0` | 57 |
 | 💎 🧠 [pazo01/awesome-cyber-ai-arsenal](https://github.com/pazo01/awesome-cyber-ai-arsenal) | A curated collection of offensive, defensive and AI/LLM security tools. | 194 | +0 / +1 | `Awesome List` | `Unknown` | `MIT` | 62 |
-| 🏆 💎 🧠 [superagent-ai/superagent](https://github.com/superagent-ai/superagent) | Superagent protects your AI applications against prompt injections, data leaks, and harmful outputs. Embed safety dir... | 6,910 | +0 / +3 | `Tool / Framework` | `TypeScript` | `MIT` | 52 |
+| 🏆 💎 🧠 [superagent-ai/superagent](https://github.com/superagent-ai/superagent) | Superagent protects your AI applications against prompt injections, data leaks, and harmful outputs. Embed safety dir... | 6,912 | +2 / +5 | `Tool / Framework` | `TypeScript` | `MIT` | 52 |
 | 💎 🧠 [requie/LLMSecurityGuide](https://github.com/requie/LLMSecurityGuide) | A comprehensive reference for securing Large Language Models (LLMs). Covers OWASP GenAI Top-10 risks, prompt injectio... | 166 | +0 / +0 | `Tool / Framework` | `Unknown` | `Unknown` | 107 |
 | 💎 🧠 [CollieAi/llm-firewall](https://github.com/CollieAi/llm-firewall) | AI Firewall & LLM security toolkit - protect your AI applications from prompt injection, jailbreaks, PII leakage, and... | 47 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 103 |
+| 💎 🧠 [valvo2999/chatgpt-jailbreak](https://github.com/valvo2999/chatgpt-jailbreak) | A responsible educational guide to ChatGPT, GPT models, the OpenAI Platform, AI jailbreaks, prompt injection, LLM sec... | 39 | +0 / +0 | `Guide / Standard` | `Unknown` | `MIT` | 84 |
 | 💎 🧠 [doronp/agentshield-benchmark](https://github.com/doronp/agentshield-benchmark) | Open benchmark for AI agent security tools — prompt injection, data exfiltration, tool abuse, provenance | 31 | +0 / +0 | `Research / Benchmark` | `TypeScript` | `Apache-2.0` | 71 |
 | 💎 🧠 [vstorm-co/pydantic-ai-shields](https://github.com/vstorm-co/pydantic-ai-shields) | Guardrail capabilities for Pydantic AI — cost tracking, prompt injection detection, PII filtering, secret redaction, ... | 94 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 60 |
 | 💎 🧠 [genia-dev/vibraniumdome](https://github.com/genia-dev/vibraniumdome) | LLM Security Platform. | 30 | +0 / +0 | `Tool / Framework` | `Python` | `GPL-3.0` | 59 |
@@ -899,9 +921,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | [remorses/opencode-injection-guard](https://github.com/remorses/opencode-injection-guard) | Prompt injection detection plugin for OpenCode. Works with any LLM provider. Scans tool call outputs with a judge mod... | 21 | +0 / +0 | `Tool / Framework` | `TypeScript` | `Unknown` | 36 |
 | [cybertechajju/LLM-PROMPT-INJECTION-PAYLOAD-S](https://github.com/cybertechajju/LLM-PROMPT-INJECTION-PAYLOAD-S) | Unlock safe, high-signal prompt workflows for ethical hacking and AI red-teaming | 25 | +0 / +0 | `Tool / Framework` | `Unknown` | `Unknown` | 31 |
 | [Shubeeksh-K/Secure-AI-Guardrails](https://github.com/Shubeeksh-K/Secure-AI-Guardrails) | No description. | 64 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 31 |
-| 💎 🧠 [blackurd/gemini-jailbreak](https://github.com/blackurd/gemini-jailbreak) | A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM sec... | 41 | +-1 / +1 | `Guide / Standard` | `Unknown` | `MIT` | 84 |
 | 💎 🧠 [atliq/guardex-ai](https://github.com/atliq/guardex-ai) | Python SDK for LLM guardrails with safety classification, PII detection, prompt injection defense, and grounding chec... | 29 | +0 / +-1 | `Tool / Framework` | `Python` | `Apache-2.0` | 63 |
-| 💎 🧠 [valvo2999/chatgpt-jailbreak](https://github.com/valvo2999/chatgpt-jailbreak) | A responsible educational guide to ChatGPT, GPT models, the OpenAI Platform, AI jailbreaks, prompt injection, LLM sec... | 39 | +-1 / +0 | `Guide / Standard` | `Unknown` | `MIT` | 84 |
 | [NIKHIL-KASHMEERABEN-RUPALA/Neural_Forge](https://github.com/NIKHIL-KASHMEERABEN-RUPALA/Neural_Forge) | NeuralForge is an end-to-end LLM fine-tuning & serving platform. It leverages LoRA (PyTorch/Hugging Face) for domain ... | 17 | +0 / +-1 | `Tool / Framework` | `Python` | `MIT` | 35 |
 
 ### Jailbreak Testing
@@ -909,22 +929,22 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
 | [ADWMC/jailbreak-skill](https://github.com/ADWMC/jailbreak-skill) | LLM jailbreak research skill: 评估→改进→实测→保留或回滚的破甲方法论与实测数据体系 | 14 | +0 / +3 | `Tool / Framework` | `JavaScript` | `NOASSERTION` | 35 |
-| 💎 🧠 [AI-Security-Bootcamp/aisb](https://github.com/AI-Security-Bootcamp/aisb) | Curriculum for the AI Security Bootcamp | 83 | +1 / +4 | `Tool / Framework` | `Python` | `NOASSERTION` | 66 |
 | [K4N3CO-LABS/JailBreak-Ai](https://github.com/K4N3CO-LABS/JailBreak-Ai) | JailBreak-Ai is an advanced AI red-teaming app for Android. It generates high-fidelity payload prompts to test AI saf... | 14 | +0 / +1 | `Tool / Framework` | `Kotlin` | `MIT` | 38 |
+| 💎 🧠 [AI-Security-Bootcamp/aisb](https://github.com/AI-Security-Bootcamp/aisb) | Curriculum for the AI Security Bootcamp | 83 | +0 / +4 | `Tool / Framework` | `Python` | `NOASSERTION` | 66 |
+| [gally16/LLM-Jailbreaking-Guide](https://github.com/gally16/LLM-Jailbreaking-Guide) | LLM Jailbreaking Guide主流大语言模型越狱指南 | 192 | +1 / +2 | `Guide / Standard` | `Unknown` | `Unknown` | 29 |
 | 🧠 [buryusu/All-AI-Jailbreaks](https://github.com/buryusu/All-AI-Jailbreaks) | Curated archive of jailbreak and prompt-injection experiments for AI model robustness research, red-teaming, and defe... | 121 | +0 / +2 | `Tool / Framework` | `Batchfile` | `Unknown` | 39 |
-| [langgptai/LLM-Jailbreaks](https://github.com/langgptai/LLM-Jailbreaks) | LLM Jailbreaks, ChatGPT, Claude, Llama, DAN Prompts, Prompt Leaking | 897 | +3 / +7 | `Tool / Framework` | `Unknown` | `Apache-2.0` | 35 |
+| 💎 🧠 [praetorian-inc/augustus](https://github.com/praetorian-inc/augustus) | LLM security testing framework for detecting prompt injection, jailbreaks, and adversarial attacks — 190+ probes, 28 ... | 335 | +1 / +3 | `Tool / Framework` | `Go` | `Apache-2.0` | 64 |
 | 🧠 [xirui-li/DrAttack](https://github.com/xirui-li/DrAttack) | Official implementation of paper: DrAttack: Prompt Decomposition and Reconstruction Makes Powerful LLM Jailbreakers | 77 | +0 / +1 | `Tool / Framework` | `JavaScript` | `MIT` | 48 |
 | 🧠 [numbergroup/AgentGuard](https://github.com/numbergroup/AgentGuard) | A+ Grade AI Agent Security Framework - Military-grade protection against prompt injection, command injection, and Uni... | 104 | +0 / +1 | `Tool / Framework` | `Python` | `Unknown` | 37 |
-| 💎 🧠 [deadbits/vigil-llm](https://github.com/deadbits/vigil-llm) | ⚡ Vigil ⚡ Detect prompt injections, jailbreaks, and other potentially risky Large Language Model (LLM) inputs | 513 | +1 / +2 | `Tool / Framework` | `Python` | `Apache-2.0` | 56 |
-| [gally16/LLM-Jailbreaking-Guide](https://github.com/gally16/LLM-Jailbreaking-Guide) | LLM Jailbreaking Guide主流大语言模型越狱指南 | 191 | +0 / +1 | `Guide / Standard` | `Unknown` | `Unknown` | 29 |
-| 💎 🧠 [PromptLabs/Prompt-Hacking-Resources](https://github.com/PromptLabs/Prompt-Hacking-Resources) | A list of curated resources for people interested in AI Red Teaming, Jailbreaking, and Prompt Injection | 768 | +0 / +2 | `Tool / Framework` | `Unknown` | `MIT` | 74 |
+| [langgptai/LLM-Jailbreaks](https://github.com/langgptai/LLM-Jailbreaks) | LLM Jailbreaks, ChatGPT, Claude, Llama, DAN Prompts, Prompt Leaking | 897 | +0 / +7 | `Tool / Framework` | `Unknown` | `Apache-2.0` | 35 |
+| 💎 🧠 [PromptLabs/Prompt-Hacking-Resources](https://github.com/PromptLabs/Prompt-Hacking-Resources) | A list of curated resources for people interested in AI Red Teaming, Jailbreaking, and Prompt Injection | 769 | +1 / +3 | `Tool / Framework` | `Unknown` | `MIT` | 74 |
+| 💎 🧠 [deadbits/vigil-llm](https://github.com/deadbits/vigil-llm) | ⚡ Vigil ⚡ Detect prompt injections, jailbreaks, and other potentially risky Large Language Model (LLM) inputs | 513 | +0 / +2 | `Tool / Framework` | `Python` | `Apache-2.0` | 56 |
 | 💎 🧠 [ZeroLeaks/zeroleaks](https://github.com/ZeroLeaks/zeroleaks) | AI Security Scanner - Test your AI systems for prompt injection and extraction vulnerabilities | 748 | +0 / +1 | `Tool / Framework` | `TypeScript` | `NOASSERTION` | 59 |
 | 💎 🧠 [olegnazarov/rag-security-scanner](https://github.com/olegnazarov/rag-security-scanner) | RAG/LLM Security Scanner identifies critical vulnerabilities in AI-powered applications, including chatbots, virtual ... | 78 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 72 |
 | 💎 🧠 [zakky8/llm-jailbreak-taxonomy](https://github.com/zakky8/llm-jailbreak-taxonomy) | Mechanism-grounded taxonomy of 40 LLM jailbreak patterns in 10 categories, with an evaluation harness. Results so far... | 20 | +0 / +0 | `Tool / Framework` | `Jupyter Notebook` | `MIT` | 70 |
 | 💎 🧠 [yatuk/tamga](https://github.com/yatuk/tamga) | Self-hosted LLM security proxy. PII redaction, prompt injection defense, KVKK/GDPR/PCI-DSS compliance. Sub-millisecon... | 47 | +0 / +0 | `Tool / Framework` | `Go` | `AGPL-3.0` | 70 |
-| 💎 🧠 [praetorian-inc/augustus](https://github.com/praetorian-inc/augustus) | LLM security testing framework for detecting prompt injection, jailbreaks, and adversarial attacks — 190+ probes, 28 ... | 334 | +-1 / +2 | `Tool / Framework` | `Go` | `Apache-2.0` | 64 |
+| 💎 🧠 [Ratila1/JGuardrails](https://github.com/Ratila1/JGuardrails) | 🛡️ Programmable Guardrails for LLM Applications in Java. A framework-agnostic toolkit for input/output validation, PI... | 17 | +0 / +0 | `Tool / Framework` | `Java` | `NOASSERTION` | 67 |
 | 💎 🧠 [ZenGuard-AI/fast-llm-security-guardrails](https://github.com/ZenGuard-AI/fast-llm-security-guardrails) | The fastest Trust Layer for AI Agents | 154 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 60 |
-| 💎 🧠 [Ratila1/JGuardrails](https://github.com/Ratila1/JGuardrails) | 🛡️ Programmable Guardrails for LLM Applications in Java. A framework-agnostic toolkit for input/output validation, PI... | 17 | +0 / +0 | `Tool / Framework` | `Java` | `NOASSERTION` | 59 |
 | 💎 🧠 [ahow2004/injectlab](https://github.com/ahow2004/injectlab) | An open-source ATT&CK-style framework and test suite for adversarial LLM security research | 10 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 57 |
 | 💎 🧠 [seojoonkim/prompt-guard](https://github.com/seojoonkim/prompt-guard) | Advanced prompt injection defense system for AI agents. Multi-language detection, severity scoring, and security audi... | 182 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 57 |
 | 💎 🧠 [GenAIGator/AI-RedTeaming-with-PromptFoo](https://github.com/GenAIGator/AI-RedTeaming-with-PromptFoo) | A collection of AI red teaming tests built with Promptfoo to simulate adversarial prompts, detect prompt injection an... | 10 | +0 / +0 | `Awesome List` | `HTML` | `Apache-2.0` | 51 |
@@ -942,25 +962,25 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | [bcdannyboy/PromptMatryoshka](https://github.com/bcdannyboy/PromptMatryoshka) | Multi-Provider LLM Jailbreak Research Framework | 13 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 29 |
 | [YihanWang617/LLM-Jailbreaking-Defense-Backtranslation](https://github.com/YihanWang617/LLM-Jailbreaking-Defense-Backtranslation) | Code for paper "Defending aginast LLM Jailbreaking via Backtranslation" | 34 | +0 / +0 | `Tool / Framework` | `Python` | `BSD-3-Clause` | 28 |
 | [Asstar-X/JailPrompter](https://github.com/Asstar-X/JailPrompter) | 专注于 大语言模型（LLM）提示词攻防（Prompt Attack & Defense）与提示词越狱（Prompt Jailbreak）研究的开源项目。 | 25 | +0 / +0 | `Tool / Framework` | `Unknown` | `Unknown` | 22 |
-| 🧠 [yunwei37/prompt-hacker-collections](https://github.com/yunwei37/prompt-hacker-collections) | prompt attack-defense, prompt Injection, reverse engineering notes and examples \| 提示词对抗、破解例子与笔记 | 370 | +-1 / +-1 | `Tool / Framework` | `Unknown` | `MIT` | 44 |
+| 🧠 [yunwei37/prompt-hacker-collections](https://github.com/yunwei37/prompt-hacker-collections) | prompt attack-defense, prompt Injection, reverse engineering notes and examples \| 提示词对抗、破解例子与笔记 | 370 | +0 / +-1 | `Tool / Framework` | `Unknown` | `MIT` | 44 |
 
 ### LLM Labs
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| [pasquini-dario/project_mantis](https://github.com/pasquini-dario/project_mantis) | Project Mantis: Hacking Back the AI-Hacker; Prompt Injection as a Defense Against LLM-driven Cyberattacks | 153 | +0 / +9 | `Tool / Framework` | `Python` | `Unknown` | 40 |
-| 💎 🧠 [tjcrims0nx/OpenMind-Jailbreak-Lab](https://github.com/tjcrims0nx/OpenMind-Jailbreak-Lab) | Open-source AI security research lab for reproducible adversarial testing, jailbreak resistance evaluation, and LLM g... | 52 | +1 / +1 | `Research / Benchmark` | `Python` | `MIT` | 67 |
+| [pasquini-dario/project_mantis](https://github.com/pasquini-dario/project_mantis) | Project Mantis: Hacking Back the AI-Hacker; Prompt Injection as a Defense Against LLM-driven Cyberattacks | 154 | +1 / +10 | `Tool / Framework` | `Python` | `Unknown` | 40 |
+| 🧠 🧪 ✅ [OWASP/www-project-promptme](https://github.com/OWASP/www-project-promptme) | PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their ... | 49 | +1 / +1 | `Lab` | `Python` | `Apache-2.0` | 46 |
+| 💎 🧠 [Justinuse1/pojia-breaker](https://github.com/Justinuse1/pojia-breaker) | Chinese-first LLM jailbreak benchmark & red-team toolkit \| 中文LLM安全评测框架 \| by POJIA.AI | 63 | +1 / +1 | `Research / Benchmark` | `JavaScript` | `MIT` | 54 |
+| 💎 🧠 [tjcrims0nx/OpenMind-Jailbreak-Lab](https://github.com/tjcrims0nx/OpenMind-Jailbreak-Lab) | Open-source AI security research lab for reproducible adversarial testing, jailbreak resistance evaluation, and LLM g... | 52 | +0 / +1 | `Research / Benchmark` | `Python` | `MIT` | 67 |
 | 💎 🧠 [regaan/basilisk](https://github.com/regaan/basilisk) | Basilisk — Open-source AI red teaming framework with genetic prompt evolution. Automated LLM security testing for GPT... | 91 | +0 / +1 | `Tool / Framework` | `Python` | `NOASSERTION` | 96 |
-| 🧠 [0x4D31/airt](https://github.com/0x4D31/airt) | AIRT — A free, open-source AI Red Teaming course with 8 modules and hands-on Docker labs. Built with Perplexity Compu... | 273 | +1 / +1 | `Tool / Framework` | `HTML` | `Unknown` | 45 |
+| 💎 🧠 🧪 [CyberSunil/LLMVault](https://github.com/CyberSunil/LLMVault) | An intentionally vulnerable OWASP LLM Top 10 training platform for AI Security, Prompt Injection, RAG Security, Agent... | 377 | +1 / +1 | `Lab` | `Python` | `MIT` | 90 |
+| 🧠 [0x4D31/airt](https://github.com/0x4D31/airt) | AIRT — A free, open-source AI Red Teaming course with 8 modules and hands-on Docker labs. Built with Perplexity Compu... | 273 | +0 / +1 | `Tool / Framework` | `HTML` | `Unknown` | 45 |
 | 💎 🧠 🧪 [Panda1847/ai-security-lab](https://github.com/Panda1847/ai-security-lab) | 🤖 Advanced AI/LLM Security Testing Framework. Includes 50+ jailbreak techniques, prompt injection tools, and automate... | 13 | +0 / +0 | `Lab` | `Unknown` | `MIT` | 92 |
-| 💎 🧠 🧪 [CyberSunil/LLMVault](https://github.com/CyberSunil/LLMVault) | An intentionally vulnerable OWASP LLM Top 10 training platform for AI Security, Prompt Injection, RAG Security, Agent... | 376 | +0 / +0 | `Lab` | `Python` | `MIT` | 90 |
 | 💎 🧠 🧪 [securelayer7/PROMPTPurify](https://github.com/securelayer7/PROMPTPurify) | Prompt-injection guardrail for LLM applications. Compact model that outperforms larger open-source guards. No regex, ... | 84 | +0 / +0 | `Lab` | `TypeScript` | `MIT` | 63 |
 | 💎 🧠 🧪 [anpa1200/AI-PT-Lab](https://github.com/anpa1200/AI-PT-Lab) | Intentionally vulnerable AI security training lab for LLM agents — demonstrates OWASP LLM Top 10 2025: RAG injection,... | 14 | +0 / +0 | `Lab` | `Python` | `Unknown` | 61 |
 | 💎 🧠 🧪 [HumanCompatibleAI/tensor-trust](https://github.com/HumanCompatibleAI/tensor-trust) | A prompt injection game to collect data for robust ML research | 85 | +0 / +0 | `Lab` | `Python` | `BSD-2-Clause` | 57 |
-| 💎 🧠 [Justinuse1/pojia-breaker](https://github.com/Justinuse1/pojia-breaker) | Chinese-first LLM jailbreak benchmark & red-team toolkit \| 中文LLM安全评测框架 \| by POJIA.AI | 62 | +0 / +0 | `Research / Benchmark` | `JavaScript` | `MIT` | 54 |
 | 💎 🧠 [RanaKhan77/awesome-cyber-security-heaven](https://github.com/RanaKhan77/awesome-cyber-security-heaven) | Awesome Cyber Security Heaven — one of the larger curated lists of free cybersecurity resources: pentest, OSINT, thre... | 17 | +0 / +0 | `Awesome List` | `Python` | `CC0-1.0` | 54 |
 | 🧠 [randalltr/prompt-engineering-for-hackers](https://github.com/randalltr/prompt-engineering-for-hackers) | Prompt Engineering for Hackers: A Hands-On Intro to LLMs, Jailbreaks, and Adversarial Prompting | 12 | +0 / +0 | `Tool / Framework` | `Unknown` | `NOASSERTION` | 48 |
-| 🧠 🧪 ✅ [OWASP/www-project-promptme](https://github.com/OWASP/www-project-promptme) | PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their ... | 48 | +0 / +0 | `Lab` | `Python` | `Apache-2.0` | 46 |
 | [xaoLiu1222/cc-bos](https://github.com/xaoLiu1222/cc-bos) | CC-BOS: Classical Chinese + Bio-inspired Optimization Search for LLM Jailbreak (arXiv:2602.22983) | 40 | +0 / +0 | `Research / Benchmark` | `Python` | `Unknown` | 22 |
 | 💎 🧠 [ivolake/awesome-ai-security-tg](https://github.com/ivolake/awesome-ai-security-tg) | Curated list of Telegram channels and chats on AI Security, AI/MLSecOps, LLM Security | 10 | +0 / +-1 | `Awesome List` | `Unknown` | `MIT` | 66 |
 
@@ -968,10 +988,10 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 🔥 📈 💎 🧠 [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) | ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek... | 1,387 | +59 / +303 | `Tool / Framework` | `PowerShell` | `Unknown` | 62 |
+| 🔥 📈 💎 🧠 [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) | ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek... | 1,422 | +35 / +338 | `Tool / Framework` | `PowerShell` | `Unknown` | 62 |
 | 💎 🧠 🧪 [ppradyoth/prompt-injection-ctf](https://github.com/ppradyoth/prompt-injection-ctf) | Free prompt injection CTF: 16 LLM security missions plus a 30-mission Agentic Security Lab (OWASP Agentic Top 10), de... | 91 | +0 / +4 | `Lab` | `HTML` | `MIT` | 99 |
-| 💎 🧠 [Joe-B-Security/awesome-prompt-injection](https://github.com/Joe-B-Security/awesome-prompt-injection) | Learn about a type of vulnerability that specifically targets machine learning models | 759 | +2 / +7 | `Awesome List` | `Unknown` | `CC0-1.0` | 73 |
-| 💎 🧠 [anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection](https://github.com/anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection) | AI/ML Pentesting Roadmap for Beginners | 856 | +1 / +1 | `Tool / Framework` | `Unknown` | `Unknown` | 85 |
+| 💎 🧠 [Joe-B-Security/awesome-prompt-injection](https://github.com/Joe-B-Security/awesome-prompt-injection) | Learn about a type of vulnerability that specifically targets machine learning models | 759 | +0 / +7 | `Awesome List` | `Unknown` | `CC0-1.0` | 73 |
+| 💎 🧠 [anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection](https://github.com/anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection) | AI/ML Pentesting Roadmap for Beginners | 856 | +0 / +1 | `Tool / Framework` | `Unknown` | `Unknown` | 85 |
 | 💎 🧠 [brinhosa/awesome-ai-security](https://github.com/brinhosa/awesome-ai-security) | A collection of awesome AI Security, LLM Security, and Prompt Injection tools and resources. | 52 | +0 / +0 | `Awesome List` | `Unknown` | `CC0-1.0` | 97 |
 | 💎 🧠 [dwarvesf/claude-guardrails](https://github.com/dwarvesf/claude-guardrails) | Hardened security configuration for Claude Code; permission deny rules, shell hooks, and prompt injection defense in ... | 52 | +0 / +0 | `Tool / Framework` | `Shell` | `MIT` | 53 |
 
@@ -985,19 +1005,16 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [AI-Prompt-Development/prompt-injection-defense](https://github.com/AI-Prompt-Development/prompt-injection-defense) | Security patterns for LLM applications — prompt injection attacks, defense strategies, red-teaming | 22 | +10 / +10 | `Tool / Framework` | `Unknown` | `Unknown` | 70 |
-| 💎 🧠 [Inverx/JailBreak](https://github.com/Inverx/JailBreak) | 大模型 Jailbreak 与 Prompt Injection 研究资料库，整理社区样本、技术演进分析、攻防案例与安全防御参考。A research archive of LLM jailbreaks and prompt inje... | 18 | +1 / +3 | `Tool / Framework` | `Unknown` | `MIT` | 68 |
-| 💎 🧠 [Sasha-xdd/llm-jailbreak-hub](https://github.com/Sasha-xdd/llm-jailbreak-hub) | Probe prompt injection and social engineering, then compare model responses by technique. | 117 | +5 / +0 | `Tool / Framework` | `HTML` | `Unknown` | 54 |
-| ✅ [facebookresearch/Meta_SecAlign](https://github.com/facebookresearch/Meta_SecAlign) | Repo for the paper "Meta SecAlign: A Secure Foundation LLM Against Prompt Injection Attacks". | 79 | +1 / +1 | `Tool / Framework` | `Python` | `NOASSERTION` | 33 |
-| 🧠 [01xor/ai-jailbreak-archive](https://github.com/01xor/ai-jailbreak-archive) | A unified list of jailbreaks, prompt injections, and related exploits I find across OpenAI, Gemini, Grok, and other L... | 83 | +1 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 44 |
-| 🧠 [Seezo-io/llm-security-101](https://github.com/Seezo-io/llm-security-101) | Delving into the Realm of LLM Security: An Exploration of Offensive and Defensive Tools, Unveiling Their Present Capa... | 174 | +1 / +2 | `Tool / Framework` | `Unknown` | `Unknown` | 39 |
-| ✅ [google-research/camel-prompt-injection](https://github.com/google-research/camel-prompt-injection) | Code for the paper "Defeating Prompt Injections by Design" | 450 | +0 / +6 | `Tool / Framework` | `Jupyter Notebook` | `Apache-2.0` | 25 |
-| [LLMSecurity/HouYi](https://github.com/LLMSecurity/HouYi) | The automated prompt injection framework for LLM-integrated applications. | 284 | +1 / +1 | `Tool / Framework` | `Python` | `Apache-2.0` | 25 |
+| 💎 🧠 [AI-Prompt-Development/prompt-injection-defense](https://github.com/AI-Prompt-Development/prompt-injection-defense) | Security patterns for LLM applications — prompt injection attacks, defense strategies, red-teaming | 22 | +0 / +10 | `Tool / Framework` | `Unknown` | `Unknown` | 70 |
+| 💎 🧠 [Inverx/JailBreak](https://github.com/Inverx/JailBreak) | 大模型 Jailbreak 与 Prompt Injection 研究资料库，整理社区样本、技术演进分析、攻防案例与安全防御参考。A research archive of LLM jailbreaks and prompt inje... | 18 | +0 / +3 | `Tool / Framework` | `Unknown` | `MIT` | 68 |
+| ✅ [google-research/camel-prompt-injection](https://github.com/google-research/camel-prompt-injection) | Code for the paper "Defeating Prompt Injections by Design" | 451 | +1 / +7 | `Tool / Framework` | `Jupyter Notebook` | `Apache-2.0` | 25 |
+| 💎 🧠 [Sasha-xdd/llm-jailbreak-hub](https://github.com/Sasha-xdd/llm-jailbreak-hub) | Probe prompt injection and social engineering, then compare model responses by technique. | 118 | +1 / +0 | `Tool / Framework` | `HTML` | `Unknown` | 54 |
+| ✅ [facebookresearch/Meta_SecAlign](https://github.com/facebookresearch/Meta_SecAlign) | Repo for the paper "Meta SecAlign: A Secure Foundation LLM Against Prompt Injection Attacks". | 79 | +0 / +1 | `Tool / Framework` | `Python` | `NOASSERTION` | 33 |
+| 🧠 [Seezo-io/llm-security-101](https://github.com/Seezo-io/llm-security-101) | Delving into the Realm of LLM Security: An Exploration of Offensive and Defensive Tools, Unveiling Their Present Capa... | 174 | +0 / +2 | `Tool / Framework` | `Unknown` | `Unknown` | 39 |
 | [Arcanum-Sec/arc_pi_taxonomy](https://github.com/Arcanum-Sec/arc_pi_taxonomy) | The Arcanum Prompt Injection Taxonomy | 819 | +0 / +8 | `Tool / Framework` | `Unknown` | `NOASSERTION` | 37 |
-| [greshake/llm-security](https://github.com/greshake/llm-security) | New ways of breaking app-integrated LLMs | 2,161 | +2 / +4 | `Tool / Framework` | `Jupyter Notebook` | `MIT` | 35 |
-| 💎 🧠 [Alejandros17487/ai-jailbreaks](https://github.com/Alejandros17487/ai-jailbreaks) | AI jailbreaks: 35 paste-ready AI jailbreak prompts for 25+ frontier and open-weight models - system prompts, AGENTS.m... | 434 | +4 / +-7 | `Tool / Framework` | `Unknown` | `Unknown` | 57 |
-| ✅ [trailofbits/anamorpher](https://github.com/trailofbits/anamorpher) | image scaling attacks for multi-modal prompt injection | 1,077 | +1 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 28 |
-| 🏆 [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt) | A collection of GPT system prompts and various prompt injection/leaking knowledge. | 10,888 | +3 / +12 | `Awesome List` | `HTML` | `MIT` | 33 |
+| [greshake/llm-security](https://github.com/greshake/llm-security) | New ways of breaking app-integrated LLMs | 2,163 | +2 / +6 | `Tool / Framework` | `Jupyter Notebook` | `MIT` | 35 |
+| [LLMSecurity/HouYi](https://github.com/LLMSecurity/HouYi) | The automated prompt injection framework for LLM-integrated applications. | 284 | +0 / +1 | `Tool / Framework` | `Python` | `Apache-2.0` | 25 |
+| 🏆 [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt) | A collection of GPT system prompts and various prompt injection/leaking knowledge. | 10,890 | +2 / +14 | `Awesome List` | `HTML` | `MIT` | 33 |
 | 💎 🧠 [GURPREETKAURJETHRA/LLM-SECURITY](https://github.com/GURPREETKAURJETHRA/LLM-SECURITY) | Securing LLM's Against Top 10 OWASP Large Language Model Vulnerabilities 2024 | 23 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 75 |
 | 💎 🧠 [occludra/gateway](https://github.com/occludra/gateway) | Self-hosted AI security proxy. Redact PII, block prompt injection, route to any LLM provider. OpenAI-compatible. | 53 | +0 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 65 |
 | 💎 🧠 [liuyaojialiuyaojia/Awesome-LLM-Security-Paper](https://github.com/liuyaojialiuyaojia/Awesome-LLM-Security-Paper) | Your best llm security paper library | 10 | +0 / +0 | `Awesome List` | `Unknown` | `Unknown` | 59 |
@@ -1012,6 +1029,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | 🧠 [haggaishachar/agentfence](https://github.com/haggaishachar/agentfence) | AgentFence is an open-source platform for automatically testing AI agent security. It identifies vulnerabilities such... | 63 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 49 |
 | 🧠 [rushout09/llm-security-startups](https://github.com/rushout09/llm-security-startups) | An awesome and comprehensive list of LLM Securtiy Startups. | 15 | +0 / +0 | `Awesome List` | `Unknown` | `GPL-3.0` | 48 |
 | 🧠 [dropbox/llm-security](https://github.com/dropbox/llm-security) | Dropbox LLM Security research code and results | 259 | +0 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 45 |
+| 🧠 [01xor/ai-jailbreak-archive](https://github.com/01xor/ai-jailbreak-archive) | A unified list of jailbreaks, prompt injections, and related exploits I find across OpenAI, Gemini, Grok, and other L... | 83 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 44 |
 | 🧠 [AdityaBhatt3010/Hacking-Lakera-Gandalf-AI-via-Prompt-Injection](https://github.com/AdityaBhatt3010/Hacking-Lakera-Gandalf-AI-via-Prompt-Injection) | Lakera Gandalf AI challenge's step by step walkthrough, showcasing real-world prompt injection techniques and LLM sec... | 17 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 43 |
 | 🧠 [grepstrength/WideOpenAI](https://github.com/grepstrength/WideOpenAI) | Short list of indirect prompt injection attacks for OpenAI-based models. | 44 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 42 |
 | 🧠 [AdityaBhatt3010/When-LinkedIn-Gmail-Obey-Hidden-AI-Prompts-Lessons-in-Indirect-Prompt-Injection](https://github.com/AdityaBhatt3010/When-LinkedIn-Gmail-Obey-Hidden-AI-Prompts-Lessons-in-Indirect-Prompt-Injection) | A real-world look at how hidden instructions in profiles and emails trick AI into unexpected outputs, revealing the s... | 20 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 42 |
@@ -1020,7 +1038,6 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | [davidwillisowen/IPIM](https://github.com/davidwillisowen/IPIM) | Indirect Prompt Injection Methodology (IPIM) - A structured process which security professionals can use to find Indi... | 27 | +0 / +0 | `Guide / Standard` | `Unknown` | `Unknown` | 34 |
 | [LLMPID/LLMPID-AS](https://github.com/LLMPID/LLMPID-AS) | LLM Prompt Injection Detection API Service PoC. | 10 | +0 / +0 | `Tool / Framework` | `Go` | `AGPL-3.0` | 33 |
 | [LukeChen-go/indirect-pia-detection](https://github.com/LukeChen-go/indirect-pia-detection) | The official implementation of the work "Can Indirect Prompt Injection Attacks Be Detected and Removed?" | 12 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 32 |
-| [SheltonLiu-N/Universal-Prompt-Injection](https://github.com/SheltonLiu-N/Universal-Prompt-Injection) | The official implementation of our pre-print paper "Automatic and Universal Prompt Injection Attacks against Large La... | 75 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 30 |
 | [Greysahy/ipiguard](https://github.com/Greysahy/ipiguard) | [EMNLP 2025 Oral] IPIGuard: A Novel Tool Dependency Graph-Based Defense Against Indirect Prompt Injection in LLM Agents | 29 | +0 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 30 |
 | [AdityaBhatt3010/BurpSuite-Lab-Indirect-Prompt-Injection](https://github.com/AdityaBhatt3010/BurpSuite-Lab-Indirect-Prompt-Injection) | Turned a product review into a silent assassin — Carlos never saw it coming. | 12 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 30 |
 | [eastmountyxz/LLM-security](https://github.com/eastmountyxz/LLM-security) | 该资源主要总结和积累大模型（LLM）及ChatGPT相关的安全学术论文或技术博客，希望对自己和大家有所帮助 | 11 | +0 / +0 | `Tool / Framework` | `Unknown` | `Unknown` | 29 |
@@ -1028,12 +1045,14 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | [leizhao7/livepi](https://github.com/leizhao7/livepi) | LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection | 11 | +0 / +0 | `Research / Benchmark` | `Python` | `NOASSERTION` | 29 |
 | [kaijiezhu11/MELON](https://github.com/kaijiezhu11/MELON) | [ICML'25] MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents | 42 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 28 |
 | [CoworkedShawn/openclaw-skills](https://github.com/CoworkedShawn/openclaw-skills) | Custom OpenClaw skills for AI agent capabilities - memory systems, prompt injection defense, intent routing, and plat... | 12 | +0 / +0 | `Tool / Framework` | `JavaScript` | `Unknown` | 28 |
+| ✅ [trailofbits/anamorpher](https://github.com/trailofbits/anamorpher) | image scaling attacks for multi-modal prompt injection | 1,077 | +0 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 28 |
 | [hswtnb-blip/prompt-authgate](https://github.com/hswtnb-blip/prompt-authgate) | Claude Code prompt injection defense via source authentication tokens. UserPromptSubmit hookでユーザー入力にのみ認証トークンを付与し、ファイル... | 15 | +0 / +0 | `Tool / Framework` | `Shell` | `MIT` | 28 |
 | [forcesunseen/llm-hackers-handbook](https://github.com/forcesunseen/llm-hackers-handbook) | A guide to LLM hacking: fundamentals, prompt injection, offense, and defense | 204 | +0 / +0 | `Guide / Standard` | `Unknown` | `Unknown` | 25 |
 | [Ziyang-Zhang-6657/Attn-Defense](https://github.com/Ziyang-Zhang-6657/Attn-Defense) | Code and data for paper: Attn-Defense: Attention-Guided Detection, Location and Removal for Indirect Prompt Injection | 13 | +0 / +0 | `Guide / Standard` | `Python` | `Unknown` | 17 |
 | 💎 🧠 [Dicklesworthstone/acip](https://github.com/Dicklesworthstone/acip) | Advanced Cognitive Inoculation Prompt (ACIP): a system prompt that hardens LLMs and AI agents against prompt injectio... | 334 | +0 / +-1 | `Tool / Framework` | `Shell` | `NOASSERTION` | 55 |
 | [brave/bravebot](https://github.com/brave/bravebot) | Coding agent with structural resistance to indirect prompt injection | 25 | +0 / +-1 | `Tool / Framework` | `Rust` | `MPL-2.0` | 40 |
-| [lambblue/rui](https://github.com/lambblue/rui) | Real User Instruction: Black-Box Instruction Authentication Middleware Against Indirect Prompt Injection | 82 | +-6 / +-9 | `Tool / Framework` | `Python` | `MIT` | 36 |
+| 💎 🧠 [Alejandros17487/ai-jailbreaks](https://github.com/Alejandros17487/ai-jailbreaks) | AI jailbreaks: 35 paste-ready AI jailbreak prompts for 25+ frontier and open-weight models - system prompts, AGENTS.m... | 428 | +-6 / +-13 | `Tool / Framework` | `Unknown` | `Unknown` | 57 |
+| [lambblue/rui](https://github.com/lambblue/rui) | Real User Instruction: Black-Box Instruction Authentication Middleware Against Indirect Prompt Injection | 82 | +0 / +-9 | `Tool / Framework` | `Python` | `MIT` | 36 |
 
 ### RAG Poisoning
 
@@ -1043,13 +1062,14 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | 💎 🧠 [neveratech/owasp-llm-top10-tr](https://github.com/neveratech/owasp-llm-top10-tr) | OWASP GenAI LLM Top 10 2026 — gayriresmî Türkçe çeviri (CC BY-SA 4.0) | 13 | +0 / +1 | `Tool / Framework` | `Unknown` | `NOASSERTION` | 56 |
 | 💎 🧠 [GenAI-Security-Project/GenAI-Data-Security-Initiative](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative) | OWASP GenAI Data Security Initiative — taxonomies, crosswalks, datasets, and tooling for securing data in generative ... | 34 | +0 / +2 | `Research / Benchmark` | `Python` | `NOASSERTION` | 73 |
 | 💎 🧠 [jassics/awesome-genai-security](https://github.com/jassics/awesome-genai-security) | Curated list of links, references, books videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices etc. whic... | 96 | +0 / +3 | `Awesome List` | `Unknown` | `GPL-3.0` | 108 |
-| 🧠 [nukIeer/AI-Prompt-Injection-Cheatsheet](https://github.com/nukIeer/AI-Prompt-Injection-Cheatsheet) | AI hacking snippets for prompt injection, jailbreaking LLMs, and bypassing AI filters. Ideal for ethical hackers and ... | 162 | +1 / +3 | `Guide / Standard` | `Unknown` | `Unknown` | 49 |
 | [yeasy/ai_security_guide](https://github.com/yeasy/ai_security_guide) | 从原理到实践，全面掌握大语言模型安全攻防之道 \| Latest security techniques with LLM and AI Agent | 145 | +0 / +4 | `Guide / Standard` | `Python` | `Unknown` | 42 |
 | 💎 🧠 [prompt-security/RAG_Poisoning_POC](https://github.com/prompt-security/RAG_Poisoning_POC) | Stealthy Prompt Injection and Poisoning in RAG Systems via Vector Database Embeddings | 42 | +0 / +1 | `Tool / Framework` | `Python` | `AGPL-3.0` | 64 |
+| 🧠 [nukIeer/AI-Prompt-Injection-Cheatsheet](https://github.com/nukIeer/AI-Prompt-Injection-Cheatsheet) | AI hacking snippets for prompt injection, jailbreaking LLMs, and bypassing AI filters. Ideal for ethical hackers and ... | 162 | +0 / +3 | `Guide / Standard` | `Unknown` | `Unknown` | 49 |
 | 💎 🧠 [AI-Security-Research-Group/LLM-Attacks](https://github.com/AI-Security-Research-Group/LLM-Attacks) | Comprehensive taxonomy of AI security vulnerabilities, LLM adversarial attacks, prompt injection techniques, and mach... | 23 | +0 / +0 | `Tool / Framework` | `Unknown` | `GPL-3.0` | 83 |
 | 💎 🧠 [perplext/LLMrecon](https://github.com/perplext/LLMrecon) | Enterprise-grade LLM security testing framework implementing OWASP LLM Top 10 with advanced prompt injection, jailbre... | 18 | +0 / +0 | `Tool / Framework` | `Go` | `MIT` | 76 |
 | 💎 🧠 [OraclesTech/guardian-sdk](https://github.com/OraclesTech/guardian-sdk) | Ethicore Engine® is an AI safety, ethics, and compliance platform. This repo consists of the open-source components o... | 124 | +0 / +0 | `Tool / Framework` | `Python` | `NOASSERTION` | 75 |
 | 💎 🧠 [christiancscott/awesome-LLM-security](https://github.com/christiancscott/awesome-LLM-security) | A compendium of threat modeling and security testing resources for LLMs and GenAI agents | 21 | +0 / +0 | `Awesome List` | `Unknown` | `AGPL-3.0` | 69 |
+| 🆕 💎 🧠 [wehnsdaefflae/llmsectest](https://github.com/wehnsdaefflae/llmsectest) | Attacks your running LLM app and tells you what got out. The OWASP LLM Top 10 as a pytest plugin, with SARIF for CI. | 10 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 69 |
 | 💎 🧠 [77QAlab/prompt-injections](https://github.com/77QAlab/prompt-injections) | AI/LLM security testing library mapped to OWASP LLM Top 10 2025 and MITRE ATLAS. 191 payloads organized by domain wit... | 10 | +0 / +0 | `Tool / Framework` | `Python` | `NOASSERTION` | 56 |
 | [andersmyrmel/vard](https://github.com/andersmyrmel/vard) | Lightweight prompt injection detection for LLM applications | 36 | +0 / +0 | `Tool / Framework` | `TypeScript` | `MIT` | 40 |
 | [gulbaki/jev-llm-guard](https://github.com/gulbaki/jev-llm-guard) | Contextual OWASP LLM guardrail powered by Jev, with a Turkish interactive demo | 14 | +0 / +0 | `Tool / Framework` | `JavaScript` | `MIT` | 40 |
@@ -1070,8 +1090,8 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
 | 💎 🧠 [SRN0129/Agenttrust](https://github.com/SRN0129/Agenttrust) | Enterprise Zero-Trust AI Security & Governance Gateway: Real-Time Prompt Injection Defense, Action Scoping, HITL Appr... | 24 | +0 / +1 | `Tool / Framework` | `TypeScript` | `NOASSERTION` | 82 |
-| [spindriftpapilio/icesky](https://github.com/spindriftpapilio/icesky) | A multimodal prompt injection toolkit for AI security testing. 面向AI安全测试的多模态提示词注入工具。 | 155 | +1 / +1 | `Tool / Framework` | `HTML` | `Unknown` | 37 |
 | [leepokai/jev-guard](https://github.com/leepokai/jev-guard) | Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow)... | 161 | +0 / +2 | `Tool / Framework` | `JavaScript` | `MIT` | 45 |
+| [spindriftpapilio/icesky](https://github.com/spindriftpapilio/icesky) | A multimodal prompt injection toolkit for AI security testing. 面向AI安全测试的多模态提示词注入工具。 | 155 | +0 / +1 | `Tool / Framework` | `HTML` | `Unknown` | 37 |
 | 💎 🧠 [ARUNAGIRINATHAN-K/awesome-llmsecops](https://github.com/ARUNAGIRINATHAN-K/awesome-llmsecops) | ✨LLM Security Operations for securing AI systems throughout their lifecycle. | 12 | +0 / +0 | `Awesome List` | `Unknown` | `MIT` | 78 |
 | 💎 🧠 [hi-unc1e/Auto_JB_APE](https://github.com/hi-unc1e/Auto_JB_APE) | 引擎就一条回路：侦察 → 规划 → 提交 → 判定 → 变异。纯标准库，零框架依赖。内置裁判打 S/A/B/C，canary 或正则命中才算赢，没坐实的不提交。334 个测试离线全绿。CLI、Python API、MCP。One lo... | 16 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 53 |
 | 🧠 [nayangoel/PromptInjector](https://github.com/nayangoel/PromptInjector) | A comprehensive defensive security testing tool for AI systems. PromptInjector helps identify prompt injection vulner... | 80 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 43 |
@@ -1092,26 +1112,26 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 **Repositories:** 11  
 **Labs:** 11  
-**Stars:** 1,379  
-**7-day growth:** +13
+**Stars:** 1,382  
+**7-day growth:** +16
 
 ### AI Labs
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 🧪 [SagarBiswas-MultiHAT/The-BlackHAT-roadmap](https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap) | The complete hacking & penetration testing roadmap. From beginner to elite. 44,982 lines, 150+ Diagram across the roa... | 264 | +2 / +11 | `Lab` | `C` | `MIT` | 55 |
+| 💎 🧠 🧪 [SagarBiswas-MultiHAT/The-BlackHAT-roadmap](https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap) | The complete hacking & penetration testing roadmap. From beginner to elite. 44,982 lines, 150+ Diagram across the roa... | 264 | +0 / +11 | `Lab` | `C` | `MIT` | 55 |
 
 ### LLM Labs
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
 | 💎 🧠 🧪 [ine-labs/LLMGoat](https://github.com/ine-labs/LLMGoat) | LLMGoat: Offensive LLM Security Environment | 32 | +0 / +2 | `Lab` | `HTML` | `MIT` | 61 |
-| 💎 🧠 🧪 [dhammon/ai-goat](https://github.com/dhammon/ai-goat) | Learn AI security through a series of vulnerable LLM CTF challenges. No sign ups, no cloud fees, run everything local... | 378 | +0 / +0 | `Lab` | `Python` | `GPL-2.0` | 59 |
+| 💎 🧠 🧪 [R3dShad0w7/PromptMe](https://github.com/R3dShad0w7/PromptMe) | PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their ... | 117 | +1 / +1 | `Lab` | `Python` | `Apache-2.0` | 54 |
+| 🧪 [dreadnode/AIRTBench-Code](https://github.com/dreadnode/AIRTBench-Code) | Code Repository for: AIRTBench: Measuring Autonomous AI Red Teaming Capabilities in Language Models | 120 | +1 / +1 | `Lab` | `Jupyter Notebook` | `Apache-2.0` | 46 |
+| 💎 🧠 🧪 [dhammon/ai-goat](https://github.com/dhammon/ai-goat) | Learn AI security through a series of vulnerable LLM CTF challenges. No sign ups, no cloud fees, run everything local... | 379 | +1 / +1 | `Lab` | `Python` | `GPL-2.0` | 59 |
 | 💎 🧠 🧪 [aligorithm/Zero-Health](https://github.com/aligorithm/Zero-Health) | Zero trust. Zero security. Total exposure. A deliberately vulnerable health tech platform with AI Chatbot for learnin... | 50 | +0 / +0 | `Lab` | `JavaScript` | `MIT` | 59 |
-| 💎 🧠 🧪 [R3dShad0w7/PromptMe](https://github.com/R3dShad0w7/PromptMe) | PromptMe is an educational project that showcases security vulnerabilities in large language models (LLMs) and their ... | 116 | +0 / +0 | `Lab` | `Python` | `Apache-2.0` | 54 |
 | 💎 🧠 🧪 [TrustAI-laboratory/LLM-Security-CTF](https://github.com/TrustAI-laboratory/LLM-Security-CTF) | Learn LLM/AI Security through a series of vulnerable LLM CTF challenges. No sign ups, all fees, everything on the web... | 20 | +0 / +0 | `Lab` | `Unknown` | `MIT` | 52 |
-| 🧪 [dreadnode/AIRTBench-Code](https://github.com/dreadnode/AIRTBench-Code) | Code Repository for: AIRTBench: Measuring Autonomous AI Red Teaming Capabilities in Language Models | 119 | +0 / +0 | `Lab` | `Jupyter Notebook` | `Apache-2.0` | 46 |
-| 🆕 🧠 🧪 [aira-security/Vulnerable-AI-Chatbot](https://github.com/aira-security/Vulnerable-AI-Chatbot) | An intentionally vulnerable AI chatbot to learn and practice AI Security. | 45 | +0 / +0 | `Lab` | `HTML` | `MIT` | 40 |
+| 🧠 🧪 [aira-security/Vulnerable-AI-Chatbot](https://github.com/aira-security/Vulnerable-AI-Chatbot) | An intentionally vulnerable AI chatbot to learn and practice AI Security. | 45 | +0 / +0 | `Lab` | `HTML` | `MIT` | 40 |
 | 🧪 [aivillage/llm_verification](https://github.com/aivillage/llm_verification) | LLM prompt attacks for hacker CTFs via CTFd. | 15 | +0 / +0 | `Lab` | `Python` | `Unknown` | 21 |
 
 ### MCP Labs
@@ -1134,30 +1154,29 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 ## 🧩 MCP Security
 
-**Repositories:** 128  
+**Repositories:** 129  
 **Labs:** 2  
-**Stars:** 73,834  
-**7-day growth:** +1307
+**Stars:** 75,218  
+**7-day growth:** +1490
 
 ### Benchmarks / Eval
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) | Open-source pytest plugin that checks what AI agents actually did, from recorded traces: offline, deterministic, no L... | 86 | +4 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 49 |
 | 💎 🧠 [mthamil107/prompt-shield](https://github.com/mthamil107/prompt-shield) | Prompt-injection detection layer for LLM applications — 35 input detectors, 9 output scanners, federated ed25519-sign... | 24 | +0 / +1 | `Tool / Framework` | `Python` | `Apache-2.0` | 92 |
 | 💎 🧠 [frangelbarrera/Awesome-Hacking-with-AI](https://github.com/frangelbarrera/Awesome-Hacking-with-AI) | A curated, evidence-led guide to AI for security and security for AI. Defensive research, agent safety, MCP security,... | 56 | +0 / +2 | `Awesome List` | `Python` | `MIT` | 86 |
-| 🔥 📈 🏆 💎 🧠 ✅ [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, d... | 29,874 | +140 / +571 | `Tool / Framework` | `Python` | `Apache-2.0` | 61 |
-| 💎 🧠 [HeadyZhang/agent-audit](https://github.com/HeadyZhang/agent-audit) | Static security scanner for LLM agents — prompt injection, MCP config auditing, taint analysis. 51 rules mapped to OW... | 254 | +0 / +1 | `Tool / Framework` | `Python` | `MIT` | 74 |
+| 🔥 📈 🏆 💎 🧠 ✅ [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, d... | 29,935 | +61 / +632 | `Tool / Framework` | `Python` | `Apache-2.0` | 61 |
+| 💎 🧠 [HeadyZhang/agent-audit](https://github.com/HeadyZhang/agent-audit) | Static security scanner for LLM agents — prompt injection, MCP config auditing, taint analysis. 51 rules mapped to OW... | 255 | +1 / +2 | `Tool / Framework` | `Python` | `MIT` | 74 |
 | 💎 🧠 [HayatoFujihara/awesome-ai-red-teaming-jp](https://github.com/HayatoFujihara/awesome-ai-red-teaming-jp) | AI Red Teaming / AI Safety に関する日本語リソースのキュレーションリスト | 13 | +0 / +0 | `Awesome List` | `Python` | `CC0-1.0` | 72 |
-| 💎 🧠 [wuyoscar/AISafetyHot](https://github.com/wuyoscar/AISafetyHot) | AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, eva... | 2,037 | +-6 / +-9 | `Research / Benchmark` | `TeX` | `NOASSERTION` | 65 |
+| 💎 🧠 [wuyoscar/AISafetyHot](https://github.com/wuyoscar/AISafetyHot) | AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, eva... | 2,039 | +2 / +-7 | `Research / Benchmark` | `TeX` | `NOASSERTION` | 64 |
 
 ### Dashboard / Platform
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [mythos-agent/mythos-agent](https://github.com/mythos-agent/mythos-agent) | The AI security agent guards your code. | 51 | +1 / +1 | `Tool / Framework` | `TypeScript` | `MIT` | 67 |
-| [McFlurry76/ai-security-gate](https://github.com/McFlurry76/ai-security-gate) | Zero-dependency AI Security Gate CLI and MCP server orchestrating Opengrep, Gitleaks, Trivy, OSV-Scanner, and OWASP ZAP | 47 | +0 / +1 | `Tool / Framework` | `JavaScript` | `MIT` | 39 |
-| 💎 🧠 [secureagentics/Adrian-OSS](https://github.com/secureagentics/Adrian-OSS) | Open-source runtime AI agent security tool - monitors and controls AI agents, catching malicious tool use, prompt inj... | 610 | +0 / +5 | `Tool / Framework` | `Python` | `Apache-2.0` | 76 |
+| [McFlurry76/ai-security-gate](https://github.com/McFlurry76/ai-security-gate) | Zero-dependency AI Security Gate CLI and MCP server orchestrating Opengrep, Gitleaks, Trivy, OSV-Scanner, and OWASP ZAP | 48 | +1 / +2 | `Tool / Framework` | `JavaScript` | `MIT` | 39 |
+| 💎 🧠 [mythos-agent/mythos-agent](https://github.com/mythos-agent/mythos-agent) | The AI security agent guards your code. | 51 | +0 / +1 | `Tool / Framework` | `TypeScript` | `MIT` | 67 |
+| 💎 🧠 [secureagentics/Adrian-OSS](https://github.com/secureagentics/Adrian-OSS) | Open-source runtime AI agent security tool - monitors and controls AI agents, catching malicious tool use, prompt inj... | 611 | +1 / +6 | `Tool / Framework` | `Python` | `Apache-2.0` | 76 |
 | [MikkoParkkola/nab](https://github.com/MikkoParkkola/nab) | Token-lean web microfetch for LLM agents: any URL → clean markdown via CLI, MCP server, and Claude Code plugin. Real ... | 20 | +0 / +0 | `Tool / Framework` | `Rust` | `MIT` | 43 |
 
 ### Framework / Library
@@ -1170,7 +1189,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [varium-ai/bosapi](https://github.com/varium-ai/bosapi) | Open-source, self-hosted AI security gateway in Go. Manage Claude Code, Codex & LLM APIs with team keys, OAuth subscr... | 105 | +8 / +0 | `Tool / Framework` | `Go` | `MIT` | 61 |
+| 💎 🧠 [varium-ai/bosapi](https://github.com/varium-ai/bosapi) | Open-source, self-hosted AI security gateway in Go. Manage Claude Code, Codex & LLM APIs with team keys, OAuth subscr... | 107 | +2 / +0 | `Tool / Framework` | `Go` | `MIT` | 61 |
 | 💎 🧠 [NuGuardAI/nuguard](https://github.com/NuGuardAI/nuguard) | AI red-teaming tool and LLM security framework to evaluate agentic AI applications. Tests prompt injections, handles ... | 76 | +0 / +2 | `Tool / Framework` | `Python` | `NOASSERTION` | 76 |
 | 💎 🧠 [fevziegeyurtsevenler/LLM-Security-Turkiye](https://github.com/fevziegeyurtsevenler/LLM-Security-Turkiye) | Türkçe yapay zeka güvenliği için açık kaynak çatı: rehber serisi, uygulamalı akademi, araştırma & deneyler, 23+ araç ... | 13 | +0 / +0 | `Tool / Framework` | `Unknown` | `CC-BY-4.0` | 83 |
 | 💎 🧠 [myProjectsRavi/sentinel-protocol](https://github.com/myProjectsRavi/sentinel-protocol) | Open-source AI security firewall. 81 engines for PII detection, prompt injection defense, MCP security, and egress cl... | 21 | +0 / +0 | `Tool / Framework` | `JavaScript` | `MIT` | 82 |
@@ -1182,7 +1201,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 🔥 📈 💎 🧠 [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired w... | 2,897 | +60 / +311 | `Tool / Framework` | `TypeScript` | `NOASSERTION` | 54 |
+| 🔥 📈 💎 🧠 [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired w... | 2,935 | +38 / +349 | `Tool / Framework` | `TypeScript` | `NOASSERTION` | 54 |
 | 💎 🧠 [TheAntitech/Anticells_Red_MCP](https://github.com/TheAntitech/Anticells_Red_MCP) | Open-source MCP server for AI red teaming. Fingerprint models and agents, test jailbreaks and prompt injections, anal... | 24 | +0 / +1 | `Tool / Framework` | `Python` | `Apache-2.0` | 66 |
 | 💎 🧠 [getagentseal/agentseal](https://github.com/getagentseal/agentseal) | Security toolkit for AI agents. Scan your machine for dangerous skills and MCP configs, monitor for supply chain atta... | 392 | +0 / +2 | `Tool / Framework` | `Python` | `NOASSERTION` | 73 |
 
@@ -1191,10 +1210,10 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
 | 💎 🧠 [sonuoffsec/AI-Security-Hub](https://github.com/sonuoffsec/AI-Security-Hub) | Payloads, cheat sheets, labs, tools and CTFs for AI, LLM, RAG, MCP and agent security | 22 | +0 / +1 | `Guide / Standard` | `Unknown` | `MIT` | 105 |
-| 💎 🧠 🧪 ⚠️ [AISecurityConsortium/AIGoat](https://github.com/AISecurityConsortium/AIGoat) | AIGoat - Open-source AI security playground for hands-on LLM red teaming. Explore prompt injection, RAG poisoning, AI... | 595 | +4 / +13 | `Lab` | `Python` | `Apache-2.0` | 111 |
+| 💎 🧠 🧪 ⚠️ [AISecurityConsortium/AIGoat](https://github.com/AISecurityConsortium/AIGoat) | AIGoat - Open-source AI security playground for hands-on LLM red teaming. Explore prompt injection, RAG poisoning, AI... | 598 | +3 / +16 | `Lab` | `Python` | `Apache-2.0` | 111 |
 | 💎 🧠 [fevziegeyurtsevenler/awesome-ai-security-tr](https://github.com/fevziegeyurtsevenler/awesome-ai-security-tr) | Türkçe yapay zeka güvenliği kaynakları — prompt injection, jailbreak, red teaming, guardrail, ajan/MCP ve RAG güvenli... | 15 | +0 / +0 | `Awesome List` | `Python` | `CC-BY-4.0` | 119 |
 | 💎 🧠 [AgentLatch/agent-latch](https://github.com/AgentLatch/agent-latch) | Local-first AI agent security scanner and MCP traffic monitor. Finds prompt injection, over-privileged tools, and sec... | 17 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 71 |
-| 💎 🧠 [mcp-security-project/awesome-agentic-mcp-security](https://github.com/mcp-security-project/awesome-agentic-mcp-security) | Awesome Agentic MCP Security List | 27 | +0 / +0 | `Awesome List` | `Unknown` | `CC0-1.0` | 63 |
+| 💎 🧠 [mcp-security-project/awesome-agentic-mcp-security](https://github.com/mcp-security-project/awesome-agentic-mcp-security) | Awesome Agentic MCP Security List | 27 | +0 / +0 | `Awesome List` | `Unknown` | `CC0-1.0` | 60 |
 | 🧪 [PawelKozy/mcp-breach-to-fix-labs](https://github.com/PawelKozy/mcp-breach-to-fix-labs) | Hands-on MCP security lab: 10 real incidents reproduced with vulnerable/secure MCP servers, pytest regressions, and C... | 90 | +0 / +0 | `Lab` | `Python` | `Unknown` | 28 |
 
 ### Model Scanning
@@ -1207,7 +1226,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [capture0x/redwitness](https://github.com/capture0x/redwitness) | AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RA... | 181 | +1 / +22 | `Tool / Framework` | `Python` | `AGPL-3.0` | 84 |
+| 💎 🧠 [capture0x/redwitness](https://github.com/capture0x/redwitness) | AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RA... | 182 | +1 / +23 | `Tool / Framework` | `Python` | `AGPL-3.0` | 84 |
 
 ### RAG Poisoning
 
@@ -1215,7 +1234,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 |---|---|---:|---:|---|---|---|---:|
 | 💎 🧠 [4vanish/AI-Pentest-Playbook](https://github.com/4vanish/AI-Pentest-Playbook) | 🛡 The reference playbook for pentesting AI chatbots & LLM-powered apps in one place. Ready-to-use payloads covering t... | 46 | +0 / +3 | `Guide / Standard` | `Python` | `Unknown` | 79 |
 | 💎 🧠 [GoldenWing-360/claude-security-skills](https://github.com/GoldenWing-360/claude-security-skills) | 25 production-tested defensive security skills for Claude Code - WordPress, VPS, Cloudflare, Next.js hardening, AI ag... | 26 | +0 / +1 | `Tool / Framework` | `Python` | `MIT` | 72 |
-| 💎 🧠 [calmrocks/ai-engineer-notebooks](https://github.com/calmrocks/ai-engineer-notebooks) | Hands-on, framework-free Colab notebooks for the AI Engineer / Forward Deployed Engineer (FDE) skill set — model APIs... | 787 | +2 / +5 | `Tool / Framework` | `Jupyter Notebook` | `MIT` | 59 |
+| 💎 🧠 [calmrocks/ai-engineer-notebooks](https://github.com/calmrocks/ai-engineer-notebooks) | Hands-on, framework-free Colab notebooks for the AI Engineer / Forward Deployed Engineer (FDE) skill set — model APIs... | 788 | +1 / +6 | `Tool / Framework` | `Jupyter Notebook` | `MIT` | 59 |
 | 🧠 [nshportun/BestTester](https://github.com/nshportun/BestTester) | Production-grade Playwright + TypeScript QA framework with AI-powered testing, LLM-as-Judge evaluation, MCP server, 7... | 11 | +0 / +0 | `Tool / Framework` | `TypeScript` | `Apache-2.0` | 46 |
 | [wrxck/srag](https://github.com/wrxck/srag) | Semantic code search and RAG system written in Rust with tree-sitter chunking, MCP server for IDE integration, prompt... | 22 | +0 / +0 | `Tool / Framework` | `Rust` | `GPL-3.0` | 46 |
 
@@ -1223,52 +1242,55 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 🔥 💎 🧠 [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) | Open-source, local-first software factory for AI coding agents — sandboxed runs with zero write credentials, offline ... | 99 | +23 / +0 | `Tool / Framework` | `TypeScript` | `Apache-2.0` | 53 |
+| 💎 🧠 [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) | Open-source, local-first software factory for AI coding agents — sandboxed runs with zero write credentials, offline ... | 101 | +2 / +0 | `Tool / Framework` | `TypeScript` | `Apache-2.0` | 52 |
 | 💎 🧠 [UnboundCompute/security-agent-skills](https://github.com/UnboundCompute/security-agent-skills) | Security-testing methodology as portable, tool-agnostic agent skills for Claude Code and any agent runtime: white-box... | 29 | +0 / +1 | `Guide / Standard` | `Unknown` | `MIT` | 62 |
 | 💎 🧠 [bridge-mind/BridgeWard](https://github.com/bridge-mind/BridgeWard) | Trust nothing. Ship safely. — Skeptical-reading and prompt-injection defense skill for AI agents. Provenance tagging,... | 40 | +0 / +0 | `Tool / Framework` | `Shell` | `MIT` | 68 |
-| [devcules/devcules](https://github.com/devcules/devcules) | Open-source, terminal-first dev desk for AI agents. Run Muse Code, Claude Code, Codex or Hermes in per-agent sandboxe... | 19 | +0 / +0 | `Tool / Framework` | `Go` | `Apache-2.0` | 39 |
+| [devcules/devcules](https://github.com/devcules/devcules) | Open-source, terminal-first dev desk for AI agents. Run Muse Code, Claude Code, Codex or Hermes in per-agent sandboxe... | 18 | +-1 / +-1 | `Tool / Framework` | `Go` | `Apache-2.0` | 39 |
 
 ### Tool / Function Calling
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| [NHTanvir/mcp-security-scan](https://github.com/NHTanvir/mcp-security-scan) | mcp-security-scan is a Python CLI that finds prompt injection, broad permissions and hardcoded secrets in MCP server ... | 16 | +5 / +0 | `Tool / Framework` | `Python` | `MIT` | 45 |
-| 💎 🧠 [Minglink/dsh-workflows](https://github.com/Minglink/dsh-workflows) | Ready-to-run .wflite.zip workflows for DeepSeek Harness Codex Claude 反重力 : arXiv-grounded LLM red-teaming & safety ev... | 382 | +13 / +29 | `Research / Benchmark` | `Python` | `MIT` | 60 |
-| [Adjureee/mcp-bench](https://github.com/Adjureee/mcp-bench) | Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP... | 68 | +3 / +2 | `Research / Benchmark` | `TypeScript` | `MIT` | 49 |
-| 🔥 📈 💎 🧠 [0sec-labs/0security](https://github.com/0sec-labs/0security) | Open-source AI security for code, LLMs and dependencies. CLI, web console and CI integrations. | 1,954 | +22 / +125 | `Tool / Framework` | `TypeScript` | `Apache-2.0` | 54 |
-| 💎 🧠 [therandomsecurityguy/aperture](https://github.com/therandomsecurityguy/aperture) | See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance,... | 184 | +7 / +0 | `Tool / Framework` | `TypeScript` | `BSD-3-Clause` | 50 |
-| 💎 🧠 [skillshield-hq/skillshield](https://github.com/skillshield-hq/skillshield) | Security scanner for AI agent skills. Flags known prompt-injection, data-exfiltration and malicious-payload patterns ... | 414 | +14 / +0 | `Tool / Framework` | `Python` | `NOASSERTION` | 60 |
-| 💎 🧠 [guardana/guardana](https://github.com/guardana/guardana) | Open-source AI security verification for model artifacts, live endpoints, MCP servers, and recorded agent traces. Rep... | 247 | +3 / +8 | `Tool / Framework` | `Python` | `Apache-2.0` | 76 |
+| [andrasfe/vulnicheck](https://github.com/andrasfe/vulnicheck) | Python vulnerability scanner & MCP security toolkit. Real-time dependency checking via OSV/NVD/GitHub Advisory DBs, D... | 12 | +1 / +1 | `Tool / Framework` | `Python` | `MIT` | 31 |
+| 💎 🧠 [Minglink/dsh-workflows](https://github.com/Minglink/dsh-workflows) | Ready-to-run .wf.zip workflows for DeepSeek Harness Codex Claude 反重力 : arXiv-grounded LLM red-teaming & safety evalua... | 385 | +3 / +32 | `Research / Benchmark` | `Python` | `MIT` | 60 |
+| 🔥 📈 💎 🧠 [0sec-labs/0security](https://github.com/0sec-labs/0security) | Open-source AI security for code, LLMs and dependencies. CLI, web console and CI integrations. | 1,977 | +23 / +148 | `Tool / Framework` | `TypeScript` | `Apache-2.0` | 54 |
 | 🧠 [ryanfren/AgentCloak](https://github.com/ryanfren/AgentCloak) | Secure email proxy for AI agents — content filtering, PII redaction, and prompt injection detection over MCP | 18 | +0 / +1 | `Tool / Framework` | `TypeScript` | `NOASSERTION` | 45 |
-| 🧠 [mcp-security-standard/mcp-server-security-standard](https://github.com/mcp-security-standard/mcp-server-security-standard) | MCP Server Security Standard (MSSS): an open, testable security control standard for certifying MCP servers, with lev... | 75 | +1 / +2 | `Guide / Standard` | `Unknown` | `CC-BY-SA-4.0` | 43 |
-| 💎 🧠 [ax128/AegisGate](https://github.com/ax128/AegisGate) | Open-source security gateway for LLM APIs — prompt injection detection, PII redaction, dangerous response sanitizatio... | 77 | +1 / +2 | `Tool / Framework` | `Python` | `MIT` | 64 |
-| [khendzel/skills-janitor](https://github.com/khendzel/skills-janitor) | Tinder for your Claude Code skills, subagents and MCP servers. Swipe away what wastes context, scan for prompt inject... | 164 | +1 / +6 | `Tool / Framework` | `Shell` | `MIT` | 36 |
-| 💎 🧠 [webpro255/awesome-ai-agent-attacks](https://github.com/webpro255/awesome-ai-agent-attacks) | A curated timeline of real AI agent security incidents, breaches, and vulnerabilities (2024-2026). Every entry source... | 96 | +1 / +1 | `Awesome List` | `Unknown` | `MIT` | 84 |
-| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | Spring Security Configuration for MCP | 129 | +1 / +2 | `Tool / Framework` | `Java` | `Apache-2.0` | 37 |
-| 🔥 📈 🏆 [nolabs-ai/nono](https://github.com/nolabs-ai/nono) | agent runtime security - zero trust, zero setup, zero latency agent sandboxing | 5,370 | +28 / +86 | `Tool / Framework` | `Rust` | `Apache-2.0` | 45 |
+| [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) | Open-source pytest plugin that checks what AI agents actually did, from recorded traces: offline, deterministic, no L... | 88 | +2 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 48 |
+| 💎 🧠 [skillshield-hq/skillshield](https://github.com/skillshield-hq/skillshield) | Security scanner for AI agent skills. Flags known prompt-injection, data-exfiltration and malicious-payload patterns ... | 422 | +8 / +0 | `Tool / Framework` | `Python` | `NOASSERTION` | 60 |
+| [khendzel/skills-janitor](https://github.com/khendzel/skills-janitor) | Tinder for your Claude Code skills, subagents and MCP servers. Swipe away what wastes context, scan for prompt inject... | 164 | +0 / +6 | `Tool / Framework` | `Shell` | `MIT` | 36 |
+| 🔥 📈 🏆 [nolabs-ai/nono](https://github.com/nolabs-ai/nono) | agent runtime security - zero trust, zero setup, zero latency agent sandboxing | 5,404 | +34 / +120 | `Tool / Framework` | `Rust` | `Apache-2.0` | 45 |
+| 💎 🧠 [guardana/guardana](https://github.com/guardana/guardana) | Open-source AI security verification for model artifacts, live endpoints, MCP servers, and recorded agent traces. Rep... | 247 | +0 / +8 | `Tool / Framework` | `Python` | `Apache-2.0` | 76 |
+| [Adjureee/mcp-bench](https://github.com/Adjureee/mcp-bench) | Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP... | 68 | +0 / +2 | `Research / Benchmark` | `TypeScript` | `MIT` | 49 |
+| 💎 🧠 [Tcotl/AgentCapture](https://github.com/Tcotl/AgentCapture) | Deception-layer honeypot that captures & reverse-controls AI pentest agents — embedded decoys, prompt-injection count... | 216 | +1 / +4 | `Tool / Framework` | `Python` | `AGPL-3.0` | 53 |
+| 🧠 [mcp-security-standard/mcp-server-security-standard](https://github.com/mcp-security-standard/mcp-server-security-standard) | MCP Server Security Standard (MSSS): an open, testable security control standard for certifying MCP servers, with lev... | 75 | +0 / +2 | `Guide / Standard` | `Unknown` | `CC-BY-SA-4.0` | 43 |
+| 💎 🧠 [ax128/AegisGate](https://github.com/ax128/AegisGate) | Open-source security gateway for LLM APIs — prompt injection detection, PII redaction, dangerous response sanitizatio... | 77 | +0 / +2 | `Tool / Framework` | `Python` | `MIT` | 64 |
 | 💎 🧠 [getagentseal/awesome-mcp-security](https://github.com/getagentseal/awesome-mcp-security) | Security scores for 800+ MCP servers. 9 analyzers scan for prompt injection, toxic flows, and attack surface risks. U... | 41 | +0 / +1 | `Awesome List` | `Unknown` | `NOASSERTION` | 60 |
-| 💎 🧠 [Tcotl/AgentCapture](https://github.com/Tcotl/AgentCapture) | Deception-layer honeypot that captures & reverse-controls AI pentest agents — embedded decoys, prompt-injection count... | 215 | +1 / +3 | `Tool / Framework` | `Python` | `AGPL-3.0` | 57 |
-| 💎 🧠 [PrismorSec/prismor](https://github.com/PrismorSec/prismor) | Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue tool calls before it executes... | 1,223 | +1 / +25 | `Tool / Framework` | `Python` | `Apache-2.0` | 70 |
-| 💎 🧠 [affaan-m/agentshield](https://github.com/affaan-m/agentshield) | AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Availab... | 1,535 | +4 / +24 | `Tool / Framework` | `TypeScript` | `MIT` | 55 |
-| 💎 🧠 [Agent-Threat-Rule/agent-threat-rules](https://github.com/Agent-Threat-Rule/agent-threat-rules) | Open detection-rule standard for AI agent security threats — like Sigma, but for AI agents. Executable, testable rule... | 454 | +2 / +5 | `Guide / Standard` | `TypeScript` | `MIT` | 75 |
-| 💎 🧠 [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) | Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents:... | 1,153 | +5 / +10 | `Tool / Framework` | `Rust` | `Apache-2.0` | 58 |
-| 💎 🧠 [pipelab-org/pipelock](https://github.com/pipelab-org/pipelock) | Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic... | 1,058 | +3 / +11 | `Tool / Framework` | `Go` | `Apache-2.0` | 64 |
+| 💎 🧠 [sinewaveai/agent-security-scanner-mcp](https://github.com/sinewaveai/agent-security-scanner-mcp) | Security scanner MCP server for AI coding agents. Prompt injection firewall, package hallucination detection (4.3M+ p... | 126 | +1 / +1 | `Tool / Framework` | `JavaScript` | `MIT` | 76 |
+| 💎 🧠 [affaan-m/agentshield](https://github.com/affaan-m/agentshield) | AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Availab... | 1,539 | +4 / +28 | `Tool / Framework` | `TypeScript` | `MIT` | 55 |
+| 💎 🧠 [PrismorSec/prismor](https://github.com/PrismorSec/prismor) | Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue tool calls before it executes... | 1,223 | +0 / +25 | `Tool / Framework` | `Python` | `Apache-2.0` | 70 |
+| 💎 🧠 [Agent-Threat-Rule/agent-threat-rules](https://github.com/Agent-Threat-Rule/agent-threat-rules) | Open detection-rule standard for AI agent security threats — like Sigma, but for AI agents. Executable, testable rule... | 455 | +1 / +6 | `Guide / Standard` | `TypeScript` | `MIT` | 75 |
+| 🧠 ✅ [google/mcp-security](https://github.com/google/mcp-security) | No description. | 557 | +3 / +3 | `Tool / Framework` | `Python` | `Apache-2.0` | 45 |
+| [spring-ai-community/mcp-security](https://github.com/spring-ai-community/mcp-security) | Spring Security Configuration for MCP | 129 | +0 / +2 | `Tool / Framework` | `Java` | `Apache-2.0` | 37 |
+| 💎 🧠 [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) | Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents:... | 1,155 | +2 / +12 | `Tool / Framework` | `Rust` | `Apache-2.0` | 58 |
 | ✅ [OWASP/MCP-Security-Testing-Guide](https://github.com/OWASP/MCP-Security-Testing-Guide) | OWASP MCP Security Testing Guide | 72 | +0 / +1 | `Guide / Standard` | `Unknown` | `GPL-3.0` | 49 |
+| 💎 🧠 [pipelab-org/pipelock](https://github.com/pipelab-org/pipelock) | Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic... | 1,059 | +1 / +12 | `Tool / Framework` | `Go` | `Apache-2.0` | 64 |
+| [therandomsecurityguy/aperture](https://github.com/therandomsecurityguy/aperture) | See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance,... | 185 | +1 / +0 | `Tool / Framework` | `TypeScript` | `BSD-3-Clause` | 49 |
+| 💎 🧠 [webpro255/awesome-ai-agent-attacks](https://github.com/webpro255/awesome-ai-agent-attacks) | A curated timeline of real AI agent security incidents, breaches, and vulnerabilities (2024-2026). Every entry source... | 96 | +0 / +1 | `Awesome List` | `Unknown` | `MIT` | 84 |
 | [vaultmcp/vault](https://github.com/vaultmcp/vault) | MCP prompt-injection scanning proxy — runtime security for MCP tool responses | 98 | +0 / +1 | `Tool / Framework` | `Solidity` | `MIT` | 41 |
 | [Ephemeral-AI-Lab/ephemeral-sandbox](https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox) | Open-source agent sandbox infrastructure for parallel coding agents: isolated workspaces, MCP/CLI control, observabil... | 130 | +0 / +1 | `Tool / Framework` | `Rust` | `MIT` | 29 |
 | 💎 🧠 [StackOneHQ/defender](https://github.com/StackOneHQ/defender) | Open source prompt injection protection for Agents calling tools (via MCP, CLI or direct function calling). Detect an... | 142 | +0 / +1 | `Tool / Framework` | `TypeScript` | `Apache-2.0` | 56 |
-| 💎 🧠 [Puliczek/awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security) | 🔥🔒 Awesome MCP (Model Context Protocol) Security 🖥️ | 755 | +1 / +2 | `Awesome List` | `Unknown` | `Unknown` | 67 |
-| 🏆 [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) | A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly ... | 13,520 | +7 / +22 | `Tool / Framework` | `TypeScript` | `MIT` | 45 |
+| 💎 🧠 [Puliczek/awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security) | 🔥🔒 Awesome MCP (Model Context Protocol) Security 🖥️ | 756 | +1 / +3 | `Awesome List` | `Unknown` | `Unknown` | 67 |
+| 🏆 [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) | A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly ... | 13,520 | +0 / +22 | `Tool / Framework` | `TypeScript` | `MIT` | 45 |
 | 💎 🧠 [arcjet/arcjet-js](https://github.com/arcjet/arcjet-js) | Runtime security for AI apps and agents: prompt injection detection, tool-call authorization, sensitive-data redactio... | 705 | +0 / +1 | `Tool / Framework` | `TypeScript` | `Apache-2.0` | 53 |
 | 💎 🧠 [martinholovsky/awesome-llm-attacks](https://github.com/martinholovsky/awesome-llm-attacks) | A curated, framework-mapped catalog of attack techniques against LLM and GenAI systems — cross-referenced to OWASP LL... | 10 | +0 / +0 | `Awesome List` | `Unknown` | `CC-BY-4.0` | 81 |
 | 💎 🧠 [SyedAnas01/mcp-safeguard](https://github.com/SyedAnas01/mcp-safeguard) | 🛡️ Security scanner for MCP (Model Context Protocol) servers — prompt injection, credential exposure, SSRF, tool pois... | 11 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 81 |
 | 💎 🧠 [saurabh-yergattikar/ShieldMCP](https://github.com/saurabh-yergattikar/ShieldMCP) | Transparent MCP security proxy: tool metadata integrity, call validation, and response analysis. Apache-2.0. | 14 | +0 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 79 |
-| 💎 🧠 [sinewaveai/agent-security-scanner-mcp](https://github.com/sinewaveai/agent-security-scanner-mcp) | Security scanner MCP server for AI coding agents. Prompt injection firewall, package hallucination detection (4.3M+ p... | 125 | +0 / +0 | `Tool / Framework` | `JavaScript` | `MIT` | 76 |
 | 💎 🧠 [Helixar-AI/sentinel](https://github.com/Helixar-AI/sentinel) | MCP security scanner by Helixar | 10 | +0 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 69 |
 | 💎 🧠 [Helixar-AI/mcp-security-checklist](https://github.com/Helixar-AI/mcp-security-checklist) | MCP is being adopted rapidly. Security guidance is lagging behind. This checklist gives security engineers, platform ... | 22 | +0 / +0 | `Guide / Standard` | `JavaScript` | `MIT` | 67 |
 | 💎 🧠 [joyfulneurob/SLB-Agent](https://github.com/joyfulneurob/SLB-Agent) | SLB-Agent — 桌面 AI Agent 与 Armor Engine 破限引擎。Multi-model AI client, LLM jailbreak research, MCP tools, refusal analysi... | 22 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 67 |
 | 💎 🧠 [cfgaudit/cfgaudit](https://github.com/cfgaudit/cfgaudit) | Static security auditor for AI-agent configuration: Claude Code, MCP servers, Cursor, Codex, Copilot, Gemini CLI and ... | 31 | +0 / +0 | `Tool / Framework` | `Go` | `Apache-2.0` | 63 |
 | 💎 🧠 [shinthink/blitzstrike](https://github.com/shinthink/blitzstrike) | Blitz Strike — a universal MCP security-audit toolbelt. Reconnaissance at speed. Analysis in depth. Validation before... | 563 | +0 / +0 | `Tool / Framework` | `TypeScript` | `MIT` | 62 |
+| 🆕 💎 🧠 [secfoo-com/secfoo](https://github.com/secfoo-com/secfoo) | The open-source cybersecurity digital worker: an AI security engineer for developers, citizen developers and security... | 1,115 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 62 |
 | 💎 🧠 [sahiloj/MCPScan](https://github.com/sahiloj/MCPScan) | Offensive MCP server auditor: detects tool poisoning, credential leaks, RCE vectors, SSRF, session hijacking, and sup... | 25 | +0 / +0 | `Tool / Framework` | `TypeScript` | `MIT` | 61 |
 | 💎 🧠 [aminrj-labs/mcp-attack-labs](https://github.com/aminrj-labs/mcp-attack-labs) | Hands-on offensive-security labs for AI agents — MCP tool poisoning, cross-server shadowing, RAG injection, agentic m... | 21 | +0 / +0 | `Tool / Framework` | `Python` | `NOASSERTION` | 59 |
 | 💎 🧠 [FarzamHabibi/pre-production-checklist](https://github.com/FarzamHabibi/pre-production-checklist) | Pre-production checklists for solo founders. 4,685 items, 88% portable to any stack, 26 stack supplements — plus AI/a... | 16 | +0 / +0 | `Guide / Standard` | `JavaScript` | `NOASSERTION` | 56 |
@@ -1281,7 +1303,6 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | 💎 🧠 [putervision/spc](https://github.com/putervision/spc) | High-performance zero-dependency static analysis tool enforcing NASA Power of Ten rules across 20 programming languag... | 18 | +0 / +0 | `Tool / Framework` | `JavaScript` | `MIT` | 52 |
 | 💎 🧠 [PeepSick/usbplus](https://github.com/PeepSick/usbplus) | USBPLUS-Security, Trust & Interoperability Infrastructure for AI Agents. A unified bridge for agent security, trusted... | 13 | +0 / +0 | `Tool / Framework` | `TypeScript` | `MIT` | 52 |
 | 💎 🧠 [makalin/SecureMCP](https://github.com/makalin/SecureMCP) | SecureMCP is a security auditing tool designed to detect vulnerabilities and misconfigurations in applications using ... | 139 | +0 / +0 | `Tool / Framework` | `Go` | `MIT` | 51 |
-| 💎 🧠 [rsfl/splunk-mcp-llm-siemulator](https://github.com/rsfl/splunk-mcp-llm-siemulator) | A Docker lab integrating Splunk SIEM with Ollama LLM via MCP for AI security operations. Features Promptfoo OWASP eva... | 37 | +0 / +0 | `Tool / Framework` | `PowerShell` | `MIT` | 51 |
 | 💎 🧠 [arcjet/arcjet-py](https://github.com/arcjet/arcjet-py) | Runtime security for AI apps and agents: prompt injection detection, tool-call authorization, sensitive-data redactio... | 35 | +0 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 51 |
 | 💎 🧠 [damienbod/McpSecurity](https://github.com/damienbod/McpSecurity) | Research MCP, OAuth, security | 24 | +0 / +0 | `Tool / Framework` | `C#` | `Apache-2.0` | 51 |
 | 🧠 [AgentsID-dev/agentsid-scanner](https://github.com/AgentsID-dev/agentsid-scanner) | Security scanner for MCP servers. Grades auth, permissions, injection risks, and tool safety. The Lighthouse of agent... | 27 | +0 / +0 | `Tool / Framework` | `JavaScript` | `MIT` | 49 |
@@ -1292,6 +1313,8 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | 🧠 [AIM-Intelligence/awesome-mcp-security](https://github.com/AIM-Intelligence/awesome-mcp-security) | Security Threats related with MCP (Model Context Protocol), MCP Servers and more | 53 | +0 / +0 | `Awesome List` | `Unknown` | `Unknown` | 45 |
 | 🧠 [bountyyfi/mcp-watchdog](https://github.com/bountyyfi/mcp-watchdog) | MCP security proxy that sits between AI coding assistants and MCP servers, detecting and blocking all known MCP attac... | 26 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 45 |
 | [clearframes/mcp-observatory](https://github.com/clearframes/mcp-observatory) | Free, MIT-licensed MCP security testing from ClearFrame. Scan, audit, compare, and review locally; continue in the Cl... | 113 | +0 / +0 | `Tool / Framework` | `TypeScript` | `MIT` | 45 |
+| 🆕 [LambdaTest/embody](https://github.com/LambdaTest/embody) | TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, An... | 108 | +0 / +0 | `Tool / Framework` | `JavaScript` | `Apache-2.0` | 45 |
+| [NHTanvir/mcp-security-scan](https://github.com/NHTanvir/mcp-security-scan) | mcp-security-scan is a Python CLI that finds prompt injection, broad permissions and hardcoded secrets in MCP server ... | 16 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 45 |
 | [Srajangpt1/ai-security-crew](https://github.com/Srajangpt1/ai-security-crew) | Security for AI coding agents, covering the code they write and the actions they take. MCP server, skills and a runti... | 74 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 44 |
 | [crunchtools/trentina](https://github.com/crunchtools/trentina) | MCP gateway between AI agents and their tools, the web and Matrix: three-layer prompt-injection defense, smaller tool... | 13 | +0 / +0 | `Tool / Framework` | `Python` | `AGPL-3.0` | 44 |
 | 🧠 [MCP-Manager/MCP-Security-Checklists](https://github.com/MCP-Manager/MCP-Security-Checklists) | No description. | 202 | +0 / +0 | `Tool / Framework` | `JavaScript` | `AGPL-3.0` | 43 |
@@ -1315,11 +1338,9 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | [slowmist/MasterMCP](https://github.com/slowmist/MasterMCP) | A demonstration toolkit revealing potential security vulnerabilities in MCP (Model Context Protocol) frameworks throu... | 98 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 34 |
 | [BleedingDev/agentic-security-workspace](https://github.com/BleedingDev/agentic-security-workspace) | Project-local agent skills for evidence-driven security testing and reverse engineering. | 11 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 34 |
 | [shriramkv/mcp-server-audit](https://github.com/shriramkv/mcp-server-audit) | A CI-friendly open-source CLI that statically audits MCP servers before they are wired into AI agents. It flags tool ... | 25 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 33 |
-| [andrasfe/vulnicheck](https://github.com/andrasfe/vulnicheck) | Python vulnerability scanner & MCP security toolkit. Real-time dependency checking via OSV/NVD/GitHub Advisory DBs, D... | 11 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 31 |
 | [dan1t0/gophish-mcp](https://github.com/dan1t0/gophish-mcp) | A lightweight toolkit of scripts and utilities to automate Gophish campaigns, streamline phishing assessments, and sp... | 22 | +0 / +0 | `Tool / Framework` | `Python` | `MIT` | 29 |
 | ⚠️ [Repello-AI/mcp-exploit-demo](https://github.com/Repello-AI/mcp-exploit-demo) | This repository demonstrates a security vulnerability in MCP (Model Context Protocol ) servers that allows for remote... | 27 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 28 |
 | [qianniuspace/mcp-security-audit](https://github.com/qianniuspace/mcp-security-audit) | A powerful MCP (Model Context Protocol) Server that audits npm package dependencies for security vulnerabilities. Bui... | 59 | +0 / +0 | `Tool / Framework` | `TypeScript` | `MIT` | 28 |
-| 🧠 ✅ [google/mcp-security](https://github.com/google/mcp-security) | No description. | 554 | +-1 / +0 | `Tool / Framework` | `Python` | `Apache-2.0` | 45 |
 | 💎 🧠 [nshkrdotcom/GUARDRAIL](https://github.com/nshkrdotcom/GUARDRAIL) | GUARDRAIL - MCP Security - Gateway for Unified Access, Resource Delegation, and Risk-Attenuating Information Limits | 17 | +0 / +-1 | `Tool / Framework` | `Unknown` | `MIT` | 61 |
 
 [Back to top](#ai-security-repository-radar)
@@ -1332,8 +1353,8 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 **Repositories:** 20  
 **Labs:** 0  
-**Stars:** 2,848  
-**7-day growth:** +9
+**Stars:** 2,850  
+**7-day growth:** +11
 
 ### Benchmarks / Eval
 
@@ -1387,7 +1408,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 💎 🧠 [openappsec/openappsec](https://github.com/openappsec/openappsec) | open-appsec is a machine learning security engine that preemptively and automatically prevents threats against Web Ap... | 1,775 | +1 / +8 | `Tool / Framework` | `C++` | `Apache-2.0` | 56 |
+| 💎 🧠 [openappsec/openappsec](https://github.com/openappsec/openappsec) | open-appsec is a machine learning security engine that preemptively and automatically prevents threats against Web Ap... | 1,777 | +2 / +10 | `Tool / Framework` | `C++` | `Apache-2.0` | 56 |
 | [EthicalML/fml-security](https://github.com/EthicalML/fml-security) | Practical examples of "Flawed Machine Learning Security" together with ML Security best practice across the end to en... | 125 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 21 |
 
 [Back to top](#ai-security-repository-radar)
@@ -1400,8 +1421,8 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 **Repositories:** 39  
 **Labs:** 0  
-**Stars:** 47,583  
-**7-day growth:** +135
+**Stars:** 47,593  
+**7-day growth:** +145
 
 ### Benchmarks / Eval
 
@@ -1422,7 +1443,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 🧠 [DeepSpaceHarbor/Awesome-AI-Security](https://github.com/DeepSpaceHarbor/Awesome-AI-Security) | :file_folder: #AISecurity | 1,717 | +1 / +1 | `Awesome List` | `Unknown` | `Unknown` | 42 |
+| 🧠 [DeepSpaceHarbor/Awesome-AI-Security](https://github.com/DeepSpaceHarbor/Awesome-AI-Security) | :file_folder: #AISecurity | 1,717 | +0 / +1 | `Awesome List` | `Unknown` | `Unknown` | 42 |
 | [AnchoretY/AI_Security_Library](https://github.com/AnchoretY/AI_Security_Library) | Ai与Web安全相关资料的总结库，包括认为写的比较好的一些博客、项目、数据等 | 83 | +0 / +0 | `Tool / Framework` | `Unknown` | `Unknown` | 26 |
 
 ### Guardrails
@@ -1452,11 +1473,11 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
+| 💎 🧠 [EvanThomasLuke/Awesome-AI-Security-Skills](https://github.com/EvanThomasLuke/Awesome-AI-Security-Skills) | A list of AI security skills | 124 | +1 / +4 | `Awesome List` | `Unknown` | `Unknown` | 56 |
 | 💎 🧠 [Threekiii/Awesome-AI-Redteam](https://github.com/Threekiii/Awesome-AI-Redteam) | 一个 AI 攻防知识库。A knowledge base for AI security. | 74 | +0 / +2 | `Awesome List` | `Unknown` | `Unknown` | 64 |
 | 🧠 [smartdevil09/AI-Security-Professional-Roadmap](https://github.com/smartdevil09/AI-Security-Professional-Roadmap) | No description. | 38 | +0 / +1 | `Tool / Framework` | `Unknown` | `Unknown` | 39 |
-| 💎 🧠 [EvanThomasLuke/Awesome-AI-Security-Skills](https://github.com/EvanThomasLuke/Awesome-AI-Security-Skills) | A list of AI security skills | 123 | +0 / +3 | `Awesome List` | `Unknown` | `Unknown` | 59 |
 | 💎 🧠 [Arcanum-Sec/ai-sec-resources](https://github.com/Arcanum-Sec/ai-sec-resources) | AI Security Resources Hub | 552 | +0 / +5 | `Tool / Framework` | `HTML` | `Unknown` | 60 |
-| 💎 🧠 [ottosulin/awesome-ai-security](https://github.com/ottosulin/awesome-ai-security) | A collection of awesome resources related AI security | 1,657 | +1 / +11 | `Awesome List` | `Unknown` | `MIT` | 105 |
+| 💎 🧠 [ottosulin/awesome-ai-security](https://github.com/ottosulin/awesome-ai-security) | A collection of awesome resources related AI security | 1,657 | +0 / +11 | `Awesome List` | `Unknown` | `MIT` | 105 |
 | 💎 🧠 [gmh5225/awesome-ai-security](https://github.com/gmh5225/awesome-ai-security) | A curated list of AI Security materials and resources for Pentesters, Bug Hunters, and Security Researchers. | 68 | +0 / +0 | `Awesome List` | `Unknown` | `MIT` | 90 |
 
 ### Prompt Injection Defense
@@ -1481,7 +1502,7 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
-| 🏆 ✅ [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) | Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize | 8,079 | +15 / +39 | `Tool / Framework` | `Python` | `NOASSERTION` | 31 |
+| 🏆 ✅ [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) | Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize | 8,082 | +3 / +42 | `Tool / Framework` | `Python` | `NOASSERTION` | 31 |
 | ✅ [GoogleCloudPlatform/activation-model-scanner](https://github.com/GoogleCloudPlatform/activation-model-scanner) | Verify language model safety before deployment by analyzing activation patterns | 39 | +0 / +-1 | `Tool / Framework` | `Python` | `Apache-2.0` | 43 |
 
 ### Tool / Function Calling
@@ -1489,13 +1510,13 @@ An intentionally vulnerable AI chatbot to learn and practice AI Security.
 | Repo | Description | Stars | Growth | Type | Language | License | Quality |
 |---|---|---:|---:|---|---|---|---:|
 | 💎 🧠 ✅ [OWASP/AISVS](https://github.com/OWASP/AISVS) | The AI Security Verification Standard (AISVS) focuses on providing developers, architects, and security professionals... | 666 | +0 / +4 | `Guide / Standard` | `Unknown` | `CC-BY-SA-4.0` | 56 |
-| 🔥 📈 🏆 [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hac... | 30,642 | +21 / +64 | `Awesome List` | `Jupyter Notebook` | `MIT` | 45 |
+| 📈 🏆 [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hac... | 30,649 | +7 / +71 | `Awesome List` | `Jupyter Notebook` | `MIT` | 45 |
 | 💎 🧠 [TalEliyahu/AI-Security-Newsletter](https://github.com/TalEliyahu/AI-Security-Newsletter) | AI Security Newsletter - A monthly digest of AI security research, insights, reports, upcoming events, and tools & re... | 47 | +0 / +0 | `Tool / Framework` | `Unknown` | `Unknown` | 74 |
 | 💎 🧠 [bex-co/bex-security](https://github.com/bex-co/bex-security) | Open-source AI security scanner for Codex, Claude Code, and ACP-compatible coding agents—kept current with OpenAI Cod... | 54 | +0 / +0 | `Tool / Framework` | `TypeScript` | `Apache-2.0` | 50 |
-| 🧠 [GhostWolfLab/AI_Security_Top](https://github.com/GhostWolfLab/AI_Security_Top) | 打造最强的AI安全文档 | 156 | +0 / +0 | `Tool / Framework` | `Unknown` | `MIT` | 45 |
 | [TaroYamada08/Hacker](https://github.com/TaroYamada08/Hacker) | This repository is maintained by Taro and includes thousands of resources related to ethical hacking, bug bounties, d... | 138 | +0 / +0 | `Awesome List` | `Jupyter Notebook` | `MIT` | 39 |
 | [fr0gger/MCP_Security](https://github.com/fr0gger/MCP_Security) | This is a repository to experiment with MCP for security | 52 | +0 / +0 | `Tool / Framework` | `Python` | `Unknown` | 20 |
 | [In3tinct/Androidmeda](https://github.com/In3tinct/Androidmeda) | AI Security tool to deobfuscate and find any potential vulnerabilities in android apps. | 383 | +0 / +-1 | `Tool / Framework` | `Python` | `Apache-2.0` | 33 |
+| 🧠 [GhostWolfLab/AI_Security_Top](https://github.com/GhostWolfLab/AI_Security_Top) | 打造最强的AI安全文档 | 155 | +-1 / +-1 | `Tool / Framework` | `Unknown` | `MIT` | 45 |
 
 [Back to top](#ai-security-repository-radar)
 
